@@ -67,6 +67,20 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 五绝
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/zhaoan/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/zhaoan/red-suit.webp"
+    title: "红西装"
+
+  - path: "image/people/zhaoan/royal-suit.webp"
+    title: "宫殿套装"
+
+  - path: "image/people/zhaoan/sky-suit.webp"
+    title: "天空装"
 ---
 
 赵安为赵氏家族第五代独女，中央内务部部长。其人傲气无双，不把大多数人放在眼里，争强好胜，凡事力求绝顶，视天光为一生之劲敌。
@@ -86,7 +100,5 @@ ENTJ
 ###### 最爱的颜色：
 
 红色
-
-
 
 {{< character_gallery >}}
