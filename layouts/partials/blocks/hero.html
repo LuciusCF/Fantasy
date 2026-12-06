@@ -1,0 +1,176 @@
+
+{{/* Hugo Blox: Hero - Cloudflare R2 support */}}
+{{/* Based on Hugo Blox, MIT License */}}
+{{/* License: https://github.com/HugoBlox/hugo-blox-builder/blob/main/LICENSE.md */}}
+
+{{/* Initialise */}}
+{{ $page := .wcPage }}
+{{ $block := .wcBlock }}
+{{ $bg := $block.design.background }}
+
+{{/* Image configuration */}}
+{{ $image_config := $block.content.image | default dict }}
+{{ $external_image := "" }}
+
+{{ with $image_config.path }}
+  {{ $external_image = partial "asset-url.html" . }}
+{{ end }}
+
+{{ $has_image := or $external_image $image_config.filename }}
+{{ $image_alt := $image_config.alt | default site.Title }}
+
+{{/* Hero layout */}}
+{{ if $has_image }}
+<div class="row">
+  <div class="col-12 col-md-6 text-center text-md-left">
+{{ end }}
+
+    {{/* Hero title */}}
+    {{ with $block.content.title }}
+      <h1 class="hero-title">{{ . | markdownify }}</h1>
+    {{ end }}
+
+    {{/* Hero text */}}
+    {{ with $block.content.text }}
+      <div class="hero-lead">
+        {{ . | $page.RenderString | emojify }}
+      </div>
+    {{ end }}
+
+    {{/* Call-to-action links */}}
+    {{ with $block.content.cta }}
+      {{ if .url }}
+
+        {{ $pack := or .icon_pack "fas" }}
+        {{ $prefix := $pack }}
+
+        {{ if in (slice "fab" "fas" "far" "fal") $pack }}
+          {{ $prefix = "fa" }}
+        {{ end }}
+
+        {{ $link := .url }}
+        {{ $scheme := (urls.Parse $link).Scheme }}
+
+        {{ if not $scheme }}
+          {{ $link = $link | relLangURL }}
+        {{ end }}
+
+        <p class="cta-btns">
+
+          <a
+            href="{{ $link | safeURL }}"
+            {{ if in (slice "http" "https") $scheme }}
+              target="_blank" rel="noopener"
+            {{ end }}
+            class="btn {{ if $bg.text_color_light }}btn-light{{ else }}btn-primary{{ end }} btn-lg mb-md-1"
+          >
+            {{ with .icon }}
+              <i class="{{ $pack }} {{ $prefix }}-{{ . }} pr-1"
+                 aria-hidden="true"></i>
+            {{ end }}
+
+            {{ .label | markdownify | emojify | safeHTML }}
+          </a>
+
+          {{/* Alternative CTA */}}
+          {{ with $block.content.cta_alt }}
+            {{ if .url }}
+
+              {{ $alt_link := .url }}
+              {{ $alt_scheme := (urls.Parse $alt_link).Scheme }}
+
+              {{ if not $alt_scheme }}
+                {{ $alt_link = $alt_link | relLangURL }}
+              {{ end }}
+
+              <a
+                href="{{ $alt_link | safeURL }}"
+                {{ if in (slice "http" "https") $alt_scheme }}
+                  target="_blank" rel="noopener"
+                {{ end }}
+                class="hero-cta-alt btn-lg pl-md-4"
+              >
+                {{ .label | markdownify | emojify | safeHTML }}
+                <i class="fas fa-angle-right"></i>
+              </a>
+
+            {{ end }}
+          {{ end }}
+
+        </p>
+
+      {{ end }}
+    {{ end }}
+
+    {{/* CTA note */}}
+    {{ with $block.content.cta_note }}
+      <p class="hero-note text-muted mb-3 mb-md-1">
+        {{ .label | markdownify | emojify | safeHTML }}
+      </p>
+    {{ end }}
+
+{{/* Hero image */}}
+{{ if $has_image }}
+
+  </div>
+
+  <div class="col-12 mx-auto col-md-6 {{ if $block.content.design.flip }}order-md-first{{ end }} hero-media">
+
+    {{/* Cloudflare R2 external image */}}
+    {{ if $external_image }}
+
+      <img
+        src="{{ $external_image }}"
+        alt="{{ $image_alt }}"
+        fetchpriority="high"
+        decoding="async"
+        style="width: 100%; height: auto;"
+      >
+
+    {{/* Original local image fallback */}}
+    {{ else if $image_config.filename }}
+
+      {{ $image := resources.Get (path.Join "media" $image_config.filename) }}
+
+      {{ with $image }}
+
+        {{ if eq .MediaType.SubType "svg" }}
+
+          <img
+            src="{{ .RelPermalink }}"
+            alt="{{ $image_alt }}"
+          >
+
+        {{ else }}
+
+          {{ $original := . }}
+          {{ $legacy := $original.Resize "400x" }}
+          {{ $srcset := slice }}
+
+          {{ range (slice 1200 800 400) }}
+
+            {{ $resized := $original.Resize (printf "%dx" .) }}
+
+            {{ $srcset = $srcset | append (printf "%s %dw" $resized.RelPermalink .) }}
+
+          {{ end }}
+
+          <img
+            src="{{ $legacy.RelPermalink }}"
+            srcset="{{ delimit $srcset "," }}"
+            width="{{ $original.Width }}"
+            height="{{ $original.Height }}"
+            alt="{{ $image_alt }}"
+          >
+
+        {{ end }}
+
+      {{ end }}
+
+    {{ end }}
+
+  </div>
+
+</div>
+
+{{ end }}

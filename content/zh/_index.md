@@ -1,7 +1,7 @@
 ---
 # Leave the homepage title empty to use the site title
 title:
-date: 2022-10-24
+date: 2026-12-06
 type: landing
 
 sections:
@@ -9,9 +9,10 @@ sections:
     content:
       title:         
       image:
-        filename: welcome.png
+        path: "image/home/sky-palace.webp"
+        alt: "天之五绝"
       text: 《天之幻想》是一个奇幻类故事，发生在虚构的架空世界——光影世界，通过主角们的视角逐步揭开了这个独特的幻想世界的种种奥秘。该系列分为三部分，第一部分为《天之五绝》。
-
+      [宣传片PV1](https://youtu.be/iH41ikZM4A0?si=9s0fSrzTUFOKkT-n)
 
 
   - block: collection

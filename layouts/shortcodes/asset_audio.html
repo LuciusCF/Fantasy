@@ -1,0 +1,23 @@
+
+{{ $src := partial "asset-url.html" (.Get "path") }}
+
+{{ if $src }}
+
+<div style="margin: 1.5rem 0;">
+
+  {{ with .Get "title" }}
+    <p><strong>{{ . }}</strong></p>
+  {{ end }}
+
+  <audio
+    controls
+    preload="none"
+    style="width: 100%;"
+    src="{{ $src }}"
+  >
+    您的浏览器不支持音频播放。
+  </audio>
+
+</div>
+
+{{ end }}

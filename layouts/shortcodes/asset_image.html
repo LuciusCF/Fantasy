@@ -1,0 +1,30 @@
+
+{{ $src := partial "asset-url.html" (.Get "path") }}
+
+{{ if $src }}
+
+<figure style="text-align: center;">
+
+  <a href="{{ $src }}"
+     target="_blank"
+     rel="noopener noreferrer">
+
+    <img
+      src="{{ $src }}"
+      alt="{{ .Get "alt" }}"
+      loading="lazy"
+      decoding="async"
+      style="max-width: 100%; height: auto;"
+    >
+
+  </a>
+
+  {{ with .Get "caption" }}
+
+    <figcaption>{{ . }}</figcaption>
+
+  {{ end }}
+
+</figure>
+
+{{ end }}
