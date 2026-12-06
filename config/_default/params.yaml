@@ -116,3 +116,7 @@ extensions:
 publications:
   date_format: January 2006
   citation_style: apa
+
+# Cloudflare R2 asset storage
+
+asset_base_url: "https://asset.caelumfantasy.com"

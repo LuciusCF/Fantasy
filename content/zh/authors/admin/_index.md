@@ -70,6 +70,20 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
   - 五绝
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/admin/avatar.png"
+
+# Character gallery
+gallery:
+  - path: "image/people/admin/black-white-coat.webp"
+    title: "黑白风衣装"
+
+  - path: "image/people/admin/sky-suit.webp"
+    title: "天空装"
+
+---
+
 ---
 
 天光是江南地区天之家族的公子，为人沉稳冷静，喜怒不形于色，其身世成谜。
@@ -85,7 +99,5 @@ user_groups:
 **MBTI：**
 
 INTJ
-
-
 
 {{< character_gallery >}}

@@ -1,0 +1,28 @@
+
+{{- $url := "" -}}
+
+{{- with . -}}
+  {{- $path := . -}}
+
+  {{- if or (hasPrefix $path "https://") (hasPrefix $path "http://") -}}
+
+    {{- $url = $path -}}
+
+  {{- else -}}
+
+    {{- $base := site.Params.asset_base_url -}}
+
+    {{- if not $base -}}
+      {{- errorf "asset_base_url is not configured" -}}
+    {{- end -}}
+
+    {{- $base = strings.TrimSuffix "/" $base -}}
+    {{- $path = strings.TrimPrefix "/" $path -}}
+
+    {{- $url = printf "%s/%s" $base $path -}}
+
+  {{- end -}}
+
+{{- end -}}
+
+{{- return $url -}}
