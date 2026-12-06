@@ -72,7 +72,7 @@ user_groups:
   - 五绝
 
 # Cloudflare R2 avatar
-avatar_path: "image/people/admin/avatar.png"
+avatar_path: "image/people/admin/avatar.webp"
 
 # Character gallery
 gallery:
