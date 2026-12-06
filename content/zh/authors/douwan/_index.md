@@ -67,6 +67,21 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 五绝
+
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/douwan/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/douwan/lady-suit.webp"
+    title: "港岛名媛装"
+
+  - path: "image/people/douwan/lawer-suit.webp"
+    title: "律师装"
+
+  - path: "image/people/douwan/dinner-suit.webp"
+    title: "晚宴装"
 ---
 
 窦婉为天光的学妹，和丈夫定居于南港特区，现为一家庭主妇。窦婉聪明绝顶，有“女中诸葛”之称。同时，她性格怪异，以逗人玩为乐，天光称她为南逗。然而，她的笑容下隐藏着不为人知的过去。
