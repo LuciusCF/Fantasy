@@ -67,6 +67,18 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 东南军
+
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/yunying/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/yunying/military-suit.webp"
+    title: "东南军礼服装"
+
+  - path: "image/people/yunying/common-suit.webp"
+    title: "平民装"
 ---
 
 云英是上国东南军区特种部队鹰小队上尉，奉东南军司令之命前往西京调查丢失弹头之事，从而被牵扯进一桩惊天阴谋。
