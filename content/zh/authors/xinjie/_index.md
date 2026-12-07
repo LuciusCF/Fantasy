@@ -70,6 +70,20 @@ user_groups:
 - 五绝
 #王心洁为上国第一富豪，王氏家族之女，其人古灵精怪，亦正亦邪，家族企业内的人称她为小公主，而外人称她为小魔女。
 
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/xinjie/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/xinjie/richgirl-suit.webp"
+    title: "富家女装"
+
+  - path: "image/people/xinjie/dinner-suit.webp"
+    title: "晚宴装"
+
+  - path: "image/people/xinjie/sniper-suit.webp"
+    title: "狙击手装"
 ---
 
 王心洁是上国富豪，沪上王家的小女儿，其人古灵精怪，亦正亦邪，看似天真浪漫的外表下，其实蕴藏着极深的心机。
@@ -81,7 +95,5 @@ user_groups:
 ###### 身高：
 
 164厘米
-
-
 
 {{< character_gallery >}}

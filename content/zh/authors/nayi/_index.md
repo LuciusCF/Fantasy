@@ -67,6 +67,17 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 五绝
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/nayi/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/nayi/common-suit.webp"
+    title: "平民装"
+
+  - path: "image/people/nayi/race-suit.webp"
+    title: "民族装"
 ---
 
 娜依是西族族长那卡尔汗的独女，天光的挚友，精通音乐，素有“人间乐神”的称号。
