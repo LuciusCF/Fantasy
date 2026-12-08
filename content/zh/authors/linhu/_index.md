@@ -67,6 +67,16 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 东南军
+
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/linhu/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/linhu/military-suit.webp"
+    title: "东南军礼服装"
+
 ---
 
 林虎上将是东南军区的总司令，总管东南军区全部军队，是地方实权派武官。同时，林虎也是云英的父亲。

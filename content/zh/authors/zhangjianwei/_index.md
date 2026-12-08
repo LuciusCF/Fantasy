@@ -67,6 +67,15 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 北方军
+
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/zhangjianwei/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/zhangjianwei/military-suit.webp"
+    title: "北方军礼服装"
 ---
 
 张剑伟上将是北方军区的总司令，和东南军区的林虎既是老同学，也是老战友。

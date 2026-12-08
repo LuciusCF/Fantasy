@@ -67,6 +67,15 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 北方军
+
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/zhangluntai/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/zhangluntai/military-suit.webp"
+    title: "北方军礼服装"
 ---
 
 张伦泰是北方军区总司令张剑伟的独生子，同时也是云英的同门师兄，年纪轻轻已经成为北方军的少校，是军中公认的明日之星。
@@ -77,6 +86,6 @@ user_groups:
 
 ###### 身高：
 
-183厘米
+185厘米
 
 {{< character_gallery >}}

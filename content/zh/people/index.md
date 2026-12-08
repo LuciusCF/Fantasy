@@ -21,11 +21,11 @@ sections:
         - 东南军
         - 北方军
         - 上国科大  
-        - 南港特别行政区
+        # - 南港特别行政区
         - 神秘人物
         - 内务部
         - 沪上王家
-        - 西京
+        # - 西京
   
     sort_by: Params.last_name
     sort_ascending: true
