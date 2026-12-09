@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 神秘军人
+bio: 进击的型男团成员
 
 
 #interests:
