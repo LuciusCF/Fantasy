@@ -67,6 +67,24 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 上国科大
+
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/weak/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/weak/common-suit1.webp"
+    title: "日常装1"
+
+  - path: "image/people/weak/common-suit2.webp"
+    title: "日常装2"
+
+  - path: "image/people/weak/expression1.webp"
+    title: "表情包1"
+
+  - path: "image/people/weak/expression2.webp"
+    title: "表情包2"
 ---
 
 魏克是天光的师弟，于1020年获得博士学位，后成为上国科大的老师。魏克常常声称自己铁拳无敌，刚猛无双。周围的人称其为“魏老湿”。
