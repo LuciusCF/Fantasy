@@ -94,3 +94,5 @@ gallery:
 ###### 最在乎的人：
 
 赵安
+
+{{< character_gallery >}}
