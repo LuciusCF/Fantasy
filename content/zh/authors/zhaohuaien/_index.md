@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 赵怀恩为赵安的副官，从小就守护在赵安身边，对她忠心耿耿。
+bio: 赵安的副官
 
 
 #interests:
