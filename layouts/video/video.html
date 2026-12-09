@@ -4,8 +4,8 @@
 {{/* Caelum Fantasy Multi-platform Video Gallery */}}
 
 {{ $groups := .Params.video_groups }}
-{{ $is_zh := eq .Site.Language.Lang "zh" }}
-{{ $watch_label := cond $is_zh "前往原网站观看" "Watch on original website" }}
+{{ $is_zh := hasPrefix .Site.Language.Lang "zh" }}
+{{ $watch_label := cond $is_zh "点击观看视频" "Watch Video" }}
 {{ $error_label := cond $is_zh "视频暂不可播放" "Video unavailable" }}
 
 <style>
@@ -93,6 +93,12 @@
     object-fit: contain;
   }
 
+  .cf-video-player a {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
   .cf-video-player img {
     display: block;
     width: 100%;
@@ -101,46 +107,38 @@
   }
 
   .cf-video-info {
-    padding: 18px;
+    padding: 16px 18px;
     text-align: center;
   }
 
   .cf-video-title {
-    margin: 0 0 8px;
+    margin: 0;
     font-size: 1.1rem;
     font-weight: 600;
+    line-height: 1.6;
   }
 
   .cf-video-caption {
-    margin: 8px 0;
+    margin: 8px 0 0;
     font-size: 0.9rem;
     opacity: 0.8;
     line-height: 1.6;
   }
 
-  .cf-video-platform {
-    display: inline-block;
-    padding: 3px 10px;
-    margin-bottom: 10px;
-    border-radius: 4px;
-    background: rgba(128,128,128,0.12);
-    font-size: 0.75rem;
+  .cf-video-caption p:last-child {
+    margin-bottom: 0;
   }
 
-  .cf-video-link {
-    display: inline-block;
-    margin-top: 8px;
-    font-size: 0.85rem;
-  }
-
-  .cf-video-placeholder {
+  .cf-video-player .cf-video-placeholder {
     display: flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
     width: 100%;
     height: 100%;
     color: #fff;
     text-align: center;
+    text-decoration: none;
     padding: 20px;
   }
 
@@ -212,7 +210,7 @@
 
             {{ $item := . }}
 
-            {{/* Default provider preserves old YouTube config */}}
+            {{/* Default provider: YouTube */}}
 
             {{ $provider := lower ($item.provider | default "youtube") }}
 
@@ -220,7 +218,6 @@
             {{ $video_url := "" }}
             {{ $watch_url := $item.watch_url | default "" }}
             {{ $poster := "" }}
-            {{ $platform := "" }}
             {{ $mime := $item.mime | default "" }}
 
             {{/* Optional video poster */}}
@@ -235,14 +232,14 @@
 
             {{ if eq $provider "youtube" }}
 
-              {{ $platform = "YouTube" }}
-
               {{ with $item.id }}
 
                 {{ $embed_url = printf "https://www.youtube.com/embed/%s" . }}
 
                 {{ if not $watch_url }}
+
                   {{ $watch_url = printf "https://www.youtube.com/watch?v=%s" . }}
+
                 {{ end }}
 
               {{ end }}
@@ -251,14 +248,14 @@
 
             {{ else if eq $provider "bilibili" }}
 
-              {{ $platform = "Bilibili" }}
-
               {{ with $item.id }}
 
                 {{ $embed_url = printf "https://player.bilibili.com/player.html?bvid=%s&page=1&autoplay=0" . }}
 
                 {{ if not $watch_url }}
+
                   {{ $watch_url = printf "https://www.bilibili.com/video/%s/" . }}
+
                 {{ end }}
 
               {{ end }}
@@ -267,14 +264,14 @@
 
             {{ else if eq $provider "vimeo" }}
 
-              {{ $platform = "Vimeo" }}
-
               {{ with $item.id }}
 
                 {{ $embed_url = printf "https://player.vimeo.com/video/%s" . }}
 
                 {{ if not $watch_url }}
+
                   {{ $watch_url = printf "https://vimeo.com/%s" . }}
+
                 {{ end }}
 
               {{ end }}
@@ -282,8 +279,6 @@
             {{/* Cloudflare R2 */}}
 
             {{ else if eq $provider "r2" }}
-
-              {{ $platform = "Cloudflare R2" }}
 
               {{ with $item.path }}
 
@@ -295,15 +290,11 @@
 
             {{ else if eq $provider "direct" }}
 
-              {{ $platform = cond $is_zh "在线播放" "Online Video" }}
-
               {{ $video_url = $item.url | default "" }}
 
             {{/* Cloudflare Stream */}}
 
             {{ else if eq $provider "stream" }}
-
-              {{ $platform = "Cloudflare Stream" }}
 
               {{ $embed_url = $item.embed_url | default "" }}
 
@@ -311,15 +302,11 @@
 
             {{ else if eq $provider "embed" }}
 
-              {{ $platform = $item.platform | default "External Video" }}
-
               {{ $embed_url = $item.embed_url | default "" }}
 
             {{/* External link only */}}
 
             {{ else if eq $provider "link" }}
-
-              {{ $platform = $item.platform | default "External Video" }}
 
               {{ $watch_url = $item.url | default $watch_url }}
 
@@ -328,25 +315,35 @@
             {{/* Explicit embed URL overrides generated URL */}}
 
             {{ with $item.embed_url }}
+
               {{ $embed_url = . }}
+
             {{ end }}
 
             {{/* Require HTTPS resources */}}
 
             {{ if not (hasPrefix $embed_url "https://") }}
+
               {{ $embed_url = "" }}
+
             {{ end }}
 
             {{ if not (hasPrefix $video_url "https://") }}
+
               {{ $video_url = "" }}
+
             {{ end }}
 
             {{ if not (hasPrefix $watch_url "https://") }}
+
               {{ $watch_url = "" }}
+
             {{ end }}
 
             {{ if not (hasPrefix $poster "https://") }}
+
               {{ $poster = "" }}
+
             {{ end }}
 
             <article class="cf-video-card">
@@ -416,7 +413,7 @@
                       rel="noopener"
                       class="cf-video-placeholder"
                     >
-                      {{ $watch_label }} →
+                      {{ $watch_label }}
                     </a>
 
                   {{ end }}
@@ -431,15 +428,9 @@
 
               </div>
 
+              {{/* Video title and description only */}}
+
               <div class="cf-video-info">
-
-                {{ with $platform }}
-
-                  <span class="cf-video-platform">
-                    {{ . }}
-                  </span>
-
-                {{ end }}
 
                 <h3 class="cf-video-title">
                   {{ $item.title }}
@@ -450,20 +441,6 @@
                   <div class="cf-video-caption">
                     {{ . | markdownify }}
                   </div>
-
-                {{ end }}
-
-                {{ with $watch_url }}
-
-                  <a
-                    class="cf-video-link"
-                    href="{{ . }}"
-                    target="_blank"
-                    rel="noopener"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                  >
-                    {{ $watch_label }} →
-                  </a>
 
                 {{ end }}
 
