@@ -67,6 +67,18 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 上国科大
+
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/xieze/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/xieze/xieze.webp"
+    title: "谢泽"
+
+  - path: "image/people/xieze/mona.webp"
+    title: "美娜"
 ---
 
 上国科学技术大学进击的型男团成员之一，为上国科大材料科学与工程系大三学生，为人真诚温柔。

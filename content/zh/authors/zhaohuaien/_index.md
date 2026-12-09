@@ -67,9 +67,21 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 内务部
+
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/zhaohuaien/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/zhaohuaien/black-suit.webp"
+    title: "内务部装"
+
+  - path: "image/people/zhaohuaien/military-suit.webp"
+    title: "帝都军礼服装"
 ---
 
-赵怀恩是帝都军统帅副官赵至道之子，从小就被培养成赵安的副手，和赵安一起长大，现为内务部部长副官，是赵安的得力助手。他对赵安忠心耿耿，随时可以为了他的赵大小姐赴汤蹈火。
+赵怀恩从小就被培养成赵安的副手，和赵安一起长大，现为内务部部长副官，是赵安的得力助手。他对赵安忠心耿耿，随时可以为了他的赵大小姐赴汤蹈火。
 
 ###### 出生日期：
 
