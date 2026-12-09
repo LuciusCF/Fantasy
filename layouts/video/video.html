@@ -1,0 +1,486 @@
+
+{{ define "main" }}
+
+{{/* Caelum Fantasy Multi-platform Video Gallery */}}
+
+{{ $groups := .Params.video_groups }}
+{{ $is_zh := eq .Site.Language.Lang "zh" }}
+{{ $watch_label := cond $is_zh "前往原网站观看" "Watch on original website" }}
+{{ $error_label := cond $is_zh "视频暂不可播放" "Video unavailable" }}
+
+<style>
+
+  .cf-video-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+  }
+
+  .cf-video-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .cf-video-description {
+    max-width: 900px;
+    margin: 20px auto;
+    line-height: 1.8;
+  }
+
+  .cf-video-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0 50px;
+  }
+
+  .cf-video-navigation a {
+    padding: 8px 18px;
+    border: 1px solid rgba(128,128,128,0.35);
+    border-radius: 6px;
+    color: inherit;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+
+  .cf-video-navigation a:hover {
+    background: rgba(128,128,128,0.12);
+  }
+
+  .cf-video-section {
+    margin-bottom: 55px;
+    scroll-margin-top: 100px;
+  }
+
+  .cf-video-section h2 {
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(128,128,128,0.25);
+  }
+
+  .cf-video-grid {
+    display: grid;
+    grid-template-columns:
+      repeat(auto-fit, minmax(min(100%, 480px), 1fr));
+    gap: 28px;
+    justify-items: center;
+  }
+
+  .cf-video-card {
+    width: 100%;
+    max-width: 960px;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid rgba(128,128,128,0.18);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  }
+
+  .cf-video-player {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #000;
+  }
+
+  .cf-video-player iframe,
+  .cf-video-player video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    object-fit: contain;
+  }
+
+  .cf-video-player img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .cf-video-info {
+    padding: 18px;
+    text-align: center;
+  }
+
+  .cf-video-title {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+
+  .cf-video-caption {
+    margin: 8px 0;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    line-height: 1.6;
+  }
+
+  .cf-video-platform {
+    display: inline-block;
+    padding: 3px 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    background: rgba(128,128,128,0.12);
+    font-size: 0.75rem;
+  }
+
+  .cf-video-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 0.85rem;
+  }
+
+  .cf-video-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+  }
+
+  @media (max-width: 768px) {
+
+    .cf-video-container {
+      padding: 24px 16px 40px;
+    }
+
+    .cf-video-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .cf-video-info {
+      padding: 12px;
+    }
+
+  }
+
+</style>
+
+<div class="cf-video-container">
+
+  <header class="cf-video-header">
+
+    <h1>{{ .Title }}</h1>
+
+    <div class="cf-video-description">
+      {{ .Content }}
+    </div>
+
+  </header>
+
+  {{/* Category navigation */}}
+
+  <nav class="cf-video-navigation">
+
+    {{ range $index, $group := $groups }}
+
+      {{ if $group.items }}
+
+        <a href="#video-{{ $index }}">
+          {{ $group.title }}
+        </a>
+
+      {{ end }}
+
+    {{ end }}
+
+  </nav>
+
+  {{/* Video categories */}}
+
+  {{ range $index, $group := $groups }}
+
+    {{ if $group.items }}
+
+      <section
+        id="video-{{ $index }}"
+        class="cf-video-section"
+      >
+
+        <h2>{{ $group.title }}</h2>
+
+        <div class="cf-video-grid">
+
+          {{ range $group.items }}
+
+            {{ $item := . }}
+
+            {{/* Default provider preserves old YouTube config */}}
+
+            {{ $provider := lower ($item.provider | default "youtube") }}
+
+            {{ $embed_url := "" }}
+            {{ $video_url := "" }}
+            {{ $watch_url := $item.watch_url | default "" }}
+            {{ $poster := "" }}
+            {{ $platform := "" }}
+            {{ $mime := $item.mime | default "" }}
+
+            {{/* Optional video poster */}}
+
+            {{ with $item.poster }}
+
+              {{ $poster = partial "asset-url.html" . }}
+
+            {{ end }}
+
+            {{/* YouTube */}}
+
+            {{ if eq $provider "youtube" }}
+
+              {{ $platform = "YouTube" }}
+
+              {{ with $item.id }}
+
+                {{ $embed_url = printf "https://www.youtube.com/embed/%s" . }}
+
+                {{ if not $watch_url }}
+                  {{ $watch_url = printf "https://www.youtube.com/watch?v=%s" . }}
+                {{ end }}
+
+              {{ end }}
+
+            {{/* Bilibili */}}
+
+            {{ else if eq $provider "bilibili" }}
+
+              {{ $platform = "Bilibili" }}
+
+              {{ with $item.id }}
+
+                {{ $embed_url = printf "https://player.bilibili.com/player.html?bvid=%s&page=1&autoplay=0" . }}
+
+                {{ if not $watch_url }}
+                  {{ $watch_url = printf "https://www.bilibili.com/video/%s/" . }}
+                {{ end }}
+
+              {{ end }}
+
+            {{/* Vimeo */}}
+
+            {{ else if eq $provider "vimeo" }}
+
+              {{ $platform = "Vimeo" }}
+
+              {{ with $item.id }}
+
+                {{ $embed_url = printf "https://player.vimeo.com/video/%s" . }}
+
+                {{ if not $watch_url }}
+                  {{ $watch_url = printf "https://vimeo.com/%s" . }}
+                {{ end }}
+
+              {{ end }}
+
+            {{/* Cloudflare R2 */}}
+
+            {{ else if eq $provider "r2" }}
+
+              {{ $platform = "Cloudflare R2" }}
+
+              {{ with $item.path }}
+
+                {{ $video_url = partial "asset-url.html" . }}
+
+              {{ end }}
+
+            {{/* Direct video URL */}}
+
+            {{ else if eq $provider "direct" }}
+
+              {{ $platform = cond $is_zh "在线播放" "Online Video" }}
+
+              {{ $video_url = $item.url | default "" }}
+
+            {{/* Cloudflare Stream */}}
+
+            {{ else if eq $provider "stream" }}
+
+              {{ $platform = "Cloudflare Stream" }}
+
+              {{ $embed_url = $item.embed_url | default "" }}
+
+            {{/* General iframe player */}}
+
+            {{ else if eq $provider "embed" }}
+
+              {{ $platform = $item.platform | default "External Video" }}
+
+              {{ $embed_url = $item.embed_url | default "" }}
+
+            {{/* External link only */}}
+
+            {{ else if eq $provider "link" }}
+
+              {{ $platform = $item.platform | default "External Video" }}
+
+              {{ $watch_url = $item.url | default $watch_url }}
+
+            {{ end }}
+
+            {{/* Explicit embed URL overrides generated URL */}}
+
+            {{ with $item.embed_url }}
+              {{ $embed_url = . }}
+            {{ end }}
+
+            {{/* Require HTTPS resources */}}
+
+            {{ if not (hasPrefix $embed_url "https://") }}
+              {{ $embed_url = "" }}
+            {{ end }}
+
+            {{ if not (hasPrefix $video_url "https://") }}
+              {{ $video_url = "" }}
+            {{ end }}
+
+            {{ if not (hasPrefix $watch_url "https://") }}
+              {{ $watch_url = "" }}
+            {{ end }}
+
+            {{ if not (hasPrefix $poster "https://") }}
+              {{ $poster = "" }}
+            {{ end }}
+
+            <article class="cf-video-card">
+
+              <div class="cf-video-player">
+
+                {{/* External embedded player */}}
+
+                {{ if $embed_url }}
+
+                  <iframe
+                    src="{{ $embed_url }}"
+                    title="{{ $item.title }}"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share"
+                    allowfullscreen>
+                  </iframe>
+
+                {{/* Native HTML5 video player */}}
+
+                {{ else if $video_url }}
+
+                  <video
+                    controls
+                    playsinline
+                    preload="none"
+                    {{ with $poster }}poster="{{ . }}"{{ end }}
+                  >
+
+                    <source
+                      src="{{ $video_url }}"
+                      {{ with $mime }}type="{{ . }}"{{ end }}
+                    >
+
+                    {{ $error_label }}
+
+                  </video>
+
+                {{/* External link with optional poster */}}
+
+                {{ else if $watch_url }}
+
+                  {{ if $poster }}
+
+                    <a
+                      href="{{ $watch_url }}"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="{{ $watch_label }}"
+                    >
+
+                      <img
+                        src="{{ $poster }}"
+                        alt="{{ $item.title }}"
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                      >
+
+                    </a>
+
+                  {{ else }}
+
+                    <a
+                      href="{{ $watch_url }}"
+                      target="_blank"
+                      rel="noopener"
+                      class="cf-video-placeholder"
+                    >
+                      {{ $watch_label }} →
+                    </a>
+
+                  {{ end }}
+
+                {{ else }}
+
+                  <div class="cf-video-placeholder">
+                    {{ $error_label }}
+                  </div>
+
+                {{ end }}
+
+              </div>
+
+              <div class="cf-video-info">
+
+                {{ with $platform }}
+
+                  <span class="cf-video-platform">
+                    {{ . }}
+                  </span>
+
+                {{ end }}
+
+                <h3 class="cf-video-title">
+                  {{ $item.title }}
+                </h3>
+
+                {{ with $item.description }}
+
+                  <div class="cf-video-caption">
+                    {{ . | markdownify }}
+                  </div>
+
+                {{ end }}
+
+                {{ with $watch_url }}
+
+                  <a
+                    class="cf-video-link"
+                    href="{{ . }}"
+                    target="_blank"
+                    rel="noopener"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                  >
+                    {{ $watch_label }} →
+                  </a>
+
+                {{ end }}
+
+              </div>
+
+            </article>
+
+          {{ end }}
+
+        </div>
+
+      </section>
+
+    {{ end }}
+
+  {{ end }}
+
+</div>
+
+{{ end }}

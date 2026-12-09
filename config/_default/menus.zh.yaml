@@ -19,9 +19,12 @@ main:
   #- name: Publications
    # url: publication
     #weight: 50
+  - name: 视频
+    url: video
+    weight: 60
   - name: 画廊
     url: gallery
-    weight: 60
+    weight: 70
   - name: 联系作者
     url: contact
-    weight: 70
+    weight: 80
