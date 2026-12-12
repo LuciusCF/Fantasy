@@ -1,6 +1,4 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
 title: "天之五绝（7）"
 subtitle: ""
 summary: "猎人与猎物"
