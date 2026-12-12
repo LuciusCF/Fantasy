@@ -67,6 +67,15 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 沪上王家
+
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/xiaqing/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/xiaqing/maid-suit.webp"
+    title: "红衣精英女仆装"
 ---
 
 夏晴为沪上王家四大精英女仆之一，为人严谨细致，一丝不苟。
