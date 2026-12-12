@@ -1,6 +1,4 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
 title: "天之五绝（11）"
 subtitle: ""
 summary: "三绝会面"
@@ -49,7 +47,7 @@ projects: []
 
 赵安伸手示意西装男停下，笑了笑，说：“林家妹妹好身手。”
 
-此言一出，天光，娜依均是一楞，都看向了云英。
+此言一出，天光，娜依均是一愣，都看向了云英。
 
 云英也是吃了一惊，连忙问：“赵大小姐，你到底什么意思？”
 
