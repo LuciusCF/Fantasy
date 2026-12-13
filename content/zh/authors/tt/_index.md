@@ -67,15 +67,22 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 - 神秘人物
+
+
+# Cloudflare R2 avatar
+avatar_path: "image/people/tongtong/avatar.webp"
+
+# Character gallery
+gallery:
+  - path: "image/people/tongtong/white-suit.webp"
+    title: "白色洋装"
 ---
 
 彤彤为神秘画师，无人知道其来历，她会以各种不同的身份、性格、面目出现在世间，留下神秘莫测的画作。彤彤和天光之间似乎有某种联系，她的画作每次都能给天光启示。
 
-
-
 ###### 出生日期：
 
-光影纪元992年8月12日
+不明
 
 ###### 身高：
 
