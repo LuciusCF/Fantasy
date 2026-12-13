@@ -76,9 +76,14 @@ avatar_path: "image/people/tongtong/avatar.webp"
 gallery:
   - path: "image/people/tongtong/white-suit.webp"
     title: "白色洋装"
+
+  - path: "image/people/tongtong/threepoints.webp"
+    title: "守护灵 三点"
 ---
 
 彤彤为神秘画师，无人知道其来历，她会以各种不同的身份、性格、面目出现在世间，留下神秘莫测的画作。彤彤和天光之间似乎有某种联系，她的画作每次都能给天光启示。
+
+彤彤头上的袖珍尺寸白猫是她的守护灵，三点。
 
 ###### 出生日期：
 
@@ -87,3 +92,9 @@ gallery:
 ###### 身高：
 
 163厘米
+
+###### 守护灵：
+
+三点
+
+{{< character_gallery >}}
