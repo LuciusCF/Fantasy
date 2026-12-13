@@ -120,3 +120,7 @@ publications:
 # Cloudflare R2 asset storage
 
 asset_base_url: "https://asset.caelumfantasy.com"
+
+# Waline asset storage
+
+waline_server_url: "https://comment.caelumfantasy.com"

@@ -25,6 +25,9 @@ main:
   - name: 画廊
     url: gallery
     weight: 70
+  - name: 评论墙
+    url: comment
+    weight: 80
   - name: 联系作者
     url: contact
-    weight: 80
+    weight: 90

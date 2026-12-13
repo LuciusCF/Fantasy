@@ -1,0 +1,205 @@
+
+{{ define "main" }}
+
+{{ $server := site.Params.waline_server_url }}
+{{ $turnstile := site.Params.waline_turnstile_key | default "" }}
+{{ $is_zh := hasPrefix .Site.Language.Lang "zh" }}
+{{ $lang := cond $is_zh "zh-CN" "en" }}
+
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/@waline/client@v3/dist/waline.css"
+>
+
+<style>
+
+  .cf-comment-container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+  }
+
+  .cf-comment-header {
+    text-align: center;
+    margin-bottom: 35px;
+  }
+
+  .cf-comment-description {
+    max-width: 850px;
+    margin: 25px auto;
+    line-height: 1.9;
+  }
+
+  .cf-comment-notice {
+    padding: 16px 20px;
+    margin: 24px 0;
+    border: 1px solid rgba(128,128,128,0.25);
+    border-radius: 8px;
+    background: rgba(128,128,128,0.06);
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+
+  .cf-comment-notice p {
+    margin: 8px 0 0;
+  }
+
+  .cf-comment-panel {
+    margin-top: 35px;
+    padding: 24px;
+    border: 1px solid rgba(128,128,128,0.18);
+    border-radius: 10px;
+  }
+
+  #cf-comment-status {
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    padding: 16px;
+  }
+
+  @media (max-width: 768px) {
+
+    .cf-comment-container {
+      padding: 24px 16px 40px;
+    }
+
+    .cf-comment-panel {
+      padding: 12px;
+    }
+
+  }
+
+</style>
+
+<div class="cf-comment-container">
+
+  <header class="cf-comment-header">
+
+    <h1>{{ .Title }}</h1>
+
+    <div class="cf-comment-description">
+      {{ .Content }}
+    </div>
+
+  </header>
+
+  <div class="cf-comment-notice">
+
+    {{ if $is_zh }}
+
+      <strong>评论区规则</strong>
+
+      <p>
+        请文明交流，尊重作者及其他读者。
+        评论需要登录，并经管理员审核后公开。
+      </p>
+
+    {{ else }}
+
+      <strong>Community Guidelines</strong>
+
+      <p>
+        Please respect the author and other readers.
+        Login is required. All comments are subject
+        to moderation before publication.
+      </p>
+
+    {{ end }}
+
+  </div>
+
+  <div class="cf-comment-panel">
+
+    <div
+      id="cf-comment-status"
+      role="status"
+    >
+      {{ if $is_zh }}
+        正在加载评论区……
+      {{ else }}
+        Loading comment section...
+      {{ end }}
+    </div>
+
+    <div
+      id="waline"
+      data-server="{{ $server }}"
+      data-lang="{{ $lang }}"
+      data-turnstile="{{ $turnstile }}"
+    ></div>
+
+  </div>
+
+</div>
+
+<script type="module">
+
+  const container = document.getElementById('waline');
+  const status = document.getElementById('cf-comment-status');
+  const zh = container.dataset.lang === 'zh-CN';
+
+  try {
+
+    const { init } = await import(
+      'https://unpkg.com/@waline/client@v3/dist/waline.js'
+    );
+
+    const options = {
+
+      el: '#waline',
+
+      serverURL: container.dataset.server,
+
+      path: '/comment/',
+
+      lang: container.dataset.lang,
+
+      login: 'force',
+
+      dark: 'auto',
+
+      pageSize: 50,
+
+      wordLimit: 5000,
+
+      imageUploader: false,
+
+      search: false,
+
+      reaction: true,
+
+      locale: {
+        placeholder: zh
+          ? '欢迎留言。评论将在审核通过后公开。'
+          : 'Your comment will appear after approval.'
+      }
+
+    };
+
+    if (container.dataset.turnstile) {
+
+      options.turnstileKey =
+        container.dataset.turnstile;
+
+    }
+
+    init(options);
+
+    status.hidden = true;
+
+  } catch (error) {
+
+    status.hidden = false;
+
+    status.textContent = zh
+      ? '评论服务暂不可用，请稍后重试。'
+      : 'Comment service unavailable. Please try again later.';
+
+    console.error(error);
+
+  }
+
+</script>
+
+{{ end }}
