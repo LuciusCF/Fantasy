@@ -19,12 +19,12 @@ en:
   weight: 20
 
 # 日语
-# ja:
-#   languageCode: ja-JP
-#   languageName: "日本語"
-#   contentDir: content/ja
-#   weight: 30
-#   hasCJKLanguage: true
+ja:
+   languageCode: ja-JP
+   languageName: "日本語"
+   contentDir: content/ja
+   weight: 30
+   hasCJKLanguage: true
 
 # 韩语
 # ko:

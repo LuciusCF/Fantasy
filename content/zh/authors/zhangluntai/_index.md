@@ -1,7 +1,7 @@
 ---
 # Display name
 title: 张伦泰
-
+weight: 20
 # Is this the primary user of the site?
 superuser: false
 
