@@ -40,3 +40,7 @@ cf_comment_placeholder: Komentar Anda akan diterbitkan setelah disetujui.
 
 # Novel entrance / 小说入口
 cf_novel_entrance: "Baca «Lima Sosok Tertinggi Langit»"
+
+# Novel introduction / 小说简介
+cf_novel_intro: |-
+  *Caelum Fantasy* adalah sebuah saga fantasi yang berlatar di dunia rekaan bernama Lidow World. Melalui sudut pandang para tokoh utama, berbagai misteri dunia fantasi yang unik ini perlahan terungkap. Saga ini terdiri atas tiga bagian, dengan bagian pertama berjudul *Lima Sosok Tertinggi Langit*.

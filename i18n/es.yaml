@@ -40,3 +40,7 @@ cf_comment_placeholder: Tu comentario se publicará tras su aprobación.
 
 # Novel entrance / 小说入口
 cf_novel_entrance: "Leer «Los Cinco Supremos del Cielo»"
+
+# Novel introduction / 小说简介
+cf_novel_intro: |-
+  *Caelum Fantasy* es una saga de fantasía ambientada en un mundo imaginario llamado Lidow World. A través de la mirada de sus protagonistas, se van desvelando los numerosos misterios de este singular universo. La saga consta de tres partes, la primera de las cuales lleva por título *Los Cinco Supremos del Cielo*.

@@ -40,3 +40,7 @@ cf_comment_placeholder: Ihr Kommentar wird nach der Freigabe veröffentlicht.
 
 # Novel entrance / 小说入口
 cf_novel_entrance: "„Die Fünf Höchsten des Himmels“ lesen"
+
+# Novel introduction / 小说简介
+cf_novel_intro: |-
+  *Caelum Fantasy* ist eine Fantasy-Saga, die in einer fiktiven Welt namens Lidow World spielt. Aus der Sicht ihrer Hauptfiguren enthüllen sich nach und nach die zahlreichen Geheimnisse dieser einzigartigen Welt. Die Saga besteht aus drei Teilen, deren erster den Titel *Die Fünf Höchsten des Himmels* trägt.

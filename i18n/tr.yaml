@@ -40,3 +40,7 @@ cf_comment_placeholder: Yorumunuz onaylandıktan sonra yayımlanacaktır.
 
 # Novel entrance / 小说入口
 cf_novel_entrance: "«Göğün Beş Yücesi» eserini oku"
+
+# Novel introduction / 小说简介
+cf_novel_intro: |-
+  *Caelum Fantasy*, Lidow World adlı kurmaca bir dünyada geçen fantastik bir destandır. Başkahramanların gözünden bu özgün fantastik dünyanın sayısız gizemi yavaş yavaş açığa çıkar. Üç bölümden oluşan destanın ilk bölümü *Göğün Beş Yücesi* adını taşır.

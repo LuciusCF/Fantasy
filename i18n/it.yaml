@@ -40,3 +40,7 @@ cf_comment_placeholder: Il tuo commento sarà pubblicato dopo l’approvazione.
 
 # Novel entrance / 小说入口
 cf_novel_entrance: "Leggi «I Cinque Supremi del Cielo»"
+
+# Novel introduction / 小说简介
+cf_novel_intro: |-
+  *Caelum Fantasy* è una saga fantasy ambientata in un mondo immaginario chiamato Lidow World. Attraverso lo sguardo dei protagonisti, i molti misteri di questo universo singolare si svelano a poco a poco. La saga si articola in tre parti, la prima delle quali si intitola *I Cinque Supremi del Cielo*.

@@ -1,4 +1,3 @@
-
 {{/* Hugo Blox: Hero - Cloudflare R2 support */}}
 {{/* Based on Hugo Blox, MIT License */}}
 {{/* https://github.com/HugoBlox/hugo-blox-builder/blob/main/LICENSE.md */}}
@@ -12,10 +11,16 @@
 
 {{/* 首页标题：支持 i18n */}}
 {{ $title := $content.title | default "" }}
-
 {{ with $content.title_i18n }}
   {{ $title = (i18n .) | default $title }}
 {{ end }}
+
+{{/* 首页正文：优先读取 i18n，兼容原有 text 字段 */}}
+{{ $hero_text := $content.text | default "" }}
+{{ with $content.text_i18n }}
+  {{ $hero_text = (i18n .) | default $hero_text }}
+{{ end }}
+{{ $show_novel_link := $content.show_novel_link | default false }}
 
 {{/* 图片资源配置 */}}
 {{ $image_config := $content.image | default (dict) }}
@@ -43,10 +48,18 @@
     <h1 class="hero-title">{{ . | markdownify }}</h1>
   {{ end }}
 
-  {{/* 首页正文 */}}
-  {{ with $content.text }}
+  {{/* 首页简介及当前语言的小说目录入口 */}}
+  {{ if or $hero_text $show_novel_link }}
     <div class="hero-lead">
-      {{ . | $page.RenderString | emojify }}
+      {{ with $hero_text }}
+        {{ . | $page.RenderString (dict "display" "block") | emojify }}
+      {{ end }}
+
+      {{ if $show_novel_link }}
+        <p class="hero-novel-link">
+          <a href="{{ "post/" | relLangURL }}">{{ i18n "cf_novel_entrance" }}</a>
+        </p>
+      {{ end }}
     </div>
   {{ end }}
 
@@ -56,7 +69,6 @@
 
       {{ $pack := or .icon_pack "fas" }}
       {{ $prefix := $pack }}
-
       {{ if in (slice "fab" "fas" "far" "fal") $pack }}
         {{ $prefix = "fa" }}
       {{ end }}
@@ -73,7 +85,6 @@
       {{ if and (not $scheme) (not (hasPrefix $link "#")) (not (hasPrefix $link "//")) }}
         {{ $link = $link | relLangURL }}
       {{ end }}
-
       <p class="cta-btns">
 
         <a
@@ -89,7 +100,6 @@
               aria-hidden="true">
             </i>
           {{ end }}
-
           {{ $label | markdownify | emojify }}
 
         </a>
@@ -105,7 +115,6 @@
             {{ with .label_i18n }}
               {{ $alt_label = (i18n .) | default $alt_label }}
             {{ end }}
-
             {{ if and (not $alt_scheme) (not (hasPrefix $alt_link "#")) (not (hasPrefix $alt_link "//")) }}
               {{ $alt_link = $alt_link | relLangURL }}
             {{ end }}
@@ -116,7 +125,6 @@
                 target="_blank" rel="noopener"
               {{ end }}
               class="hero-cta-alt btn-lg pl-md-4">
-
               {{ $alt_label | markdownify | emojify }}
               <i class="fas fa-angle-right" aria-hidden="true"></i>
 
@@ -142,7 +150,6 @@
     <p class="hero-note text-muted mb-3 mb-md-1">
       {{ $note | markdownify | emojify }}
     </p>
-
   {{ end }}
 
 {{/* 首页图片 */}}
@@ -157,7 +164,6 @@
 
       {{/* Cloudflare R2 外部图片 */}}
       {{ if $external_image }}
-
         <img
           src="{{ $external_image }}"
           alt="{{ $image_alt }}"
@@ -177,7 +183,6 @@
             <img
               src="{{ .RelPermalink }}"
               alt="{{ $image_alt }}">
-
           {{ else }}
 
             {{ $original := . }}
@@ -188,7 +193,6 @@
               {{ $resized := $original.Resize (printf "%dx" .) }}
               {{ $srcset = $srcset | append (printf "%s %dw" $resized.RelPermalink .) }}
             {{ end }}
-
             <img
               src="{{ $legacy.RelPermalink }}"
               srcset="{{ delimit $srcset "," }}"
