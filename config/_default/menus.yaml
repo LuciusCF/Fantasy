@@ -10,25 +10,25 @@ main:
 
   # 天之五绝
   - identifier: novel
-    name: "Caelum Five Supremes"
+    name: "Caelum 5 Supremes"
     url: post/
     weight: 20
     params:
       labels:
         zh: "天之五绝"
-        en: "Caelum Five Supremes"
-        ja: "天の五絶"
-        ko: "천상의 다섯 지존"
-        fr: "Les Cinq Suprêmes du Ciel"
-        es: "Los Cinco Supremos del Cielo"
-        ru: "Пятеро Верховных Неба"
-        th: "ห้าผู้สูงสุดแห่งสวรรค์"
-        vi: "Thiên Chi Ngũ Tuyệt"
-        pt-br: "Os Cinco Supremos do Céu"
-        id: "Lima Sosok Tertinggi Langit"
-        de: "Die Fünf Höchsten des Himmels"
-        it: "I Cinque Supremi del Cielo"
-        tr: "Göğün Beş Yücesi"
+        en: "Caelum 5 Supremes"
+        ja: "Caelum 5 Supremes"
+        ko: "Caelum 5 Supremes"
+        fr: "Caelum 5 Supremes"
+        es: "Caelum 5 Supremes"
+        ru: "Caelum 5 Supremes"
+        th: "Caelum 5 Supremes"
+        vi: "Caelum 5 Supremes"
+        pt-br: "Caelum 5 Supremes"
+        id: "Caelum 5 Supremes"
+        de: "Caelum 5 Supremes"
+        it: "Caelum 5 Supremes"
+        tr: "Caelum 5 Supremes"
 
   # 人物
   - identifier: people
