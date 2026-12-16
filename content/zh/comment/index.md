@@ -1,10 +1,9 @@
 ---
-
 title: 评论墙
 type: comment
 layout: comment
 translationKey: comment
-url: /comment/
+url: comment/
 commentable: false
 
 ---

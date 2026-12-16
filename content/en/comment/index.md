@@ -1,10 +1,9 @@
 ---
-
 title: Comment
 type: comment
 layout: comment
 translationKey: comment
-url: /en/comment/
+url: comment/
 commentable: false
 
 ---

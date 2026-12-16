@@ -3,7 +3,7 @@ title: Video
 type: video
 layout: video
 translationKey: video
-url: /video/
+url: video/
 
 video_groups:
 

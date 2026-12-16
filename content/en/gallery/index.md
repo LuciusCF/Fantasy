@@ -2,7 +2,8 @@
 title: Gallery
 type: gallery
 layout: gallery
-url: /gallery/
+translationKey: gallery
+url: gallery/
 
 # 是否自动汇总人物设定图
 
