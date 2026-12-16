@@ -1,7 +1,7 @@
 ---
 # Leave the homepage title empty to use the site title
 title:
-date: 2026-12-06
+date: 2026-12-16
 type: landing
 
 sections:
@@ -16,24 +16,23 @@ sections:
 
         [《天之五绝》入口](/post/)
 
-
-  - block: markdown
+  
+  - block: home-video
     content:
-      title: '宣传片PV1'
-      text: |
-        <div style="width: 100%; max-width: 960px; margin: 0 auto; aspect-ratio: 16/9;">
-          <iframe
-            style="width: 100%; height: 100%; display: block; border: 0;"
-            src="https://www.youtube.com/embed/iH41ikZM4A0?si=Lbya-J1oEVXxyMUq"
-            title="《天之幻想》概念宣传片PV1"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-          </iframe>
-        </div>
+      title: 宣传视频
+      text: ""
+      items:
+
+        - provider: youtube
+          id: "yM_JjeWyxYQ"
+          title: "《天之幻想》沪上王家篇宣传片"
+
+        - provider: youtube
+          id: "iH41ikZM4A0"
+          title: "《天之五绝》概念宣传片PV1"
+
     design:
       columns: '1'
-
-
 
   - block: collection
     content:

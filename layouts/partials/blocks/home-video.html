@@ -1,0 +1,259 @@
+
+{{ $block := .wcBlock }}
+{{ $items := $block.content.items }}
+{{ $is_zh := hasPrefix .wcPage.Site.Language.Lang "zh" }}
+
+<style>
+
+  .cf-home-video-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .cf-home-video-heading {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .cf-home-video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .cf-home-video-card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  .cf-home-video-player {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #000;
+    border-radius: 8px;
+  }
+
+  .cf-home-video-player iframe,
+  .cf-home-video-player video,
+  .cf-home-video-player img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    object-fit: contain;
+  }
+
+  .cf-home-video-info {
+    padding: 12px 8px;
+    text-align: center;
+  }
+
+  .cf-home-video-title {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.6;
+  }
+
+  .cf-home-video-description {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    line-height: 1.6;
+  }
+
+  .cf-home-video-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    text-align: center;
+  }
+
+  @media (max-width: 768px) {
+
+    .cf-home-video-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .cf-home-video-title {
+      font-size: 1rem;
+    }
+
+  }
+
+</style>
+
+{{ if $items }}
+
+<div class="cf-home-video-container">
+
+  {{ with $block.content.title }}
+
+    <h1 class="cf-home-video-heading">
+      {{ . }}
+    </h1>
+
+  {{ end }}
+
+  <div class="cf-home-video-grid">
+
+    {{ range $items }}
+
+      {{ $item := . }}
+      {{ $provider := lower ($item.provider | default "youtube") }}
+
+      {{ $embed_url := "" }}
+      {{ $video_url := "" }}
+      {{ $poster := "" }}
+      {{ $mime := $item.mime | default "" }}
+
+      {{ with $item.poster }}
+
+        {{ $poster = partial "asset-url.html" . }}
+
+      {{ end }}
+
+      {{ if eq $provider "youtube" }}
+
+        {{ with $item.id }}
+
+          {{ $embed_url = printf "https://www.youtube.com/embed/%s" . }}
+
+        {{ end }}
+
+      {{ else if eq $provider "bilibili" }}
+
+        {{ with $item.id }}
+
+          {{ $embed_url = printf "https://player.bilibili.com/player.html?bvid=%s&page=1&autoplay=0" . }}
+
+        {{ end }}
+
+      {{ else if eq $provider "vimeo" }}
+
+        {{ with $item.id }}
+
+          {{ $embed_url = printf "https://player.vimeo.com/video/%s" . }}
+
+        {{ end }}
+
+      {{ else if eq $provider "r2" }}
+
+        {{ with $item.path }}
+
+          {{ $video_url = partial "asset-url.html" . }}
+
+        {{ end }}
+
+      {{ else if eq $provider "direct" }}
+
+        {{ $video_url = $item.url | default "" }}
+
+      {{ else if or
+        (eq $provider "embed")
+        (eq $provider "stream")
+      }}
+
+        {{ $embed_url = $item.embed_url | default "" }}
+
+      {{ end }}
+
+      {{ with $item.embed_url }}
+
+        {{ $embed_url = . }}
+
+      {{ end }}
+
+      {{ if not (hasPrefix $embed_url "https://") }}
+        {{ $embed_url = "" }}
+      {{ end }}
+
+      {{ if not (hasPrefix $video_url "https://") }}
+        {{ $video_url = "" }}
+      {{ end }}
+
+      {{ if not (hasPrefix $poster "https://") }}
+        {{ $poster = "" }}
+      {{ end }}
+
+      <article class="cf-home-video-card">
+
+        <div class="cf-home-video-player">
+
+          {{ if $embed_url }}
+
+            <iframe
+              src="{{ $embed_url }}"
+              title="{{ $item.title }}"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share"
+              allowfullscreen>
+            </iframe>
+
+          {{ else if $video_url }}
+
+            <video
+              controls
+              playsinline
+              preload="none"
+              {{ with $poster }}poster="{{ . }}"{{ end }}
+            >
+
+              <source
+                src="{{ $video_url }}"
+                {{ with $mime }}type="{{ . }}"{{ end }}
+              >
+
+            </video>
+
+          {{ else }}
+
+            <div class="cf-home-video-placeholder">
+
+              {{ if $is_zh }}
+                视频暂不可播放
+              {{ else }}
+                Video unavailable
+              {{ end }}
+
+            </div>
+
+          {{ end }}
+
+        </div>
+
+        <div class="cf-home-video-info">
+
+          <h3 class="cf-home-video-title">
+            {{ $item.title }}
+          </h3>
+
+          {{ with $item.description }}
+
+            <div class="cf-home-video-description">
+              {{ . | markdownify }}
+            </div>
+
+          {{ end }}
+
+        </div>
+
+      </article>
+
+    {{ end }}
+
+  </div>
+
+</div>
+
+{{ end }}

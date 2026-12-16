@@ -1,14 +1,14 @@
 
 {{ define "main" }}
 
-{{/* Caelum Fantasy Multi-platform Video Gallery */}}
-
 {{ $groups := .Params.video_groups }}
 {{ $is_zh := hasPrefix .Site.Language.Lang "zh" }}
 {{ $watch_label := cond $is_zh "点击观看视频" "Watch Video" }}
 {{ $error_label := cond $is_zh "视频暂不可播放" "Video unavailable" }}
 
 <style>
+
+  /* 页面整体布局 */
 
   .cf-video-container {
     max-width: 1440px;
@@ -26,6 +26,8 @@
     margin: 20px auto;
     line-height: 1.8;
   }
+
+  /* 视频分类导航 */
 
   .cf-video-navigation {
     display: flex;
@@ -59,22 +61,29 @@
     border-bottom: 1px solid rgba(128,128,128,0.25);
   }
 
+  /* 视频网格：电脑端每行两个视频 */
+
   .cf-video-grid {
     display: grid;
-    grid-template-columns:
-      repeat(auto-fit, minmax(min(100%, 480px), 1fr));
-    gap: 28px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
     justify-items: center;
   }
 
   .cf-video-card {
+    box-sizing: border-box;
     width: 100%;
-    max-width: 960px;
+    min-width: 0;
+    max-width: 100%;
     overflow: hidden;
     border-radius: 8px;
     border: 1px solid rgba(128,128,128,0.18);
     box-shadow: 0 3px 12px rgba(0,0,0,0.08);
   }
+
+  /* 播放器：统一使用16:9比例 */
 
   .cf-video-player {
     position: relative;
@@ -85,7 +94,8 @@
   }
 
   .cf-video-player iframe,
-  .cf-video-player video {
+  .cf-video-player video,
+  .cf-video-player img {
     display: block;
     width: 100%;
     height: 100%;
@@ -99,12 +109,7 @@
     height: 100%;
   }
 
-  .cf-video-player img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-  }
+  /* 视频标题及介绍 */
 
   .cf-video-info {
     padding: 16px 18px;
@@ -129,6 +134,8 @@
     margin-bottom: 0;
   }
 
+  /* 视频无法播放或仅提供外链时的占位区域 */
+
   .cf-video-player .cf-video-placeholder {
     display: flex;
     align-items: center;
@@ -142,8 +149,9 @@
     padding: 20px;
   }
 
-  @media (max-width: 768px) {
+  /* 手机端自适应：每行一个视频 */
 
+  @media (max-width: 768px) {
     .cf-video-container {
       padding: 24px 16px 40px;
     }
@@ -156,51 +164,38 @@
     .cf-video-info {
       padding: 12px;
     }
-
   }
 
 </style>
 
 <div class="cf-video-container">
 
+  {{/* 页面标题及介绍 */}}
+
   <header class="cf-video-header">
-
     <h1>{{ .Title }}</h1>
-
     <div class="cf-video-description">
       {{ .Content }}
     </div>
-
   </header>
 
-  {{/* Category navigation */}}
+  {{/* 分类导航：自动隐藏空白分类 */}}
 
-  <nav class="cf-video-navigation">
-
+  <nav class="cf-video-navigation"
+       aria-label="{{ cond $is_zh "视频分类" "Video categories" }}">
     {{ range $index, $group := $groups }}
-
       {{ if $group.items }}
-
-        <a href="#video-{{ $index }}">
-          {{ $group.title }}
-        </a>
-
+        <a href="#video-{{ $index }}">{{ $group.title }}</a>
       {{ end }}
-
     {{ end }}
-
   </nav>
 
-  {{/* Video categories */}}
+  {{/* 按照配置顺序展示视频分类 */}}
 
   {{ range $index, $group := $groups }}
-
     {{ if $group.items }}
 
-      <section
-        id="video-{{ $index }}"
-        class="cf-video-section"
-      >
+      <section id="video-{{ $index }}" class="cf-video-section">
 
         <h2>{{ $group.title }}</h2>
 
@@ -208,103 +203,58 @@
 
           {{ range $group.items }}
 
+            {{/* 初始化视频参数，默认来源为YouTube */}}
+
             {{ $item := . }}
-
-            {{/* Default provider: YouTube */}}
-
             {{ $provider := lower ($item.provider | default "youtube") }}
-
             {{ $embed_url := "" }}
             {{ $video_url := "" }}
             {{ $watch_url := $item.watch_url | default "" }}
             {{ $poster := "" }}
             {{ $mime := $item.mime | default "" }}
 
-            {{/* Optional video poster */}}
+            {{/* 获取自定义视频封面 */}}
 
             {{ with $item.poster }}
-
               {{ $poster = partial "asset-url.html" . }}
-
             {{ end }}
 
-            {{/* YouTube */}}
+            {{/* 根据视频来源生成播放器地址 */}}
 
             {{ if eq $provider "youtube" }}
 
               {{ with $item.id }}
-
                 {{ $embed_url = printf "https://www.youtube.com/embed/%s" . }}
-
-                {{ if not $watch_url }}
-
-                  {{ $watch_url = printf "https://www.youtube.com/watch?v=%s" . }}
-
-                {{ end }}
-
+                {{ $watch_url = $watch_url | default (printf "https://www.youtube.com/watch?v=%s" .) }}
               {{ end }}
-
-            {{/* Bilibili */}}
 
             {{ else if eq $provider "bilibili" }}
 
               {{ with $item.id }}
-
                 {{ $embed_url = printf "https://player.bilibili.com/player.html?bvid=%s&page=1&autoplay=0" . }}
-
-                {{ if not $watch_url }}
-
-                  {{ $watch_url = printf "https://www.bilibili.com/video/%s/" . }}
-
-                {{ end }}
-
+                {{ $watch_url = $watch_url | default (printf "https://www.bilibili.com/video/%s/" .) }}
               {{ end }}
-
-            {{/* Vimeo */}}
 
             {{ else if eq $provider "vimeo" }}
 
               {{ with $item.id }}
-
                 {{ $embed_url = printf "https://player.vimeo.com/video/%s" . }}
-
-                {{ if not $watch_url }}
-
-                  {{ $watch_url = printf "https://vimeo.com/%s" . }}
-
-                {{ end }}
-
+                {{ $watch_url = $watch_url | default (printf "https://vimeo.com/%s" .) }}
               {{ end }}
-
-            {{/* Cloudflare R2 */}}
 
             {{ else if eq $provider "r2" }}
 
               {{ with $item.path }}
-
                 {{ $video_url = partial "asset-url.html" . }}
-
               {{ end }}
-
-            {{/* Direct video URL */}}
 
             {{ else if eq $provider "direct" }}
 
               {{ $video_url = $item.url | default "" }}
 
-            {{/* Cloudflare Stream */}}
-
-            {{ else if eq $provider "stream" }}
+            {{ else if or (eq $provider "stream") (eq $provider "embed") }}
 
               {{ $embed_url = $item.embed_url | default "" }}
-
-            {{/* General iframe player */}}
-
-            {{ else if eq $provider "embed" }}
-
-              {{ $embed_url = $item.embed_url | default "" }}
-
-            {{/* External link only */}}
 
             {{ else if eq $provider "link" }}
 
@@ -312,45 +262,35 @@
 
             {{ end }}
 
-            {{/* Explicit embed URL overrides generated URL */}}
+            {{/* 自定义嵌入地址优先于自动生成的地址 */}}
 
             {{ with $item.embed_url }}
-
               {{ $embed_url = . }}
-
             {{ end }}
 
-            {{/* Require HTTPS resources */}}
+            {{/* 安全检查：仅接受HTTPS资源 */}}
 
             {{ if not (hasPrefix $embed_url "https://") }}
-
               {{ $embed_url = "" }}
-
             {{ end }}
 
             {{ if not (hasPrefix $video_url "https://") }}
-
               {{ $video_url = "" }}
-
             {{ end }}
 
             {{ if not (hasPrefix $watch_url "https://") }}
-
               {{ $watch_url = "" }}
-
             {{ end }}
 
             {{ if not (hasPrefix $poster "https://") }}
-
               {{ $poster = "" }}
-
             {{ end }}
 
             <article class="cf-video-card">
 
               <div class="cf-video-player">
 
-                {{/* External embedded player */}}
+                {{/* 第三方平台嵌入播放器 */}}
 
                 {{ if $embed_url }}
 
@@ -363,7 +303,7 @@
                     allowfullscreen>
                   </iframe>
 
-                {{/* Native HTML5 video player */}}
+                {{/* Cloudflare R2及其他直接视频文件 */}}
 
                 {{ else if $video_url }}
 
@@ -371,52 +311,47 @@
                     controls
                     playsinline
                     preload="none"
-                    {{ with $poster }}poster="{{ . }}"{{ end }}
-                  >
+                    {{ with $poster }}poster="{{ . }}"{{ end }}>
 
                     <source
                       src="{{ $video_url }}"
-                      {{ with $mime }}type="{{ . }}"{{ end }}
-                    >
+                      {{ with $mime }}type="{{ . }}"{{ end }}>
 
                     {{ $error_label }}
 
                   </video>
 
-                {{/* External link with optional poster */}}
+                {{/* 不支持嵌入播放的视频：点击封面跳转 */}}
 
                 {{ else if $watch_url }}
 
                   {{ if $poster }}
 
-                    <a
-                      href="{{ $watch_url }}"
-                      target="_blank"
-                      rel="noopener"
-                      aria-label="{{ $watch_label }}"
-                    >
+                    <a href="{{ $watch_url }}"
+                       target="_blank"
+                       rel="noopener"
+                       aria-label="{{ $watch_label }}">
 
                       <img
                         src="{{ $poster }}"
                         alt="{{ $item.title }}"
                         loading="lazy"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                      >
+                        referrerpolicy="strict-origin-when-cross-origin">
 
                     </a>
 
                   {{ else }}
 
-                    <a
-                      href="{{ $watch_url }}"
-                      target="_blank"
-                      rel="noopener"
-                      class="cf-video-placeholder"
-                    >
+                    <a href="{{ $watch_url }}"
+                       target="_blank"
+                       rel="noopener"
+                       class="cf-video-placeholder">
                       {{ $watch_label }}
                     </a>
 
                   {{ end }}
+
+                {{/* 无有效视频地址时显示提示 */}}
 
                 {{ else }}
 
@@ -428,7 +363,7 @@
 
               </div>
 
-              {{/* Video title and description only */}}
+              {{/* 仅显示视频标题和介绍，不显示来源名称 */}}
 
               <div class="cf-video-info">
 
@@ -437,11 +372,9 @@
                 </h3>
 
                 {{ with $item.description }}
-
                   <div class="cf-video-caption">
                     {{ . | markdownify }}
                   </div>
-
                 {{ end }}
 
               </div>
@@ -455,7 +388,6 @@
       </section>
 
     {{ end }}
-
   {{ end }}
 
 </div>
