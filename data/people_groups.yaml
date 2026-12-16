@@ -27,19 +27,19 @@ groups:
     enabled: true
     labels:
       zh: "五绝"
-      en: "Five Supremes"
-      ja: "五絶"
-      ko: "오절"
-      fr: "Les Cinq"
-      es: "Los Cinco"
-      ru: "Великая пятёрка"
-      th: "ห้าผู้เป็นเลิศ"
-      vi: "Ngũ Tuyệt"
-      pt-br: "Os Cinco"
-      id: "Lima Terunggul"
-      de: "Die Fünf"
-      it: "I Cinque"
-      tr: "Beş Seçkin"
+      en: "5 Supremes"
+      ja: "5 Supremes"
+      ko: "5 Supremes"
+      fr: "5 Supremes"
+      es: "5 Supremes"
+      ru: "5 Supremes"
+      th: "5 Supremes"
+      vi: "5 Supremes"
+      pt-br: "5 Supremes"
+      id: "5 Supremes"
+      de: "5 Supremes"
+      it: "5 Supremes"
+      tr: "5 Supremes"
 
   - id: southeastern_army
     enabled: true
