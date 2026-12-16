@@ -1,22 +1,105 @@
-# Languages
-#   Create a section for each of your site's languages.
-#   Documentation: https://docs.hugoblox.com/reference/language/
 
-# Default language
-en:
-  languageCode: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
-  contentDir: content/en
+# 网站语言配置
+# weight 控制语言排列顺序
+# 尚未完成内容的语言暂时注释
 
-# Uncomment the lines below to configure your website in a second language.
+# 简体中文
 zh:
-  languageCode: zh
+  languageCode: zh-CN
+  languageName: "简体中文"
   contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+  weight: 10
+  hasCJKLanguage: true
+
+# 英语
+en:
+  languageCode: en-US
+  languageName: "English"
+  contentDir: content/en
+  weight: 20
+
+# 日语
+# ja:
+#   languageCode: ja-JP
+#   languageName: "日本語"
+#   contentDir: content/ja
+#   weight: 30
+#   hasCJKLanguage: true
+
+# 韩语
+# ko:
+#   languageCode: ko-KR
+#   languageName: "한국어"
+#   contentDir: content/ko
+#   weight: 40
+#   hasCJKLanguage: true
+
+# 法语
+# fr:
+#   languageCode: fr-FR
+#   languageName: "Français"
+#   contentDir: content/fr
+#   weight: 50
+
+# 西班牙语
+# es:
+#   languageCode: es
+#   languageName: "Español"
+#   contentDir: content/es
+#   weight: 60
+
+# 俄语
+# ru:
+#   languageCode: ru-RU
+#   languageName: "Русский"
+#   contentDir: content/ru
+#   weight: 70
+
+# 泰语
+# th:
+#   languageCode: th-TH
+#   languageName: "ไทย"
+#   contentDir: content/th
+#   weight: 80
+
+# 越南语
+# vi:
+#   languageCode: vi-VN
+#   languageName: "Tiếng Việt"
+#   contentDir: content/vi
+#   weight: 90
+
+# 巴西葡萄牙语
+# pt-br:
+#   languageCode: pt-BR
+#   languageName: "Português (Brasil)"
+#   contentDir: content/pt-br
+#   weight: 100
+
+# 印度尼西亚语
+# id:
+#   languageCode: id-ID
+#   languageName: "Bahasa Indonesia"
+#   contentDir: content/id
+#   weight: 110
+
+# 德语
+# de:
+#   languageCode: de-DE
+#   languageName: "Deutsch"
+#   contentDir: content/de
+#   weight: 120
+
+# 意大利语
+# it:
+#   languageCode: it-IT
+#   languageName: "Italiano"
+#   contentDir: content/it
+#   weight: 130
+
+# 土耳其语
+# tr:
+#   languageCode: tr-TR
+#   languageName: "Türkçe"
+#   contentDir: content/tr
+#   weight: 140

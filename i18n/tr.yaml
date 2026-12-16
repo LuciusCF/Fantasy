@@ -1,10 +1,10 @@
 # Caelum Fantasy — Türkçe
 # Custom interface translations / 自定义界面词条
-# Novel title translations are provisional / 小说译名可按官方译名调整
+# Novel titles follow the unified menu / 小说译名与统一菜单一致
 
 # Navigation / 导航
 cf_home: "Ana Sayfa"
-cf_novel: "Beş Seçkin"
+cf_novel: "Göğün Beş Yücesi"
 cf_people: "Karakterler"
 cf_gallery: "Galeri"
 cf_video: "Videolar"
@@ -37,3 +37,6 @@ cf_back_to_top: "Başa Dön"
 cf_gallery_categories: Galeri kategorileri
 cf_comment_rules_text: Lütfen yazara ve diğer okurlara saygı gösterin. Yorum yapmak için giriş yapmalısınız. Yorumlar moderatör onayından sonra yayımlanır.
 cf_comment_placeholder: Yorumunuz onaylandıktan sonra yayımlanacaktır.
+
+# Novel entrance / 小说入口
+cf_novel_entrance: "«Göğün Beş Yücesi» eserini oku"

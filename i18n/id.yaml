@@ -1,10 +1,10 @@
 # Caelum Fantasy — Bahasa Indonesia
 # Custom interface translations / 自定义界面词条
-# Novel title translations are provisional / 小说译名可按官方译名调整
+# Novel titles follow the unified menu / 小说译名与统一菜单一致
 
 # Navigation / 导航
 cf_home: "Beranda"
-cf_novel: "Lima Terunggul"
+cf_novel: "Lima Sosok Tertinggi Langit"
 cf_people: "Karakter"
 cf_gallery: "Galeri"
 cf_video: "Video"
@@ -37,3 +37,6 @@ cf_back_to_top: "Kembali ke Atas"
 cf_gallery_categories: Kategori galeri
 cf_comment_rules_text: Harap berdiskusi dengan sopan serta menghormati penulis dan pembaca lain. Anda harus masuk untuk berkomentar. Komentar akan diterbitkan setelah disetujui moderator.
 cf_comment_placeholder: Komentar Anda akan diterbitkan setelah disetujui.
+
+# Novel entrance / 小说入口
+cf_novel_entrance: "Baca «Lima Sosok Tertinggi Langit»"

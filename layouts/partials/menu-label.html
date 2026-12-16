@@ -1,0 +1,16 @@
+
+{{/* 获取当前网站语言 */}}
+{{ $lang := lower site.Language.Lang }}
+
+{{/* 默认使用菜单备用名称 */}}
+{{ $label := .Name }}
+
+{{/* 读取当前语言的菜单译名 */}}
+{{ with .Params }}
+  {{ with .labels }}
+    {{ $label = index . $lang | default .en | default $label }}
+  {{ end }}
+{{ end }}
+
+{{/* 返回菜单显示名称 */}}
+{{ return $label }}

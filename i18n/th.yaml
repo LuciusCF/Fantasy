@@ -1,10 +1,10 @@
 # Caelum Fantasy — ไทย
 # Custom interface translations / 自定义界面词条
-# Novel title translations are provisional / 小说译名可按官方译名调整
+# Novel titles follow the unified menu / 小说译名与统一菜单一致
 
 # Navigation / 导航
 cf_home: "หน้าแรก"
-cf_novel: "ห้าผู้เป็นเลิศ"
+cf_novel: "ห้าผู้สูงสุดแห่งสวรรค์"
 cf_people: "ตัวละคร"
 cf_gallery: "แกลเลอรี"
 cf_video: "วิดีโอ"
@@ -37,3 +37,6 @@ cf_back_to_top: "กลับขึ้นด้านบน"
 cf_gallery_categories: หมวดหมู่แกลเลอรี
 cf_comment_rules_text: โปรดแสดงความคิดเห็นอย่างสุภาพและเคารพผู้เขียนและผู้อ่านคนอื่น คุณต้องเข้าสู่ระบบเพื่อแสดงความคิดเห็น ความคิดเห็นจะเผยแพร่หลังจากผู้ดูแลอนุมัติ
 cf_comment_placeholder: ความคิดเห็นของคุณจะเผยแพร่หลังจากได้รับการอนุมัติ
+
+# Novel entrance / 小说入口
+cf_novel_entrance: "อ่าน «ห้าผู้สูงสุดแห่งสวรรค์»"

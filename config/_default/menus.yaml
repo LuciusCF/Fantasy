@@ -1,33 +1,141 @@
-# Navigation Links
-#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
-#     desired widget in your `content/home/` folder.
-#   The weight parameter defines the order that the links will appear in.
+
+# 网站统一多语言导航菜单
+# identifier：菜单唯一标识
+# name：备用显示名称
+# url：相对链接，自动适配当前语言
+# weight：排列顺序，数值越小越靠前
+# params.labels：各语言显示名称
 
 main:
-  #- name: Tour
-   # url: tour
-   # weight: 10
-  - name: Caelum Top Five
-    url: post
+
+  # 天之五绝
+  - identifier: novel
+    name: "Caelum Five Supremes"
+    url: post/
     weight: 20
-  - name: Character
-    url: people
+    params:
+      labels:
+        zh: "天之五绝"
+        en: "Caelum Five Supremes"
+        ja: "天の五絶"
+        ko: "천상의 다섯 지존"
+        fr: "Les Cinq Suprêmes du Ciel"
+        es: "Los Cinco Supremos del Cielo"
+        ru: "Пятеро Верховных Неба"
+        th: "ห้าผู้สูงสุดแห่งสวรรค์"
+        vi: "Thiên Chi Ngũ Tuyệt"
+        pt-br: "Os Cinco Supremos do Céu"
+        id: "Lima Sosok Tertinggi Langit"
+        de: "Die Fünf Höchsten des Himmels"
+        it: "I Cinque Supremi del Cielo"
+        tr: "Göğün Beş Yücesi"
+
+  # 人物
+  - identifier: people
+    name: "Character"
+    url: people/
     weight: 30
-  #- name: Events
-   # url: event
-   # weight: 40
-  #- name: Publications
-   # url: publication
-    #weight: 50
-  - name: Video
-    url: video
+    params:
+      labels:
+        zh: "人物"
+        en: "Character"
+        ja: "登場人物"
+        ko: "등장인물"
+        fr: "Personnages"
+        es: "Personajes"
+        ru: "Персонажи"
+        th: "ตัวละคร"
+        vi: "Nhân vật"
+        pt-br: "Personagens"
+        id: "Karakter"
+        de: "Figuren"
+        it: "Personaggi"
+        tr: "Karakterler"
+
+  # 视频
+  - identifier: video
+    name: "Video"
+    url: video/
     weight: 60
-  - name: Gallery
-    url: gallery
+    params:
+      labels:
+        zh: "视频"
+        en: "Video"
+        ja: "動画"
+        ko: "동영상"
+        fr: "Vidéos"
+        es: "Videos"
+        ru: "Видео"
+        th: "วิดีโอ"
+        vi: "Video"
+        pt-br: "Vídeos"
+        id: "Video"
+        de: "Videos"
+        it: "Video"
+        tr: "Videolar"
+
+  # 画廊
+  - identifier: gallery
+    name: "Gallery"
+    url: gallery/
     weight: 70
-  - name: Comment
-    url: comment
+    params:
+      labels:
+        zh: "画廊"
+        en: "Gallery"
+        ja: "ギャラリー"
+        ko: "갤러리"
+        fr: "Galerie"
+        es: "Galería"
+        ru: "Галерея"
+        th: "แกลเลอรี"
+        vi: "Thư viện ảnh"
+        pt-br: "Galeria"
+        id: "Galeri"
+        de: "Galerie"
+        it: "Galleria"
+        tr: "Galeri"
+
+  # 评论墙
+  - identifier: comment
+    name: "Comment"
+    url: comment/
     weight: 80
-  - name: Contact
-    url: contact
+    params:
+      labels:
+        zh: "评论墙"
+        en: "Comment"
+        ja: "コメント"
+        ko: "댓글"
+        fr: "Commentaires"
+        es: "Comentarios"
+        ru: "Комментарии"
+        th: "ความคิดเห็น"
+        vi: "Bình luận"
+        pt-br: "Comentários"
+        id: "Komentar"
+        de: "Kommentare"
+        it: "Commenti"
+        tr: "Yorumlar"
+
+  # 联系作者
+  - identifier: contact
+    name: "Contact"
+    url: contact/
     weight: 90
+    params:
+      labels:
+        zh: "联系作者"
+        en: "Contact"
+        ja: "作者へのお問い合わせ"
+        ko: "작가에게 문의"
+        fr: "Contacter l’auteur"
+        es: "Contactar al autor"
+        ru: "Связаться с автором"
+        th: "ติดต่อผู้เขียน"
+        vi: "Liên hệ tác giả"
+        pt-br: "Contato com o autor"
+        id: "Hubungi Penulis"
+        de: "Autor kontaktieren"
+        it: "Contatta l’autore"
+        tr: "Yazarla İletişim"

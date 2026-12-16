@@ -10,17 +10,16 @@ sections:
       title:         
       image:
         path: "image/home/sky-palace.webp"
-        alt: "天之五绝"
+        alt_i18n: cf_novel
       text: |
         《天之幻想》是一个奇幻类故事，发生在虚构的架空世界——光影世界，通过主角们的视角逐步揭开了这个独特的幻想世界的种种奥秘。该系列分为三部分，第一部分为《天之五绝》。
 
-        [《天之五绝》入口](/post/)
+        {{< i18n_novel_link >}}
 
 
   - block: home-video
     content:
-      title: 宣传视频
-      text: ""
+      title_i18n: cf_featured_videos
       items:
 
         - provider: youtube

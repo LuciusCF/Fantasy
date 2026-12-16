@@ -10,16 +10,16 @@ sections:
       title:         
       image:
         path: "image/home/sky-palace.webp"
-        alt: "Caelum Top Five"
+        alt_i18n: cf_novel
       text: |
-        《Caelum Fantasy》 is a fantasy story set in a fictional, invented realm known as the "Lidow World". Through the perspectives of the protagonists, the various mysteries of this unique fantasy world are gradually unveiled. The series is divided into three parts, the first of which is 《Caelum Top Five》.
+        《Caelum Fantasy》 is a fantasy story set in a fictional, invented realm known as the "Lidow World". Through the perspectives of the protagonists, the various mysteries of this unique fantasy world are gradually unveiled. The series is divided into three parts, the first of which is 《Caelum Five Supremes》.
 
-        [《Caelum Top Five》Entrance](/post/)
+        {{< i18n_novel_link >}}
 
 
   - block: home-video
     content:
-      title: Video
+      title_i18n: cf_featured_videos
       text: ""
       items:
 

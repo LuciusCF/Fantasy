@@ -1,6 +1,6 @@
 # Caelum Fantasy — 简体中文
 # Custom interface translations / 自定义界面词条
-# Novel title translations are provisional / 小说译名可按官方译名调整
+# Novel titles follow the unified menu / 小说译名与统一菜单一致
 
 # Navigation / 导航
 cf_home: "首页"
@@ -37,3 +37,6 @@ cf_back_to_top: "返回顶部"
 cf_gallery_categories: 画廊分类
 cf_comment_rules_text: 请文明交流，尊重作者及其他读者。评论需要登录，并经管理员审核后公开。
 cf_comment_placeholder: 欢迎留言。评论将在审核通过后公开。
+
+# Novel entrance / 小说入口
+cf_novel_entrance: "《天之五绝》入口"

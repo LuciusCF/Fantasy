@@ -1,0 +1,506 @@
+
+{{/* 多语言网站导航栏，基于 Hugo Blox 导航栏结构 */}}
+{{/* https://github.com/HugoBlox/hugo-blox-builder */}}
+
+{{/* 初始化页面及导航栏配置 */}}
+{{ $page := . }}
+{{ $header := site.Params.header | default (dict) }}
+{{ $navbar := $header.navbar | default (dict) }}
+
+{{/* 导航栏功能开关 */}}
+{{ $show_navbar := true }}
+{{ $show_logo := true }}
+{{ $show_search := true }}
+{{ $show_day_night := true }}
+{{ $show_translations := true }}
+{{ $highlight_active_link := true }}
+{{ $show_current_language := false }}
+
+{{ if isset $navbar "enable" }}
+  {{ $show_navbar = $navbar.enable }}
+{{ end }}
+
+{{ if isset $navbar "show_logo" }}
+  {{ $show_logo = $navbar.show_logo }}
+{{ end }}
+
+{{ if isset $navbar "show_search" }}
+  {{ $show_search = $navbar.show_search }}
+{{ end }}
+
+{{ if isset $navbar "show_day_night" }}
+  {{ $show_day_night = $navbar.show_day_night }}
+{{ end }}
+
+{{ if isset $navbar "show_translations" }}
+  {{ $show_translations = $navbar.show_translations }}
+{{ end }}
+
+{{ if isset $navbar "highlight_active_link" }}
+  {{ $highlight_active_link = $navbar.highlight_active_link }}
+{{ end }}
+
+{{ if isset $navbar "show_language" }}
+  {{ $show_current_language = $navbar.show_language }}
+{{ end }}
+
+{{/* 允许单独页面覆盖导航栏显示设置 */}}
+{{ with $page.Params.header }}
+  {{ with .navbar }}
+    {{ if isset . "enable" }}
+      {{ $show_navbar = .enable }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ if $show_navbar }}
+
+  {{/* 获取网站 Logo，沿用现有 Logo 资源处理机制 */}}
+  {{ $logo := "" }}
+
+  {{ if $show_logo }}
+    {{ if or (fileExists "assets/media/logo.png") (fileExists "assets/media/logo.svg") }}
+      {{ $logo = partial "blox-core/functions/get_logo" (dict "constraint" "max_height" "size" 70) }}
+    {{ end }}
+  {{ end }}
+
+  {{ $logo_size := $header.image | default (dict) }}
+  {{ $align_menu := $navbar.align | default "l" }}
+
+  {{/* 获取当前语言的菜单及语言名称字典 */}}
+  {{ $main_menu := site.Menus.main }}
+  {{ $right_menu := site.Menus.main_right }}
+  {{ $language_names := site.Data.i18n.languages | default (dict) }}
+
+  {{/* 判断当前页面是否为首页或区块页面 */}}
+  {{ $is_widget_page := or $page.IsHome (eq $page.Type "widget_page") }}
+
+<header>
+
+  <nav
+    id="navbar-main"
+    class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar">
+
+    <div class="container-xl">
+
+      {{/* 电脑端 Logo */}}
+
+      {{ if $show_logo }}
+
+        <div class="d-none d-lg-inline-flex">
+
+          <a class="navbar-brand" href="{{ site.Home.RelPermalink }}">
+
+            {{ with $logo }}
+
+              <img
+                src="{{ .RelPermalink }}"
+                alt="{{ site.Title }}"
+                {{ with $logo_size.width }}width="{{ . }}"{{ end }}
+                {{ with $logo_size.height }}height="{{ . }}"{{ end }}>
+
+            {{ else }}
+
+              {{ site.Title }}
+
+            {{ end }}
+
+          </a>
+
+        </div>
+
+      {{ end }}
+
+      {{/* 手机端折叠菜单按钮 */}}
+
+      {{ if or $main_menu $right_menu }}
+
+        <button
+          type="button"
+          class="navbar-toggler"
+          data-toggle="collapse"
+          data-target="#navbar-content"
+          aria-controls="navbar-content"
+          aria-expanded="false"
+          aria-label="{{ i18n "toggle_navigation" | default "Toggle navigation" }}">
+
+          <span>
+            <i class="fas fa-bars" aria-hidden="true"></i>
+          </span>
+
+        </button>
+
+      {{ end }}
+
+      {{/* 手机端 Logo */}}
+
+      {{ if $show_logo }}
+
+        <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+
+          <a class="navbar-brand" href="{{ site.Home.RelPermalink }}">
+
+            {{ with $logo }}
+
+              <img
+                src="{{ .RelPermalink }}"
+                alt="{{ site.Title }}"
+                {{ with $logo_size.width }}width="{{ . }}"{{ end }}
+                {{ with $logo_size.height }}height="{{ . }}"{{ end }}>
+
+            {{ else }}
+
+              {{ site.Title }}
+
+            {{ end }}
+
+          </a>
+
+        </div>
+
+      {{ end }}
+
+      {{/* 主导航栏及排列方向 */}}
+
+      <div
+        id="navbar-content"
+        class="navbar-collapse main-menu-item collapse {{ if eq $align_menu "c" }}justify-content-center{{ else if eq $align_menu "r" }}justify-content-end{{ else }}justify-content-start{{ end }}">
+
+        <ul class="navbar-nav d-md-inline-flex">
+
+          {{ range $main_menu }}
+
+            {{ $entry := . }}
+
+            {{/* 支持下拉菜单 */}}
+
+            {{ if $entry.HasChildren }}
+
+              <li class="nav-item dropdown">
+
+                <a
+                  href="#"
+                  class="nav-link dropdown-toggle"
+                  data-toggle="dropdown"
+                  aria-haspopup="true"
+                  aria-expanded="false">
+
+                  {{- $entry.Pre -}}
+                  <span>{{ partial "menu-label.html" $entry }}</span>
+                  {{- $entry.Post -}}
+
+                  <span class="caret"></span>
+
+                </a>
+
+                <div class="dropdown-menu">
+
+                  {{ range $entry.Children }}
+
+                    {{ $child := . }}
+                    {{ $href := $child.URL | relLangURL }}
+                    {{ $external := or (hasPrefix $child.URL "https://") (hasPrefix $child.URL "http://") }}
+
+                    <a
+                      class="dropdown-item"
+                      href="{{ $href }}"
+                      {{ if $page.IsHome }}data-target="{{ $child.URL }}"{{ end }}
+                      {{ if $external }}target="_blank" rel="noopener"{{ end }}>
+
+                      {{- $child.Pre -}}
+                      <span>{{ partial "menu-label.html" $child }}</span>
+                      {{- $child.Post -}}
+
+                    </a>
+
+                  {{ end }}
+
+                </div>
+
+              </li>
+
+            {{ else }}
+
+              {{/* 普通导航按钮 */}}
+
+              {{ $href := $entry.URL | relLangURL }}
+              {{ $external := or (hasPrefix $entry.URL "https://") (hasPrefix $entry.URL "http://") }}
+
+              {{/* 判断当前页面与菜单链接的关系 */}}
+
+              {{ $active := false }}
+              {{ $same_page := false }}
+              {{ $hash := "" }}
+              {{ $hash_matches := findRE "#.+" $entry.URL }}
+
+              {{ if $hash_matches }}
+
+                {{ $hash = index $hash_matches 0 }}
+
+              {{ end }}
+
+              {{ if not $external }}
+
+                {{ $menu_path := replace $href $hash "" }}
+                {{ $menu_path = strings.TrimSuffix "/" $menu_path }}
+                {{ $current_path := strings.TrimSuffix "/" $page.RelPermalink }}
+                {{ $home_path := strings.TrimSuffix "/" site.Home.RelPermalink }}
+
+                {{ if eq $menu_path $home_path }}
+
+                  {{ $active = $page.IsHome }}
+
+                {{ else if $menu_path }}
+
+                  {{ $active = or
+                    (eq $current_path $menu_path)
+                    (hasPrefix $current_path (printf "%s/" $menu_path))
+                  }}
+
+                {{ end }}
+
+                {{ $same_page = eq $current_path $menu_path }}
+
+                {{ if and (hasPrefix $entry.URL "#") $page.IsHome }}
+
+                  {{ $same_page = true }}
+
+                {{ end }}
+
+              {{ end }}
+
+              <li class="nav-item">
+
+                <a
+                  class="nav-link{{ if and $highlight_active_link $active }} active{{ end }}"
+                  href="{{ $href }}"
+                  {{ if and $is_widget_page $same_page $hash }}data-target="{{ $hash }}"{{ end }}
+                  {{ if $external }}target="_blank" rel="noopener"{{ end }}>
+
+                  {{- $entry.Pre -}}
+                  <span>{{ partial "menu-label.html" $entry }}</span>
+                  {{- $entry.Post -}}
+
+                </a>
+
+              </li>
+
+            {{ end }}
+
+          {{ end }}
+
+          {{/* 右侧独立菜单 */}}
+
+          {{ if and $right_menu (eq $align_menu "l") }}
+
+            </ul>
+            <ul class="navbar-nav ml-md-auto">
+
+          {{ end }}
+
+          {{ range $right_menu }}
+
+            {{ $entry := . }}
+            {{ $external := or (hasPrefix $entry.URL "https://") (hasPrefix $entry.URL "http://") }}
+
+            <li class="nav-item">
+
+              <a
+                class="nav-link"
+                href="{{ $entry.URL | relLangURL }}"
+                {{ if $page.IsHome }}data-target="{{ $entry.URL }}"{{ end }}
+                {{ if $external }}target="_blank" rel="noopener"{{ end }}>
+
+                {{- $entry.Pre -}}
+                <span>{{ partial "menu-label.html" $entry }}</span>
+                {{- $entry.Post -}}
+
+              </a>
+
+            </li>
+
+          {{ end }}
+
+        </ul>
+
+      </div>
+
+      {{/* 导航栏右侧功能图标 */}}
+
+      <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+        {{/* 作者社交链接 */}}
+
+        {{ $authors := where site.Pages "Section" "authors" }}
+        {{ $superusers := where $authors ".Params.superuser" true }}
+
+        {{ range $superusers }}
+
+          {{ with .Params.social }}
+
+            {{ range where . ".display.header" true }}
+
+              {{ $social := partial "functions/get_social_link" . }}
+
+              <li class="nav-item d-none d-lg-inline-flex">
+
+                <a
+                  class="nav-link"
+                  href="{{ $social.link | safeURL }}"
+                  {{ with $social.tooltip }}
+                    data-toggle="tooltip"
+                    data-placement="bottom"
+                    title="{{ . }}"
+                  {{ end }}
+                  {{ $social.target | safeHTMLAttr }}
+                  aria-label="{{ $social.aria_label }}">
+
+                  <i
+                    class="{{ $social.icon_pack }} {{ $social.pack_prefix }}-{{ $social.icon }}"
+                    aria-hidden="true">
+                  </i>
+
+                </a>
+
+              </li>
+
+            {{ end }}
+
+          {{ end }}
+
+        {{ end }}
+
+        {{/* 网站搜索 */}}
+
+        {{ $search_provider := site.Params.features.search.provider | default "" }}
+
+        {{ if and $show_search $search_provider (ne (lower $search_provider) "docsearch") }}
+
+          <li class="nav-item">
+
+            <a
+              class="nav-link js-search"
+              href="#"
+              aria-label="{{ i18n "search" | default "Search" }}">
+
+              <i class="fas fa-search" aria-hidden="true"></i>
+
+            </a>
+
+          </li>
+
+        {{ end }}
+
+        {{/* 深色与浅色模式切换 */}}
+
+        {{ $has_day_night_themes := and site.Params.appearance.theme_day site.Params.appearance.theme_night }}
+
+        {{ if and $show_day_night $has_day_night_themes }}
+
+          <li class="nav-item dropdown theme-dropdown">
+
+            <a
+              href="#"
+              class="nav-link"
+              data-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-label="{{ i18n "theme_selector" | default "Display preferences" }}">
+
+              <i class="fas fa-moon" aria-hidden="true"></i>
+
+            </a>
+
+            <div class="dropdown-menu">
+
+              <a href="#" class="dropdown-item js-set-theme-light">
+                <span>{{ i18n "theme_light" | default "Light" }}</span>
+              </a>
+
+              <a href="#" class="dropdown-item js-set-theme-dark">
+                <span>{{ i18n "theme_dark" | default "Dark" }}</span>
+              </a>
+
+              <a href="#" class="dropdown-item js-set-theme-auto">
+                <span>{{ i18n "theme_auto" | default "Automatic" }}</span>
+              </a>
+
+            </div>
+
+          </li>
+
+        {{ end }}
+
+        {{/* 多语言切换菜单 */}}
+
+        {{ if and $show_translations $page.IsTranslated }}
+
+          {{ $current_lang := lower $page.Lang }}
+          {{ $current_name := index $language_names $current_lang | default $page.Lang }}
+
+          <li class="nav-item dropdown i18n-dropdown">
+
+            <a
+              href="#"
+              class="nav-link{{ if $show_current_language }} dropdown-toggle{{ end }}"
+              data-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-label="{{ i18n "languages" | default "Languages" }}">
+
+              <i class="fas fa-globe mr-1" aria-hidden="true"></i>
+
+              {{ if $show_current_language }}
+
+                <span class="d-none d-lg-inline">
+                  {{ $current_name }}
+                </span>
+
+              {{ end }}
+
+            </a>
+
+            <div class="dropdown-menu">
+
+              {{/* 当前语言 */}}
+
+              <div class="dropdown-item dropdown-item-active">
+
+                <span>{{ $current_name }}</span>
+
+              </div>
+
+              {{/* 当前页面的其他语言版本 */}}
+
+              {{ range $page.Translations }}
+
+                {{ $translated_lang := lower .Lang }}
+                {{ $translated_name := index $language_names $translated_lang | default .Lang }}
+
+                <a
+                  class="dropdown-item"
+                  href="{{ .Permalink }}"
+                  hreflang="{{ .Language.LanguageCode }}"
+                  {{ if $page.IsHome }}data-target="{{ .RelPermalink }}"{{ end }}>
+
+                  <span>{{ $translated_name }}</span>
+
+                </a>
+
+              {{ end }}
+
+            </div>
+
+          </li>
+
+        {{ end }}
+
+      </ul>
+
+    </div>
+
+  </nav>
+
+</header>
+
+{{ end }}

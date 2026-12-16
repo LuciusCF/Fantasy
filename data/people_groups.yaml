@@ -23,11 +23,11 @@
 
 groups:
 
-  - id: top_five
+  - id: five_supremes
     enabled: true
     labels:
       zh: "五绝"
-      en: "Top Five"
+      en: "Five Supremes"
       ja: "五絶"
       ko: "오절"
       fr: "Les Cinq"

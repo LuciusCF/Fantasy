@@ -1,10 +1,10 @@
 # Caelum Fantasy — Italiano
 # Custom interface translations / 自定义界面词条
-# Novel title translations are provisional / 小说译名可按官方译名调整
+# Novel titles follow the unified menu / 小说译名与统一菜单一致
 
 # Navigation / 导航
 cf_home: "Home"
-cf_novel: "I Cinque"
+cf_novel: "I Cinque Supremi del Cielo"
 cf_people: "Personaggi"
 cf_gallery: "Galleria"
 cf_video: "Video"
@@ -37,3 +37,6 @@ cf_back_to_top: "Torna in alto"
 cf_gallery_categories: Categorie della galleria
 cf_comment_rules_text: Rispetta l’autore e gli altri lettori. Per commentare è necessario accedere. I commenti vengono pubblicati dopo la moderazione.
 cf_comment_placeholder: Il tuo commento sarà pubblicato dopo l’approvazione.
+
+# Novel entrance / 小说入口
+cf_novel_entrance: "Leggi «I Cinque Supremi del Cielo»"

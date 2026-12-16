@@ -1,6 +1,6 @@
 # Caelum Fantasy — 日本語
 # Custom interface translations / 自定义界面词条
-# Novel title translations are provisional / 小说译名可按官方译名调整
+# Novel titles follow the unified menu / 小说译名与统一菜单一致
 
 # Navigation / 导航
 cf_home: "ホーム"
@@ -37,3 +37,6 @@ cf_back_to_top: "ページの先頭へ"
 cf_gallery_categories: ギャラリーのカテゴリー
 cf_comment_rules_text: 作者や他の読者を尊重し、礼儀正しく交流してください。コメントにはログインが必要で、管理者の承認後に公開されます。
 cf_comment_placeholder: コメントをお寄せください。承認後に公開されます。
+
+# Novel entrance / 小说入口
+cf_novel_entrance: "『天の五絶』入口"

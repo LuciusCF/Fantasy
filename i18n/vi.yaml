@@ -1,6 +1,6 @@
 # Caelum Fantasy — Tiếng Việt
 # Custom interface translations / 自定义界面词条
-# Novel title translations are provisional / 小说译名可按官方译名调整
+# Novel titles follow the unified menu / 小说译名与统一菜单一致
 
 # Navigation / 导航
 cf_home: "Trang chủ"
@@ -37,3 +37,6 @@ cf_back_to_top: "Về đầu trang"
 cf_gallery_categories: Danh mục thư viện ảnh
 cf_comment_rules_text: Vui lòng trao đổi lịch sự, tôn trọng tác giả và các độc giả khác. Bạn cần đăng nhập để bình luận. Bình luận sẽ được công khai sau khi quản trị viên duyệt.
 cf_comment_placeholder: Bình luận của bạn sẽ được đăng sau khi được duyệt.
+
+# Novel entrance / 小说入口
+cf_novel_entrance: "Đọc «Thiên Chi Ngũ Tuyệt»"

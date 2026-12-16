@@ -1,10 +1,10 @@
 # Caelum Fantasy — Español
 # Custom interface translations / 自定义界面词条
-# Novel title translations are provisional / 小说译名可按官方译名调整
+# Novel titles follow the unified menu / 小说译名与统一菜单一致
 
 # Navigation / 导航
 cf_home: "Inicio"
-cf_novel: "Los Cinco"
+cf_novel: "Los Cinco Supremos del Cielo"
 cf_people: "Personajes"
 cf_gallery: "Galería"
 cf_video: "Videos"
@@ -37,3 +37,6 @@ cf_back_to_top: "Volver arriba"
 cf_gallery_categories: Categorías de la galería
 cf_comment_rules_text: Respeta al autor y a los demás lectores. Debes iniciar sesión para comentar. Los comentarios se publican tras su moderación.
 cf_comment_placeholder: Tu comentario se publicará tras su aprobación.
+
+# Novel entrance / 小说入口
+cf_novel_entrance: "Leer «Los Cinco Supremos del Cielo»"

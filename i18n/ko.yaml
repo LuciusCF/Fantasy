@@ -1,10 +1,10 @@
 # Caelum Fantasy — 한국어
 # Custom interface translations / 自定义界面词条
-# Novel title translations are provisional / 小说译名可按官方译名调整
+# Novel titles follow the unified menu / 小说译名与统一菜单一致
 
 # Navigation / 导航
 cf_home: "홈"
-cf_novel: "천의 오절"
+cf_novel: "천상의 다섯 지존"
 cf_people: "등장인물"
 cf_gallery: "갤러리"
 cf_video: "동영상"
@@ -37,3 +37,6 @@ cf_back_to_top: "맨 위로"
 cf_gallery_categories: 갤러리 분류
 cf_comment_rules_text: 작가와 다른 독자를 존중하며 예의를 지켜 주세요. 댓글을 작성하려면 로그인해야 하며, 관리자 승인 후 공개됩니다.
 cf_comment_placeholder: 댓글을 남겨 주세요. 승인 후 공개됩니다.
+
+# Novel entrance / 小说入口
+cf_novel_entrance: "《천상의 다섯 지존》 읽기"
