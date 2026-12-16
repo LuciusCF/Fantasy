@@ -88,6 +88,6 @@ gallery:
 
 ###### 身高：
 
-170厘米
+168厘米
 
 {{< character_gallery >}}
