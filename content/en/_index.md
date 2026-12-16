@@ -1,25 +1,42 @@
 ---
 # Leave the homepage title empty to use the site title
 title:
-date: 2022-10-24
+date: 2026-12-16
 type: landing
 
 sections:
   - block: hero
     content:
-      title: |
-        Wowchemy
-        Research Group
+      title:         
       image:
-        filename: welcome.jpeg
+        path: "image/home/sky-palace.webp"
+        alt: "Caelum Top Five"
       text: |
-        <br>
+        《Caelum Fantasy》 is a fantasy story set in a fictional, invented realm known as the "Lidow World". Through the perspectives of the protagonists, the various mysteries of this unique fantasy world are gradually unveiled. The series is divided into three parts, the first of which is 《Caelum Top Five》.
 
-        The **Wowchemy Research Group** has been a center of excellence for Artificial Intelligence research, teaching, and practice since its founding in 2016.
+        [《Caelum Top Five》Entrance](/post/)
+
+
+  - block: home-video
+    content:
+      title: Video
+      text: ""
+      items:
+
+        - provider: youtube
+          id: "b3pAX0hNTqA"
+          title: "《Caelum Fantasy》“Wang Clan of Shanghai”PV"
+
+        - provider: youtube
+          id: "iH41ikZM4A0"
+          title: "《Caelum Fantasy》Concept PV1"
+
+    design:
+      columns: '1'
 
   - block: collection
     content:
-      title: Latest News
+      title: Latest Post
       subtitle:
       text:
       count: 5
@@ -36,45 +53,4 @@ sections:
       view: card
       columns: '1'
 
-  - block: markdown
-    content:
-      title:
-      subtitle: ''
-      text:
-    design:
-      columns: '1'
-      background:
-        image: 
-          filename: coders.jpg
-          filters:
-            brightness: 1
-          parallax: false
-          position: center
-          size: cover
-          text_color_light: true
-      spacing:
-        padding: ['20px', '0', '20px', '0']
-      css_class: fullscreen
-
-  - block: collection
-    content:
-      title: Latest Preprints
-      text: ""
-      count: 5
-      filters:
-        folders:
-          - publication
-        publication_type: 'article'
-    design:
-      view: citation
-      columns: '1'
-
-  - block: markdown
-    content:
-      title:
-      subtitle:
-      text: |
-        {{% cta cta_link="./people/" cta_text="Meet the team →" %}}
-    design:
-      columns: '1'
 ---
