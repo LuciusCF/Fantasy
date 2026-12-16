@@ -34,12 +34,28 @@
   {{ errorf "Missing or empty data/people_groups.yaml" }}
 {{ end }}
 
+{{/* 分类显示开关：默认显示，enabled: false 时隐藏 */}}
+{{ $enabled_groups := slice }}
+
+{{ range $groups }}
+  {{ $enabled := true }}
+
+  {{ if isset . "enabled" }}
+    {{ $enabled = .enabled }}
+  {{ end }}
+
+  {{ if $enabled }}
+    {{ $enabled_groups = $enabled_groups | append . }}
+  {{ end }}
+{{ end }}
+
+{{ $groups = $enabled_groups }}
+
 {{/* 获取当前语言版本的人物资料 */}}
 {{ $authors := where $page.Site.Pages "Section" "authors" }}
 
 {{/* 人物排序设置：默认按照权重升序排列 */}}
 {{ $sort_by := $block.content.sort_by | default "Weight" }}
-{{ $sort_by = partial "blox-core/functions/get_sort_by_parameter" $sort_by }}
 {{ $sort_ascending := true }}
 
 {{ if isset $block.content "sort_ascending" }}
@@ -47,6 +63,11 @@
 {{ end }}
 
 {{ $sort_order := cond $sort_ascending "asc" "desc" }}
+
+{{/* 非权重排序继续使用 Hugo Blox 原有排序函数 */}}
+{{ if ne (lower $sort_by) "weight" }}
+  {{ $sort_by = partial "blox-core/functions/get_sort_by_parameter" $sort_by }}
+{{ end }}
 
 <div class="row justify-content-center people-widget">
 
@@ -68,7 +89,7 @@
     </div>
   {{ end }}
 
-  {{/* 按照分类字典中的顺序展示人物 */}}
+  {{/* 按照分类字典中的顺序展示已启用的分类 */}}
   {{ range $groups }}
 
     {{ $group := . }}
@@ -76,7 +97,7 @@
     {{/* 获取当前语言的分类名称，缺少译名时使用英文 */}}
     {{ $label := index $group.labels $lang | default $group.labels.en | default $group.id }}
 
-    {{/* 兼容统一分类ID、多语言名称及历史别名 */}}
+    {{/* 兼容统一分类 ID、多语言名称及历史别名 */}}
     {{ $keys := slice $group.id }}
 
     {{ range $group.labels }}
@@ -92,8 +113,8 @@
     {{/* 筛选属于当前分类的人物 */}}
     {{ $query := where $authors ".Params.user_groups" "intersect" $keys }}
 
-    {{/* 人物排序：权重排序使用Hugo原生ByWeight方法 */}}
-    {{ if eq $sort_by "Weight" }}
+    {{/* 人物排序：权重排序使用 Hugo 原生 ByWeight 方法 */}}
+    {{ if eq (lower $sort_by) "weight" }}
 
       {{ $query = $query.ByWeight }}
 
@@ -122,12 +143,12 @@
         {{ $link := .RelPermalink }}
         {{ $src := "" }}
 
-        {{/* 优先使用Cloudflare R2头像 */}}
+        {{/* 优先使用 Cloudflare R2 头像 */}}
         {{ with .Params.avatar_path }}
           {{ $src = partial "asset-url.html" . }}
         {{ end }}
 
-        {{/* R2头像未配置时，使用Gravatar或本地头像 */}}
+        {{/* R2 头像未配置时，使用 Gravatar 或本地头像 */}}
         {{ if not $src }}
 
           {{ if and $page.Site.Params.features.avatar.gravatar .Params.email }}

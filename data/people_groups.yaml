@@ -2,6 +2,9 @@
 # 人物分类及多语言名称
 # 分类按照以下顺序显示
 # 分类 ID 在所有语言版本中保持一致
+# enabled: true  表示显示分类
+# enabled: false 表示隐藏分类
+# aliases 用于兼容历史分类名称
 #
 # zh: 简体中文
 # en: 英文
@@ -21,6 +24,7 @@
 groups:
 
   - id: top_five
+    enabled: true
     labels:
       zh: "五绝"
       en: "Top Five"
@@ -38,6 +42,7 @@ groups:
       tr: "Beş Seçkin"
 
   - id: southeastern_army
+    enabled: true
     labels:
       zh: "东南军"
       en: "Southeastern Army"
@@ -55,6 +60,7 @@ groups:
       tr: "Güneydoğu Ordusu"
 
   - id: northern_army
+    enabled: true
     labels:
       zh: "北方军"
       en: "Northern Army"
@@ -71,41 +77,8 @@ groups:
       it: "Esercito del Nord"
       tr: "Kuzey Ordusu"
 
-  - id: ustc
-    labels:
-      zh: "上国科大"
-      en: "USTC"
-      ja: "上国科学技術大学"
-      ko: "상국과학기술대학교"
-      fr: "Université des sciences et technologies de Shina"
-      es: "Universidad de Ciencia y Tecnología de Shina"
-      ru: "Университет науки и технологий Шанго"
-      th: "มหาวิทยาลัยวิทยาศาสตร์และเทคโนโลยีซ่างกั๋ว"
-      vi: "Đại học Khoa học và Công nghệ Thượng Quốc"
-      pt-br: "Universidade de Ciência e Tecnologia de Shina"
-      id: "Universitas Sains dan Teknologi Shina"
-      de: "Universität für Wissenschaft und Technologie Shina"
-      it: "Università di Scienza e Tecnologia di Shina"
-      tr: "Shina Bilim ve Teknoloji Üniversitesi"
-
-  - id: mysterious_individual
-    labels:
-      zh: "神秘生物"
-      en: "Mysterious Creatures"
-      ja: "謎の生物"
-      ko: "신비한 생명체"
-      fr: "Créatures mystérieuses"
-      es: "Criaturas misteriosas"
-      ru: "Таинственные существа"
-      th: "สิ่งมีชีวิตลึกลับ"
-      vi: "Sinh vật bí ẩn"
-      pt-br: "Criaturas misteriosas"
-      id: "Makhluk Misterius"
-      de: "Mysteriöse Lebewesen"
-      it: "Creature misteriose"
-      tr: "Gizemli Canlılar"
-
   - id: ministry_of_internal_affairs
+    enabled: true
     labels:
       zh: "内务部"
       en: "Ministry of Internal Affairs"
@@ -123,6 +96,7 @@ groups:
       tr: "İçişleri Bakanlığı"
 
   - id: wang_clan_of_shanghai
+    enabled: true
     labels:
       zh: "沪上王家"
       en: "Wang Clan of Shanghai"
@@ -139,7 +113,44 @@ groups:
       it: "Clan Wang di Shanghai"
       tr: "Şanghay Wang Ailesi"
 
+  - id: ustc
+    enabled: true
+    labels:
+      zh: "上国科大"
+      en: "USTC"
+      ja: "上国科学技術大学"
+      ko: "상국과학기술대학교"
+      fr: "Université des sciences et technologies de Shina"
+      es: "Universidad de Ciencia y Tecnología de Shina"
+      ru: "Университет науки и технологий Шанго"
+      th: "มหาวิทยาลัยวิทยาศาสตร์และเทคโนโลยีซ่างกั๋ว"
+      vi: "Đại học Khoa học và Công nghệ Thượng Quốc"
+      pt-br: "Universidade de Ciência e Tecnologia de Shina"
+      id: "Universitas Sains dan Teknologi Shina"
+      de: "Universität für Wissenschaft und Technologie Shina"
+      it: "Università di Scienza e Tecnologia di Shina"
+      tr: "Shina Bilim ve Teknoloji Üniversitesi"
+
+  - id: mysterious_individual
+    enabled: true
+    labels:
+      zh: "神秘生物"
+      en: "Mysterious Creatures"
+      ja: "謎の生物"
+      ko: "신비한 생명체"
+      fr: "Créatures mystérieuses"
+      es: "Criaturas misteriosas"
+      ru: "Таинственные существа"
+      th: "สิ่งมีชีวิตลึกลับ"
+      vi: "Sinh vật bí ẩn"
+      pt-br: "Criaturas misteriosas"
+      id: "Makhluk Misterius"
+      de: "Mysteriöse Lebewesen"
+      it: "Creature misteriose"
+      tr: "Gizemli Canlılar"
+
   - id: southport
+    enabled: false
     labels:
       zh: "南港特别行政区"
       en: "Southport Special Administrative Region"
@@ -157,6 +168,7 @@ groups:
       tr: "Southport Özel İdari Bölgesi"
 
   - id: xijing
+    enabled: false
     labels:
       zh: "西京"
       en: "Western Metropolis"

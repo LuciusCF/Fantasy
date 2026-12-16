@@ -1,0 +1,5 @@
+{{/* 优先读取 PNG Logo，SVG 作为备用 */}}
+{{ $logo := resources.Get "media/logo.png" | default (resources.Get "media/logo.svg") }}
+
+{{/* 保留原始图片分辨率，不进行二次缩放 */}}
+{{ return $logo }}
