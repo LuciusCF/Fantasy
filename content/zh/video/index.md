@@ -12,7 +12,7 @@ video_groups:
 
   - provider: youtube
     id: "iH41ikZM4A0"
-    title: "《天之五绝》概念宣传片PV1"
+    title: "《天之幻想》概念宣传片PV1"
     description: ""
 
     # Bilibili 示例
@@ -29,7 +29,7 @@ video_groups:
   items: 
 
   - provider: youtube
-    id: "b3pAX0hNTqA"
+    id: "mzI0zVg93Q4"
     title: "《天之幻想》“沪上王家篇”宣传片"
     description: ""
 
