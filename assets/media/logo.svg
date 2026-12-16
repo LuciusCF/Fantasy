@@ -1,0 +1,58 @@
+<svg id="图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 979.52 625.3">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#天空_22);
+      }
+
+      .cls-2 {
+        font-size: 72px;
+      }
+
+      .cls-2, .cls-3 {
+        font-family: Helvetica, Helvetica;
+      }
+
+      .cls-3 {
+        font-size: 64px;
+      }
+
+      .cls-4 {
+        font-size: 220px;
+        font-family: HYQiHei-DZS-GBpc-EUC-H, HYQiHei;
+      }
+
+      .cls-5 {
+        fill: none;
+      }
+    </style>
+    <linearGradient id="天空_22" data-name="天空 22" x1="127.51" y1="312.65" x2="752.81" y2="312.65" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#834c6e"/>
+      <stop offset="0.22" stop-color="#f4b585"/>
+      <stop offset="0.39" stop-color="#f9da91"/>
+      <stop offset="0.46" stop-color="#f2d69f"/>
+      <stop offset="0.71" stop-color="#dbc7ce"/>
+      <stop offset="0.78" stop-color="#e3c2c1"/>
+      <stop offset="0.91" stop-color="#efbbac"/>
+      <stop offset="1" stop-color="#f4b8a4"/>
+    </linearGradient>
+  </defs>
+  <title>天幻</title>
+  <circle class="cls-1" cx="440.16" cy="312.65" r="312.65"/>
+  <text class="cls-2" transform="translate(309.78 160.23) rotate(-33.15)">C</text>
+  <text class="cls-2" transform="translate(348.45 134.49) rotate(-20.31)">A</text>
+  <text class="cls-2" transform="matrix(0.99, -0.15, 0.15, 0.99, 388.59, 119.33)">E</text>
+  <text class="cls-2" transform="matrix(1, 0.05, -0.05, 1, 431.01, 112.96)">L</text>
+  <text class="cls-2" transform="matrix(0.97, 0.26, -0.26, 0.97, 466, 113.68)">U</text>
+  <text class="cls-2" transform="translate(510.73 124.26) rotate(29.16)">M</text>
+  <text class="cls-3" transform="translate(295.26 514.53) rotate(31.18)">F</text>
+  <text class="cls-3" transform="translate(332.53 536.8) rotate(20.67)">A</text>
+  <text class="cls-3" transform="translate(376.72 552.94) rotate(10.01)">N</text>
+  <text class="cls-3" transform="matrix(1, -0.02, 0.02, 1, 426.99, 560.77)">T</text>
+  <text class="cls-3" transform="translate(470.39 559.46) rotate(-11.92)">A</text>
+  <text class="cls-3" transform="translate(516.45 549.3) rotate(-22.84)">S</text>
+  <text class="cls-3" transform="matrix(0.83, -0.55, 0.55, 0.83, 559.72, 530.61)">Y</text>
+  <text class="cls-4" transform="translate(329.8 389.39)">幻</text>
+  <line class="cls-5" x1="875.9" y1="383.79" x2="875.9" y2="384.99"/>
+  <line class="cls-5" y1="475.35" x2="979.52" y2="481.38"/>
+</svg>

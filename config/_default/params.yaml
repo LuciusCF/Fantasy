@@ -41,6 +41,10 @@ header:
     show_search: true
     highlight_active_link: false
 
+  # Logo 显示尺寸
+  image:
+    height: 48
+
 # Site footer
 
 footer:
