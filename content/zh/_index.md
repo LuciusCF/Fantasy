@@ -33,7 +33,7 @@ sections:
 
   - block: collection
     content:
-      title: 最新章节
+      title_i18n: cf_latest_chapters
       subtitle:
       text:
       count: 5
