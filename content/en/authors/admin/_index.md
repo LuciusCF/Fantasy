@@ -1,7 +1,7 @@
 ---
 # Display name
-title: 天光
-
+title: Lucius Caelum
+weight: 30
 # Full Name (for SEO)
 #first_name: Nelson
 #last_name: Bighetti
@@ -14,7 +14,7 @@ role: 中神通
 
 # Organizations/Affiliations
 organizations:
-  - name: 天之家族
+  - name: Caelum Family
     url: ''
 
 # Short bio (displayed in user profile at end of posts)

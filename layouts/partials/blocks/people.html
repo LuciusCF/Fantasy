@@ -1,90 +1,208 @@
+
 {{/* Hugo Blox: People */}}
 {{/* Documentation: https://hugoblox.com/blocks/ */}}
 {{/* License: https://github.com/HugoBlox/hugo-blox-builder/blob/main/LICENSE.md */}}
 
-{{/* Initialise */}}
+{{/* 初始化页面及区块参数 */}}
 {{ $page := .wcPage }}
 {{ $block := .wcBlock }}
-{{ $show_social := $block.design.show_social | default false }}
-{{ $show_interests := $block.design.show_interests | default true }}
-{{ $show_organizations := $block.design.show_organizations | default false }}
-{{ $show_role := $block.design.show_role | default true }}
+{{ $lang := lower $page.Site.Language.Lang }}
+
+{{/* 人物卡片显示设置 */}}
+{{ $design := $block.design | default (dict) }}
+{{ $show_social := $design.show_social | default false }}
+{{ $show_organizations := $design.show_organizations | default false }}
+{{ $show_interests := true }}
+{{ $show_role := true }}
+
+{{ if isset $design "show_interests" }}
+  {{ $show_interests = $design.show_interests }}
+{{ end }}
+
+{{ if isset $design "show_role" }}
+  {{ $show_role = $design.show_role }}
+{{ end }}
+
+{{/* 读取统一的多语言人物分类字典 */}}
+{{ $groups := slice }}
+
+{{ with $page.Site.Data.people_groups }}
+  {{ $groups = .groups | default (slice) }}
+{{ end }}
+
+{{ if not $groups }}
+  {{ errorf "Missing or empty data/people_groups.yaml" }}
+{{ end }}
+
+{{/* 获取当前语言版本的人物资料 */}}
+{{ $authors := where $page.Site.Pages "Section" "authors" }}
+
+{{/* 人物排序设置：默认按照权重升序排列 */}}
+{{ $sort_by := $block.content.sort_by | default "Weight" }}
+{{ $sort_by = partial "blox-core/functions/get_sort_by_parameter" $sort_by }}
+{{ $sort_ascending := true }}
+
+{{ if isset $block.content "sort_ascending" }}
+  {{ $sort_ascending = $block.content.sort_ascending }}
+{{ end }}
+
+{{ $sort_order := cond $sort_ascending "asc" "desc" }}
 
 <div class="row justify-content-center people-widget">
+
+  {{/* 区块标题及副标题 */}}
   {{ with $block.content.title }}
     <div class="section-heading col-12 mb-3 text-center">
       <h1 class="mb-0">{{ . | markdownify | emojify }}</h1>
-      {{ with $block.content.subtitle }}<p class="mt-1">{{ . | markdownify | emojify }}</p>{{ end }}
+
+      {{ with $block.content.subtitle }}
+        <p class="mt-1">{{ . | markdownify | emojify }}</p>
+      {{ end }}
     </div>
   {{ end }}
 
+  {{/* 区块介绍文字 */}}
   {{ with $block.content.text }}
     <div class="col-md-12">
       {{ . | emojify | $page.RenderString }}
     </div>
   {{ end }}
 
-  {{ range $block.content.user_groups }}
-    {{ $query := where (where site.Pages "Section" "authors") ".Params.user_groups" "intersect" (slice .) }}
+  {{/* 按照分类字典中的顺序展示人物 */}}
+  {{ range $groups }}
 
-    {{/* Sort */}}
-    {{ $sort_by := $block.content.sort_by | default "Params.last_name" }}
-    {{ $sort_by = partial "blox-core/functions/get_sort_by_parameter" $sort_by }}
-    {{ $sort_ascending := $block.content.sort_ascending | default true }}
-    {{ $sort_order := cond $sort_ascending "asc" "desc" }}
-    {{ $query = sort $query $sort_by $sort_order }}
+    {{ $group := . }}
 
-    {{if $query | and (gt (len $block.content.user_groups) 1) }}
-      <div class="col-md-12">
-        <h2 class="mb-4">{{ . | markdownify }}</h2>
-      </div>
-    {{end}}
+    {{/* 获取当前语言的分类名称，缺少译名时使用英文 */}}
+    {{ $label := index $group.labels $lang | default $group.labels.en | default $group.id }}
 
-    {{ range $query }}
-      {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
-      {{/* Get link to user's profile page. */}}
-      {{ $link := "" }}
-      {{ with site.GetPage (printf "/authors/%s" (path.Base .File.Dir)) }}
-        {{ $link = .RelPermalink }}
+    {{/* 兼容统一分类ID、多语言名称及历史别名 */}}
+    {{ $keys := slice $group.id }}
+
+    {{ range $group.labels }}
+      {{ $keys = $keys | append . }}
+    {{ end }}
+
+    {{ range $group.aliases }}
+      {{ $keys = $keys | append . }}
+    {{ end }}
+
+    {{ $keys = uniq $keys }}
+
+    {{/* 筛选属于当前分类的人物 */}}
+    {{ $query := where $authors ".Params.user_groups" "intersect" $keys }}
+
+    {{/* 人物排序：权重排序使用Hugo原生ByWeight方法 */}}
+    {{ if eq $sort_by "Weight" }}
+
+      {{ $query = $query.ByWeight }}
+
+      {{ if not $sort_ascending }}
+        {{ $query = $query.Reverse }}
       {{ end }}
-      <div class="col-12 col-sm-auto people-person">
-        
-{{ $src := "" }}
 
-{{/* Cloudflare R2 avatar */}}
-{{ with .Params.avatar_path }}
-  {{ $src = partial "asset-url.html" . }}
-{{ end }}
+    {{ else }}
 
-{{/* Original avatar fallback */}}
-{{ if not $src }}
+      {{/* 兼容姓名、日期等其他排序方式 */}}
+      {{ $query = sort $query $sort_by $sort_order }}
 
-  {{ if site.Params.features.avatar.gravatar }}
+    {{ end }}
 
-    {{ $src = printf "https://s.gravatar.com/avatar/%s?s=150" (md5 .Params.email) }}
+    {{/* 自动隐藏没有人物的分类 */}}
+    {{ if $query }}
 
-  {{ else if $avatar }}
+      <div class="col-md-12">
+        <h2 class="mb-4">{{ $label | markdownify }}</h2>
+      </div>
 
-    {{ $avatar_image := $avatar.Fill "270x270 Center" }}
-    {{ $src = $avatar_image.RelPermalink }}
+      {{ range $query }}
 
-  {{ end }}
+        {{/* 获取人物头像及详情页链接 */}}
+        {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
+        {{ $link := .RelPermalink }}
+        {{ $src := "" }}
 
-{{ end }}
-
-        {{ if $src }}
-          {{ $avatar_shape := site.Params.features.avatar.shape | default "circle" }}
-          {{with $link}}<a href="{{.}}">{{end}}<img width="270" height="270" loading="lazy" class="avatar {{if eq $avatar_shape "square"}}avatar-square{{else}}avatar-circle{{end}}" src="{{ $src }}" alt="Avatar" style="object-fit: cover;">{{if $link}}</a>{{end}}
+        {{/* 优先使用Cloudflare R2头像 */}}
+        {{ with .Params.avatar_path }}
+          {{ $src = partial "asset-url.html" . }}
         {{ end }}
 
-        <div class="portrait-title">
-          <h2>{{with $link}}<a href="{{.}}">{{end}}{{ .Title }}{{if $link}}</a>{{end}}</h2>
-          {{ if and $show_organizations .Params.organizations }}{{ range .Params.organizations }}<h3>{{ .name }}</h3>{{ end }}{{ end }}
-          {{ if and $show_role .Params.role }}<h3>{{ .Params.role | markdownify | emojify }}</h3>{{ end }}
-          {{ if $show_social }}{{ partial "social_links" . }}{{ end }}
-          {{ if and $show_interests .Params.interests }}<p class="people-interests">{{ delimit .Params.interests ", " | markdownify | emojify }}</p>{{ end }}
+        {{/* R2头像未配置时，使用Gravatar或本地头像 */}}
+        {{ if not $src }}
+
+          {{ if and $page.Site.Params.features.avatar.gravatar .Params.email }}
+
+            {{ $src = printf "https://s.gravatar.com/avatar/%s?s=150" (md5 .Params.email) }}
+
+          {{ else if $avatar }}
+
+            {{ $avatar_image := $avatar.Fill "270x270 Center" }}
+            {{ $src = $avatar_image.RelPermalink }}
+
+          {{ end }}
+
+        {{ end }}
+
+        {{/* 人物卡片 */}}
+        <div class="col-12 col-sm-auto people-person">
+
+          {{/* 人物头像 */}}
+          {{ if $src }}
+
+            {{ $avatar_shape := $page.Site.Params.features.avatar.shape | default "circle" }}
+
+            <a href="{{ $link }}">
+              <img
+                width="270"
+                height="270"
+                loading="lazy"
+                class="avatar {{ if eq $avatar_shape "square" }}avatar-square{{ else }}avatar-circle{{ end }}"
+                src="{{ $src }}"
+                alt="{{ .Title }}"
+                style="object-fit: cover;">
+            </a>
+
+          {{ end }}
+
+          {{/* 人物名称及介绍 */}}
+          <div class="portrait-title">
+
+            <h2>
+              <a href="{{ $link }}">{{ .Title }}</a>
+            </h2>
+
+            {{/* 所属组织 */}}
+            {{ if and $show_organizations .Params.organizations }}
+              {{ range .Params.organizations }}
+                <h3>{{ .name }}</h3>
+              {{ end }}
+            {{ end }}
+
+            {{/* 人物身份及职务 */}}
+            {{ if and $show_role .Params.role }}
+              <h3>{{ .Params.role | markdownify | emojify }}</h3>
+            {{ end }}
+
+            {{/* 社交链接 */}}
+            {{ if $show_social }}
+              {{ partial "social_links" . }}
+            {{ end }}
+
+            {{/* 人物兴趣 */}}
+            {{ if and $show_interests .Params.interests }}
+              <p class="people-interests">
+                {{ delimit .Params.interests ", " | markdownify | emojify }}
+              </p>
+            {{ end }}
+
+          </div>
+
         </div>
-      </div>
+
+      {{ end }}
+
     {{ end }}
+
   {{ end }}
+
 </div>

@@ -1,7 +1,7 @@
 ---
 # Display name
 title: 天光
-
+weight: 30
 # Full Name (for SEO)
 #first_name: Nelson
 #last_name: Bighetti

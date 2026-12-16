@@ -1,34 +1,18 @@
 ---
 
-title: People
-date: 2022-10-24
-
+title: Character
+date: 2026-12-16
 type: landing
+translationKey: people
 
 sections:
 
 - block: people
   content:
-    title: 
-  
-  # Choose which groups/teams of users to display.
-  
-  # Edit `user_groups` in each user's profile to add them to one or more of these groups.
-  
-    user_groups:
-  
-        - Top Five
-        - Southeastern Army
-        - Northern Army
-        - USTC  
-        # - 南港特别行政区
-        - Mysterious Individual
-        - Ministry of Internal Affairs
-        - Wang Clan of Shanghai
-        # - 西京
-  
-    sort_by: Params.last_name
+    title:
+    sort_by: Weight
     sort_ascending: true
+  
   design:
     show_interests: false
     show_role: true

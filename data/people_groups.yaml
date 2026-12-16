@@ -1,0 +1,174 @@
+
+# 人物分类及多语言名称
+# 分类按照以下顺序显示
+# 分类 ID 在所有语言版本中保持一致
+#
+# zh: 简体中文
+# en: 英文
+# ja: 日文
+# ko: 韩文
+# fr: 法语
+# es: 西班牙语
+# ru: 俄语
+# th: 泰语
+# vi: 越南语
+# pt-br: 巴西葡萄牙语
+# id: 印度尼西亚语
+# de: 德语
+# it: 意大利语
+# tr: 土耳其语
+
+groups:
+
+  - id: top_five
+    labels:
+      zh: "五绝"
+      en: "Top Five"
+      ja: "五絶"
+      ko: "오절"
+      fr: "Les Cinq"
+      es: "Los Cinco"
+      ru: "Великая пятёрка"
+      th: "ห้าผู้เป็นเลิศ"
+      vi: "Ngũ Tuyệt"
+      pt-br: "Os Cinco"
+      id: "Lima Terunggul"
+      de: "Die Fünf"
+      it: "I Cinque"
+      tr: "Beş Seçkin"
+
+  - id: southeastern_army
+    labels:
+      zh: "东南军"
+      en: "Southeastern Army"
+      ja: "東南軍"
+      ko: "동남군"
+      fr: "Armée du Sud-Est"
+      es: "Ejército del Sudeste"
+      ru: "Юго-Восточная армия"
+      th: "กองทัพตะวันออกเฉียงใต้"
+      vi: "Quân Đông Nam"
+      pt-br: "Exército do Sudeste"
+      id: "Angkatan Darat Tenggara"
+      de: "Südostarmee"
+      it: "Esercito del Sud-Est"
+      tr: "Güneydoğu Ordusu"
+
+  - id: northern_army
+    labels:
+      zh: "北方军"
+      en: "Northern Army"
+      ja: "北方軍"
+      ko: "북방군"
+      fr: "Armée du Nord"
+      es: "Ejército del Norte"
+      ru: "Северная армия"
+      th: "กองทัพภาคเหนือ"
+      vi: "Quân Bắc Phương"
+      pt-br: "Exército do Norte"
+      id: "Angkatan Darat Utara"
+      de: "Nordarmee"
+      it: "Esercito del Nord"
+      tr: "Kuzey Ordusu"
+
+  - id: ustc
+    labels:
+      zh: "上国科大"
+      en: "USTC"
+      ja: "上国科学技術大学"
+      ko: "상국과학기술대학교"
+      fr: "Université des sciences et technologies de Shina"
+      es: "Universidad de Ciencia y Tecnología de Shina"
+      ru: "Университет науки и технологий Шанго"
+      th: "มหาวิทยาลัยวิทยาศาสตร์และเทคโนโลยีซ่างกั๋ว"
+      vi: "Đại học Khoa học và Công nghệ Thượng Quốc"
+      pt-br: "Universidade de Ciência e Tecnologia de Shina"
+      id: "Universitas Sains dan Teknologi Shina"
+      de: "Universität für Wissenschaft und Technologie Shina"
+      it: "Università di Scienza e Tecnologia di Shina"
+      tr: "Shina Bilim ve Teknoloji Üniversitesi"
+
+  - id: mysterious_individual
+    labels:
+      zh: "神秘生物"
+      en: "Mysterious Creatures"
+      ja: "謎の生物"
+      ko: "신비한 생명체"
+      fr: "Créatures mystérieuses"
+      es: "Criaturas misteriosas"
+      ru: "Таинственные существа"
+      th: "สิ่งมีชีวิตลึกลับ"
+      vi: "Sinh vật bí ẩn"
+      pt-br: "Criaturas misteriosas"
+      id: "Makhluk Misterius"
+      de: "Mysteriöse Lebewesen"
+      it: "Creature misteriose"
+      tr: "Gizemli Canlılar"
+
+  - id: ministry_of_internal_affairs
+    labels:
+      zh: "内务部"
+      en: "Ministry of Internal Affairs"
+      ja: "内務部"
+      ko: "내무부"
+      fr: "Ministère de l’Intérieur"
+      es: "Ministerio del Interior"
+      ru: "Министерство внутренних дел"
+      th: "กระทรวงมหาดไทย"
+      vi: "Bộ Nội vụ"
+      pt-br: "Ministério do Interior"
+      id: "Kementerian Dalam Negeri"
+      de: "Innenministerium"
+      it: "Ministero dell’Interno"
+      tr: "İçişleri Bakanlığı"
+
+  - id: wang_clan_of_shanghai
+    labels:
+      zh: "沪上王家"
+      en: "Wang Clan of Shanghai"
+      ja: "上海王家"
+      ko: "상하이 왕씨 가문"
+      fr: "Clan Wang de Shanghai"
+      es: "Clan Wang de Shanghái"
+      ru: "Клан Ван из Шанхая"
+      th: "ตระกูลหวังแห่งเซี่ยงไฮ้"
+      vi: "Vương gia Thượng Hải"
+      pt-br: "Clã Wang de Xangai"
+      id: "Klan Wang dari Shanghai"
+      de: "Wang-Clan von Shanghai"
+      it: "Clan Wang di Shanghai"
+      tr: "Şanghay Wang Ailesi"
+
+  - id: southport
+    labels:
+      zh: "南港特别行政区"
+      en: "Southport Special Administrative Region"
+      ja: "南港特別行政区"
+      ko: "남항 특별행정구"
+      fr: "Région administrative spéciale de Southport"
+      es: "Región Administrativa Especial de Southport"
+      ru: "Особый административный район Саутпорт"
+      th: "เขตบริหารพิเศษเซาท์พอร์ต"
+      vi: "Đặc khu hành chính Nam Cảng"
+      pt-br: "Região Administrativa Especial de Southport"
+      id: "Daerah Administratif Khusus Southport"
+      de: "Sonderverwaltungsregion Southport"
+      it: "Regione amministrativa speciale di Southport"
+      tr: "Southport Özel İdari Bölgesi"
+
+  - id: xijing
+    labels:
+      zh: "西京"
+      en: "Western Metropolis"
+      ja: "西京"
+      ko: "서부 중심도시"
+      fr: "Métropole de l’Ouest"
+      es: "Metrópolis del Oeste"
+      ru: "Главный город Запада"
+      th: "มหานครแห่งตะวันตก"
+      vi: "Đô thị trung tâm miền Tây"
+      pt-br: "Metrópole do Oeste"
+      id: "Metropolis Barat"
+      de: "Metropole des Westens"
+      it: "Metropoli dell’Occidente"
+      tr: "Batı Metropolü"
