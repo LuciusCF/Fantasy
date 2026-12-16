@@ -9,7 +9,7 @@ sections:
     content:
       title:
       image:
-        path: "image/home/sky-palace.webp"
+        path: "image/home/sky-palace-five-supremes.webp"
         alt_i18n: cf_novel
 
       text_i18n: cf_novel_intro
@@ -26,7 +26,7 @@ sections:
 
         - provider: youtube
           id: "iH41ikZM4A0"
-          title: "《天之五绝》概念宣传片PV1"
+          title: "《天之幻想》概念宣传片PV1"
 
     design:
       columns: '1'
