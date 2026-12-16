@@ -16,7 +16,7 @@ sections:
 
         [《天之五绝》入口](/post/)
 
-  
+
   - block: home-video
     content:
       title: 宣传视频
@@ -24,8 +24,8 @@ sections:
       items:
 
         - provider: youtube
-          id: "yM_JjeWyxYQ"
-          title: "《天之幻想》沪上王家篇宣传片"
+          id: "b3pAX0hNTqA"
+          title: "《天之幻想》“沪上王家篇”宣传片"
 
         - provider: youtube
           id: "iH41ikZM4A0"
