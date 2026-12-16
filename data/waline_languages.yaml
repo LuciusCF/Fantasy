@@ -1,0 +1,18 @@
+
+# Hugo 与 Waline 的语言代码映射
+# 不支持的语言暂时使用英文评论组件
+
+zh: "zh-CN"
+en: "en"
+ja: "jp"
+ko: "ko"
+fr: "fr"
+es: "es"
+ru: "ru"
+th: "en"
+vi: "vi"
+pt-br: "pt-BR"
+id: "id"
+de: "de"
+it: "it"
+tr: "en"

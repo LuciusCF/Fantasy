@@ -1,0 +1,39 @@
+# Caelum Fantasy — 한국어
+# Custom interface translations / 自定义界面词条
+# Novel title translations are provisional / 小说译名可按官方译名调整
+
+# Navigation / 导航
+cf_home: "홈"
+cf_novel: "천의 오절"
+cf_people: "등장인물"
+cf_gallery: "갤러리"
+cf_video: "동영상"
+cf_comment: "댓글"
+cf_contact: "작가에게 문의"
+
+# Content sections / 内容区块
+cf_latest_chapters: "최신 회차"
+cf_featured_videos: "추천 동영상"
+cf_character_designs: "캐릭터 설정"
+cf_character_gallery: "캐릭터 설정 자료집"
+cf_concept_art: "콘셉트 아트"
+
+# Video / 视频
+cf_watch_video: "동영상 보기"
+cf_video_unavailable: "동영상을 재생할 수 없습니다"
+cf_video_categories: "동영상 분류"
+
+# Comments / 评论
+cf_comment_guidelines: "댓글 이용 규칙"
+cf_comment_loading: "댓글을 불러오는 중…"
+cf_comment_unavailable: "현재 댓글 서비스를 이용할 수 없습니다. 잠시 후 다시 시도해 주세요."
+
+# Utilities / 通用功能
+cf_translate: "페이지 번역"
+cf_subscribe: "업데이트 구독"
+cf_back_to_top: "맨 위로"
+
+# Additional interface translations / 补充界面词条
+cf_gallery_categories: 갤러리 분류
+cf_comment_rules_text: 작가와 다른 독자를 존중하며 예의를 지켜 주세요. 댓글을 작성하려면 로그인해야 하며, 관리자 승인 후 공개됩니다.
+cf_comment_placeholder: 댓글을 남겨 주세요. 승인 후 공개됩니다.

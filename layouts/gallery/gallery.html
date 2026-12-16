@@ -1,16 +1,17 @@
 
 {{ define "main" }}
 
-{{/* Caelum Fantasy Gallery */}}
-
+{{/* 画廊配置及多语言界面文字 */}}
 {{ $groups := slice }}
+{{ $character_label := i18n "cf_character_designs" }}
+{{ $art_label := i18n "cf_concept_art" }}
+{{ $categories_label := i18n "cf_gallery_categories" }}
 
-{{/* Automatically collect character artwork */}}
+{{/* 自动收集当前语言版本的人物设定图 */}}
 
 {{ if .Params.include_character_gallery }}
 
   {{ $character_items := slice }}
-
   {{ $authors := where .Site.Pages "Section" "authors" }}
 
   {{ range sort $authors "Title" }}
@@ -26,7 +27,7 @@
             "path" .path
             "title" (printf "%s · %s"
               $person.Title
-              (.title | default "设定图"))
+              (.title | default $art_label))
           )
         }}
 
@@ -40,7 +41,7 @@
 
     {{ $groups = $groups | append
       (dict
-        "title" "人物设定"
+        "title" $character_label
         "items" $character_items
       )
     }}
@@ -49,19 +50,19 @@
 
 {{ end }}
 
-{{/* Add manually configured gallery categories */}}
+{{/* 加入手动配置的画廊分类 */}}
 
 {{ range .Params.gallery_groups }}
 
   {{ if .items }}
-
     {{ $groups = $groups | append . }}
-
   {{ end }}
 
 {{ end }}
 
 <style>
+
+  /* 画廊整体布局 */
 
   .cf-gallery-container {
     max-width: 1440px;
@@ -79,6 +80,8 @@
     margin: 20px auto;
     line-height: 1.8;
   }
+
+  /* 分类导航 */
 
   .cf-gallery-navigation {
     display: flex;
@@ -112,6 +115,8 @@
     border-bottom: 1px solid rgba(128,128,128,0.25);
   }
 
+  /* 图片自适应网格 */
+
   .cf-gallery-grid {
     display: grid;
     grid-template-columns:
@@ -137,6 +142,8 @@
     display: block;
   }
 
+  /* 完整展示图片，不裁切设定图 */
+
   .cf-gallery-card img {
     display: block;
     width: 100%;
@@ -151,6 +158,8 @@
     font-size: 0.9em;
     line-height: 1.5;
   }
+
+  /* 手机端每行两张图片 */
 
   @media (max-width: 600px) {
 
@@ -174,6 +183,8 @@
 
 <div class="cf-gallery-container">
 
+  {{/* 页面标题及介绍 */}}
+
   <header class="cf-gallery-header">
 
     <h1>{{ .Title }}</h1>
@@ -184,10 +195,11 @@
 
   </header>
 
-  {{/* Category navigation */}}
+  {{/* 多语言分类导航 */}}
 
-  <nav class="cf-gallery-navigation"
-       aria-label="画廊分类">
+  <nav
+    class="cf-gallery-navigation"
+    aria-label="{{ $categories_label }}">
 
     {{ range $index, $group := $groups }}
 
@@ -199,14 +211,13 @@
 
   </nav>
 
-  {{/* Display all gallery categories */}}
+  {{/* 按照配置顺序展示画廊分类 */}}
 
   {{ range $index, $group := $groups }}
 
     <section
       id="gallery-{{ $index }}"
-      class="cf-gallery-section"
-    >
+      class="cf-gallery-section">
 
       <h2>{{ $group.title }}</h2>
 
@@ -215,6 +226,7 @@
         {{ range $group.items }}
 
           {{ $item := . }}
+          {{ $title := $item.title | default $art_label }}
 
           {{ with $item.path }}
 
@@ -226,21 +238,19 @@
                 href="{{ $src }}"
                 target="_blank"
                 rel="noopener"
-                referrerpolicy="strict-origin-when-cross-origin"
-              >
+                referrerpolicy="strict-origin-when-cross-origin">
 
                 <img
                   src="{{ $src }}"
-                  alt="{{ $item.title }}"
+                  alt="{{ $title }}"
                   loading="lazy"
                   decoding="async"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                >
+                  referrerpolicy="strict-origin-when-cross-origin">
 
               </a>
 
               <figcaption class="cf-gallery-caption">
-                {{ $item.title }}
+                {{ $title }}
               </figcaption>
 
             </figure>

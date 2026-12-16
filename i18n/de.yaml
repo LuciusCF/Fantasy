@@ -1,0 +1,39 @@
+# Caelum Fantasy — Deutsch
+# Custom interface translations / 自定义界面词条
+# Novel title translations are provisional / 小说译名可按官方译名调整
+
+# Navigation / 导航
+cf_home: "Startseite"
+cf_novel: "Die Fünf"
+cf_people: "Figuren"
+cf_gallery: "Galerie"
+cf_video: "Videos"
+cf_comment: "Kommentare"
+cf_contact: "Autor kontaktieren"
+
+# Content sections / 内容区块
+cf_latest_chapters: "Neueste Kapitel"
+cf_featured_videos: "Ausgewählte Videos"
+cf_character_designs: "Figurendesigns"
+cf_character_gallery: "Figurengalerie"
+cf_concept_art: "Konzeptkunst"
+
+# Video / 视频
+cf_watch_video: "Video ansehen"
+cf_video_unavailable: "Video nicht verfügbar"
+cf_video_categories: "Videokategorien"
+
+# Comments / 评论
+cf_comment_guidelines: "Kommentarregeln"
+cf_comment_loading: "Kommentare werden geladen…"
+cf_comment_unavailable: "Die Kommentarfunktion ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später erneut."
+
+# Utilities / 通用功能
+cf_translate: "Seite übersetzen"
+cf_subscribe: "Updates abonnieren"
+cf_back_to_top: "Nach oben"
+
+# Additional interface translations / 补充界面词条
+cf_gallery_categories: Galeriekategorien
+cf_comment_rules_text: Bitte respektieren Sie den Autor und andere Leser. Zum Kommentieren müssen Sie sich anmelden. Kommentare werden nach der Moderation veröffentlicht.
+cf_comment_placeholder: Ihr Kommentar wird nach der Freigabe veröffentlicht.

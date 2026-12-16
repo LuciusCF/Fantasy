@@ -1,9 +1,11 @@
 
-{{/* Character Gallery: Cloudflare R2 + local fallback */}}
+{{/* 人物设定集：支持 Cloudflare R2 和本地资源 */}}
 
 {{ $items := slice }}
+{{ $gallery_label := i18n "cf_character_gallery" }}
+{{ $art_label := i18n "cf_concept_art" }}
 
-{{/* Cloudflare R2 gallery */}}
+{{/* 优先读取人物资料中的 R2 设定图 */}}
 
 {{ with .Page.Params.gallery }}
 
@@ -14,13 +16,14 @@
     {{ if $path }}
 
       {{ $src := partial "asset-url.html" $path }}
+      {{ $title := .title | default $art_label }}
 
-      {{ $title := .title | default "设定图" }}
-
-      {{ $items = $items | append (dict
-        "src" $src
-        "title" $title
-      ) }}
+      {{ $items = $items | append
+        (dict
+          "src" $src
+          "title" $title
+        )
+      }}
 
     {{ end }}
 
@@ -28,7 +31,7 @@
 
 {{ else }}
 
-  {{/* Original local gallery fallback */}}
+  {{/* 本地 settings 目录备用机制 */}}
 
   {{ $local_gallery := .Page.Resources.Match "settings/*" }}
 
@@ -36,12 +39,14 @@
 
     {{ if eq .ResourceType "image" }}
 
-      {{ $title := .Title | replaceRE "^[0-9]+_" "" }}
+      {{ $title := .Title | replaceRE "^[0-9]+_" "" | default $art_label }}
 
-      {{ $items = $items | append (dict
-        "src" .RelPermalink
-        "title" $title
-      ) }}
+      {{ $items = $items | append
+        (dict
+          "src" .RelPermalink
+          "title" $title
+        )
+      }}
 
     {{ end }}
 
@@ -49,27 +54,28 @@
 
 {{ end }}
 
-{{/* Render character gallery */}}
+{{/* 仅在存在设定图时显示设定集 */}}
 
 {{ if $items }}
 
 <section
   class="character-gallery-section"
-  style="margin-top: 2.5rem;"
->
+  style="margin-top: 2.5rem;">
 
   <h3 style="
     margin-bottom: 1rem;
     border-bottom: 2px solid #eee;
     padding-bottom: 0.5rem;
   ">
-    设定集
+
+    {{ $gallery_label }}
+
   </h3>
 
   <div style="
     display: grid;
     grid-template-columns:
-      repeat(auto-fill, minmax(200px, 1fr));
+      repeat(auto-fill, minmax(min(100%, 200px), 1fr));
     gap: 16px;
   ">
 
@@ -86,22 +92,22 @@
         <a
           href="{{ .src }}"
           target="_blank"
-          rel="noopener noreferrer"
-          data-fancybox="gallery"
-        >
+          rel="noopener"
+          referrerpolicy="strict-origin-when-cross-origin"
+          data-fancybox="gallery">
 
           <img
             src="{{ .src }}"
             alt="{{ .title }}"
             loading="lazy"
             decoding="async"
+            referrerpolicy="strict-origin-when-cross-origin"
             style="
               width: 100%;
               height: 220px;
               object-fit: cover;
               display: block;
-            "
-          >
+            ">
 
         </a>
 

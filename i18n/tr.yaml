@@ -1,0 +1,39 @@
+# Caelum Fantasy — Türkçe
+# Custom interface translations / 自定义界面词条
+# Novel title translations are provisional / 小说译名可按官方译名调整
+
+# Navigation / 导航
+cf_home: "Ana Sayfa"
+cf_novel: "Beş Seçkin"
+cf_people: "Karakterler"
+cf_gallery: "Galeri"
+cf_video: "Videolar"
+cf_comment: "Yorumlar"
+cf_contact: "Yazarla İletişime Geç"
+
+# Content sections / 内容区块
+cf_latest_chapters: "Son Bölümler"
+cf_featured_videos: "Öne Çıkan Videolar"
+cf_character_designs: "Karakter Tasarımları"
+cf_character_gallery: "Karakter Galerisi"
+cf_concept_art: "Konsept Çizimleri"
+
+# Video / 视频
+cf_watch_video: "Videoyu İzle"
+cf_video_unavailable: "Video şu anda kullanılamıyor"
+cf_video_categories: "Video Kategorileri"
+
+# Comments / 评论
+cf_comment_guidelines: "Yorum Kuralları"
+cf_comment_loading: "Yorumlar yükleniyor…"
+cf_comment_unavailable: "Yorum hizmeti geçici olarak kullanılamıyor. Lütfen daha sonra tekrar deneyin."
+
+# Utilities / 通用功能
+cf_translate: "Sayfayı Çevir"
+cf_subscribe: "Güncellemelere Abone Ol"
+cf_back_to_top: "Başa Dön"
+
+# Additional interface translations / 补充界面词条
+cf_gallery_categories: Galeri kategorileri
+cf_comment_rules_text: Lütfen yazara ve diğer okurlara saygı gösterin. Yorum yapmak için giriş yapmalısınız. Yorumlar moderatör onayından sonra yayımlanır.
+cf_comment_placeholder: Yorumunuz onaylandıktan sonra yayımlanacaktır.

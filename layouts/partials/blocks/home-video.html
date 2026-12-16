@@ -1,9 +1,20 @@
 
+{{/* 首页视频区配置 */}}
 {{ $block := .wcBlock }}
-{{ $items := $block.content.items }}
-{{ $is_zh := hasPrefix .wcPage.Site.Language.Lang "zh" }}
+{{ $content := $block.content | default (dict) }}
+{{ $items := $content.items }}
+
+{{/* 多语言界面文字 */}}
+{{ $error_label := i18n "cf_video_unavailable" }}
+{{ $title := $content.title | default "" }}
+
+{{ with $content.title_i18n }}
+  {{ $title = (i18n .) | default $title }}
+{{ end }}
 
 <style>
+
+  /* 首页视频区域 */
 
   .cf-home-video-container {
     width: 100%;
@@ -15,6 +26,8 @@
     text-align: center;
     margin-bottom: 30px;
   }
+
+  /* 电脑端每行两个视频 */
 
   .cf-home-video-grid {
     display: grid;
@@ -28,6 +41,8 @@
     overflow: hidden;
     border-radius: 8px;
   }
+
+  /* 统一播放器比例 */
 
   .cf-home-video-player {
     position: relative;
@@ -47,6 +62,8 @@
     border: 0;
     object-fit: contain;
   }
+
+  /* 视频名称及介绍 */
 
   .cf-home-video-info {
     padding: 12px 8px;
@@ -77,6 +94,8 @@
     text-align: center;
   }
 
+  /* 手机端每行一个视频 */
+
   @media (max-width: 768px) {
 
     .cf-home-video-grid {
@@ -96,82 +115,69 @@
 
 <div class="cf-home-video-container">
 
-  {{ with $block.content.title }}
-
-    <h1 class="cf-home-video-heading">
-      {{ . }}
-    </h1>
-
+  {{ with $title }}
+    <h1 class="cf-home-video-heading">{{ . }}</h1>
   {{ end }}
 
   <div class="cf-home-video-grid">
 
     {{ range $items }}
 
+      {{/* 初始化视频参数 */}}
       {{ $item := . }}
       {{ $provider := lower ($item.provider | default "youtube") }}
-
       {{ $embed_url := "" }}
       {{ $video_url := "" }}
       {{ $poster := "" }}
       {{ $mime := $item.mime | default "" }}
 
       {{ with $item.poster }}
-
         {{ $poster = partial "asset-url.html" . }}
-
       {{ end }}
+
+      {{/* 根据视频来源生成播放地址 */}}
 
       {{ if eq $provider "youtube" }}
 
         {{ with $item.id }}
-
           {{ $embed_url = printf "https://www.youtube.com/embed/%s" . }}
-
         {{ end }}
 
       {{ else if eq $provider "bilibili" }}
 
         {{ with $item.id }}
-
           {{ $embed_url = printf "https://player.bilibili.com/player.html?bvid=%s&page=1&autoplay=0" . }}
-
         {{ end }}
 
       {{ else if eq $provider "vimeo" }}
 
         {{ with $item.id }}
-
           {{ $embed_url = printf "https://player.vimeo.com/video/%s" . }}
-
         {{ end }}
 
       {{ else if eq $provider "r2" }}
 
         {{ with $item.path }}
-
           {{ $video_url = partial "asset-url.html" . }}
-
         {{ end }}
 
       {{ else if eq $provider "direct" }}
 
         {{ $video_url = $item.url | default "" }}
 
-      {{ else if or
-        (eq $provider "embed")
-        (eq $provider "stream")
-      }}
+      {{ else if or (eq $provider "embed") (eq $provider "stream") }}
 
         {{ $embed_url = $item.embed_url | default "" }}
 
       {{ end }}
 
+      {{/* 自定义嵌入地址优先 */}}
+
       {{ with $item.embed_url }}
-
         {{ $embed_url = . }}
-
       {{ end }}
+
+      {{/* 安全检查：仅使用 HTTPS 地址 */}}
 
       {{ if not (hasPrefix $embed_url "https://") }}
         {{ $embed_url = "" }}
@@ -189,6 +195,8 @@
 
         <div class="cf-home-video-player">
 
+          {{/* 第三方平台播放器 */}}
+
           {{ if $embed_url }}
 
             <iframe
@@ -200,37 +208,35 @@
               allowfullscreen>
             </iframe>
 
+          {{/* R2 及其他直接视频文件 */}}
+
           {{ else if $video_url }}
 
             <video
               controls
               playsinline
               preload="none"
-              {{ with $poster }}poster="{{ . }}"{{ end }}
-            >
+              {{ with $poster }}poster="{{ . }}"{{ end }}>
 
               <source
                 src="{{ $video_url }}"
-                {{ with $mime }}type="{{ . }}"{{ end }}
-              >
+                {{ with $mime }}type="{{ . }}"{{ end }}>
+
+              {{ $error_label }}
 
             </video>
 
           {{ else }}
 
             <div class="cf-home-video-placeholder">
-
-              {{ if $is_zh }}
-                视频暂不可播放
-              {{ else }}
-                Video unavailable
-              {{ end }}
-
+              {{ $error_label }}
             </div>
 
           {{ end }}
 
         </div>
+
+        {{/* 视频标题及介绍 */}}
 
         <div class="cf-home-video-info">
 
@@ -239,11 +245,9 @@
           </h3>
 
           {{ with $item.description }}
-
             <div class="cf-home-video-description">
               {{ . | markdownify }}
             </div>
-
           {{ end }}
 
         </div>

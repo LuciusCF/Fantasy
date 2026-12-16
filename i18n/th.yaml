@@ -1,0 +1,39 @@
+# Caelum Fantasy — ไทย
+# Custom interface translations / 自定义界面词条
+# Novel title translations are provisional / 小说译名可按官方译名调整
+
+# Navigation / 导航
+cf_home: "หน้าแรก"
+cf_novel: "ห้าผู้เป็นเลิศ"
+cf_people: "ตัวละคร"
+cf_gallery: "แกลเลอรี"
+cf_video: "วิดีโอ"
+cf_comment: "ความคิดเห็น"
+cf_contact: "ติดต่อผู้เขียน"
+
+# Content sections / 内容区块
+cf_latest_chapters: "ตอนล่าสุด"
+cf_featured_videos: "วิดีโอแนะนำ"
+cf_character_designs: "การออกแบบตัวละคร"
+cf_character_gallery: "แกลเลอรีตัวละคร"
+cf_concept_art: "ภาพคอนเซปต์"
+
+# Video / 视频
+cf_watch_video: "ดูวิดีโอ"
+cf_video_unavailable: "ไม่สามารถเล่นวิดีโอได้ในขณะนี้"
+cf_video_categories: "หมวดหมู่วิดีโอ"
+
+# Comments / 评论
+cf_comment_guidelines: "กฎการแสดงความคิดเห็น"
+cf_comment_loading: "กำลังโหลดความคิดเห็น…"
+cf_comment_unavailable: "ระบบความคิดเห็นไม่พร้อมใช้งานชั่วคราว โปรดลองอีกครั้งในภายหลัง"
+
+# Utilities / 通用功能
+cf_translate: "แปลหน้าเว็บ"
+cf_subscribe: "ติดตามการอัปเดต"
+cf_back_to_top: "กลับขึ้นด้านบน"
+
+# Additional interface translations / 补充界面词条
+cf_gallery_categories: หมวดหมู่แกลเลอรี
+cf_comment_rules_text: โปรดแสดงความคิดเห็นอย่างสุภาพและเคารพผู้เขียนและผู้อ่านคนอื่น คุณต้องเข้าสู่ระบบเพื่อแสดงความคิดเห็น ความคิดเห็นจะเผยแพร่หลังจากผู้ดูแลอนุมัติ
+cf_comment_placeholder: ความคิดเห็นของคุณจะเผยแพร่หลังจากได้รับการอนุมัติ

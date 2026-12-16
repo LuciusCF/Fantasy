@@ -1,10 +1,11 @@
 
 {{ define "main" }}
 
+{{/* 视频页面配置及多语言界面文字 */}}
 {{ $groups := .Params.video_groups }}
-{{ $is_zh := hasPrefix .Site.Language.Lang "zh" }}
-{{ $watch_label := cond $is_zh "点击观看视频" "Watch Video" }}
-{{ $error_label := cond $is_zh "视频暂不可播放" "Video unavailable" }}
+{{ $watch_label := i18n "cf_watch_video" }}
+{{ $error_label := i18n "cf_video_unavailable" }}
+{{ $categories_label := i18n "cf_video_categories" }}
 
 <style>
 
@@ -61,7 +62,7 @@
     border-bottom: 1px solid rgba(128,128,128,0.25);
   }
 
-  /* 视频网格：电脑端每行两个视频 */
+  /* 电脑端每行两个视频 */
 
   .cf-video-grid {
     display: grid;
@@ -83,7 +84,7 @@
     box-shadow: 0 3px 12px rgba(0,0,0,0.08);
   }
 
-  /* 播放器：统一使用16:9比例 */
+  /* 播放器统一采用 16:9 比例 */
 
   .cf-video-player {
     position: relative;
@@ -134,7 +135,7 @@
     margin-bottom: 0;
   }
 
-  /* 视频无法播放或仅提供外链时的占位区域 */
+  /* 视频占位区域 */
 
   .cf-video-player .cf-video-placeholder {
     display: flex;
@@ -143,15 +144,16 @@
     box-sizing: border-box;
     width: 100%;
     height: 100%;
+    padding: 20px;
     color: #fff;
     text-align: center;
     text-decoration: none;
-    padding: 20px;
   }
 
-  /* 手机端自适应：每行一个视频 */
+  /* 手机端每行一个视频 */
 
   @media (max-width: 768px) {
+
     .cf-video-container {
       padding: 24px 16px 40px;
     }
@@ -164,6 +166,7 @@
     .cf-video-info {
       padding: 12px;
     }
+
   }
 
 </style>
@@ -173,26 +176,35 @@
   {{/* 页面标题及介绍 */}}
 
   <header class="cf-video-header">
+
     <h1>{{ .Title }}</h1>
+
     <div class="cf-video-description">
       {{ .Content }}
     </div>
+
   </header>
 
-  {{/* 分类导航：自动隐藏空白分类 */}}
+  {{/* 分类导航，自动隐藏空白分类 */}}
 
-  <nav class="cf-video-navigation"
-       aria-label="{{ cond $is_zh "视频分类" "Video categories" }}">
+  <nav
+    class="cf-video-navigation"
+    aria-label="{{ $categories_label }}">
+
     {{ range $index, $group := $groups }}
+
       {{ if $group.items }}
         <a href="#video-{{ $index }}">{{ $group.title }}</a>
       {{ end }}
+
     {{ end }}
+
   </nav>
 
   {{/* 按照配置顺序展示视频分类 */}}
 
   {{ range $index, $group := $groups }}
+
     {{ if $group.items }}
 
       <section id="video-{{ $index }}" class="cf-video-section">
@@ -203,7 +215,7 @@
 
           {{ range $group.items }}
 
-            {{/* 初始化视频参数，默认来源为YouTube */}}
+            {{/* 初始化视频参数 */}}
 
             {{ $item := . }}
             {{ $provider := lower ($item.provider | default "youtube") }}
@@ -213,13 +225,13 @@
             {{ $poster := "" }}
             {{ $mime := $item.mime | default "" }}
 
-            {{/* 获取自定义视频封面 */}}
+            {{/* 获取自定义封面 */}}
 
             {{ with $item.poster }}
               {{ $poster = partial "asset-url.html" . }}
             {{ end }}
 
-            {{/* 根据视频来源生成播放器地址 */}}
+            {{/* 根据视频来源生成播放地址 */}}
 
             {{ if eq $provider "youtube" }}
 
@@ -262,13 +274,13 @@
 
             {{ end }}
 
-            {{/* 自定义嵌入地址优先于自动生成的地址 */}}
+            {{/* 自定义嵌入地址优先 */}}
 
             {{ with $item.embed_url }}
               {{ $embed_url = . }}
             {{ end }}
 
-            {{/* 安全检查：仅接受HTTPS资源 */}}
+            {{/* 安全检查：仅接受 HTTPS 地址 */}}
 
             {{ if not (hasPrefix $embed_url "https://") }}
               {{ $embed_url = "" }}
@@ -303,7 +315,7 @@
                     allowfullscreen>
                   </iframe>
 
-                {{/* Cloudflare R2及其他直接视频文件 */}}
+                {{/* Cloudflare R2 及其他直接视频文件 */}}
 
                 {{ else if $video_url }}
 
@@ -321,37 +333,42 @@
 
                   </video>
 
-                {{/* 不支持嵌入播放的视频：点击封面跳转 */}}
+                {{/* 仅提供外链的视频 */}}
 
                 {{ else if $watch_url }}
 
                   {{ if $poster }}
 
-                    <a href="{{ $watch_url }}"
-                       target="_blank"
-                       rel="noopener"
-                       aria-label="{{ $watch_label }}">
+                    <a
+                      href="{{ $watch_url }}"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="{{ $watch_label }}">
 
                       <img
                         src="{{ $poster }}"
                         alt="{{ $item.title }}"
                         loading="lazy"
+                        decoding="async"
                         referrerpolicy="strict-origin-when-cross-origin">
 
                     </a>
 
                   {{ else }}
 
-                    <a href="{{ $watch_url }}"
-                       target="_blank"
-                       rel="noopener"
-                       class="cf-video-placeholder">
+                    <a
+                      href="{{ $watch_url }}"
+                      target="_blank"
+                      rel="noopener"
+                      class="cf-video-placeholder">
+
                       {{ $watch_label }}
+
                     </a>
 
                   {{ end }}
 
-                {{/* 无有效视频地址时显示提示 */}}
+                {{/* 没有有效视频地址 */}}
 
                 {{ else }}
 
@@ -363,7 +380,7 @@
 
               </div>
 
-              {{/* 仅显示视频标题和介绍，不显示来源名称 */}}
+              {{/* 视频标题及介绍，不显示平台名称 */}}
 
               <div class="cf-video-info">
 
@@ -372,9 +389,11 @@
                 </h3>
 
                 {{ with $item.description }}
+
                   <div class="cf-video-caption">
                     {{ . | markdownify }}
                   </div>
+
                 {{ end }}
 
               </div>
@@ -388,6 +407,7 @@
       </section>
 
     {{ end }}
+
   {{ end }}
 
 </div>

@@ -1,0 +1,39 @@
+# Caelum Fantasy — 简体中文
+# Custom interface translations / 自定义界面词条
+# Novel title translations are provisional / 小说译名可按官方译名调整
+
+# Navigation / 导航
+cf_home: "首页"
+cf_novel: "天之五绝"
+cf_people: "人物"
+cf_gallery: "画廊"
+cf_video: "视频"
+cf_comment: "评论"
+cf_contact: "联系作者"
+
+# Content sections / 内容区块
+cf_latest_chapters: "最新章节"
+cf_featured_videos: "精选视频"
+cf_character_designs: "人物设定"
+cf_character_gallery: "设定集"
+cf_concept_art: "设定图"
+
+# Video / 视频
+cf_watch_video: "点击观看视频"
+cf_video_unavailable: "视频暂不可播放"
+cf_video_categories: "视频分类"
+
+# Comments / 评论
+cf_comment_guidelines: "评论区规则"
+cf_comment_loading: "正在加载评论区……"
+cf_comment_unavailable: "评论服务暂不可用，请稍后重试。"
+
+# Utilities / 通用功能
+cf_translate: "网页翻译"
+cf_subscribe: "订阅更新"
+cf_back_to_top: "返回顶部"
+
+# Additional interface translations / 补充界面词条
+cf_gallery_categories: 画廊分类
+cf_comment_rules_text: 请文明交流，尊重作者及其他读者。评论需要登录，并经管理员审核后公开。
+cf_comment_placeholder: 欢迎留言。评论将在审核通过后公开。

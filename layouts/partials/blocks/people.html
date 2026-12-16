@@ -1,15 +1,16 @@
 
 {{/* Hugo Blox: People */}}
-{{/* Documentation: https://hugoblox.com/blocks/ */}}
-{{/* License: https://github.com/HugoBlox/hugo-blox-builder/blob/main/LICENSE.md */}}
+{{/* Based on Hugo Blox, MIT License */}}
+{{/* https://github.com/HugoBlox/hugo-blox-builder/blob/main/LICENSE.md */}}
 
 {{/* 初始化页面及区块参数 */}}
 {{ $page := .wcPage }}
 {{ $block := .wcBlock }}
+{{ $content := $block.content | default (dict) }}
+{{ $design := $block.design | default (dict) }}
 {{ $lang := lower $page.Site.Language.Lang }}
 
 {{/* 人物卡片显示设置 */}}
-{{ $design := $block.design | default (dict) }}
 {{ $show_social := $design.show_social | default false }}
 {{ $show_organizations := $design.show_organizations | default false }}
 {{ $show_interests := true }}
@@ -49,55 +50,58 @@
   {{ end }}
 {{ end }}
 
-{{ $groups = $enabled_groups }}
-
-{{/* 获取当前语言版本的人物资料 */}}
+{{/* 获取当前语言的人物资料 */}}
 {{ $authors := where $page.Site.Pages "Section" "authors" }}
 
-{{/* 人物排序设置：默认按照权重升序排列 */}}
-{{ $sort_by := $block.content.sort_by | default "Weight" }}
+{{/* 人物排序设置，默认按照权重升序排列 */}}
+{{ $sort_by := $content.sort_by | default "Weight" }}
 {{ $sort_ascending := true }}
 
-{{ if isset $block.content "sort_ascending" }}
-  {{ $sort_ascending = $block.content.sort_ascending }}
+{{ if isset $content "sort_ascending" }}
+  {{ $sort_ascending = $content.sort_ascending }}
 {{ end }}
 
 {{ $sort_order := cond $sort_ascending "asc" "desc" }}
 
-{{/* 非权重排序继续使用 Hugo Blox 原有排序函数 */}}
 {{ if ne (lower $sort_by) "weight" }}
   {{ $sort_by = partial "blox-core/functions/get_sort_by_parameter" $sort_by }}
+{{ end }}
+
+{{/* 区块标题：支持直接填写或调用 i18n */}}
+{{ $title := $content.title | default "" }}
+
+{{ with $content.title_i18n }}
+  {{ $title = (i18n .) | default $title }}
 {{ end }}
 
 <div class="row justify-content-center people-widget">
 
   {{/* 区块标题及副标题 */}}
-  {{ with $block.content.title }}
+  {{ with $title }}
     <div class="section-heading col-12 mb-3 text-center">
       <h1 class="mb-0">{{ . | markdownify | emojify }}</h1>
 
-      {{ with $block.content.subtitle }}
+      {{ with $content.subtitle }}
         <p class="mt-1">{{ . | markdownify | emojify }}</p>
       {{ end }}
     </div>
   {{ end }}
 
-  {{/* 区块介绍文字 */}}
-  {{ with $block.content.text }}
+  {{ with $content.text }}
     <div class="col-md-12">
       {{ . | emojify | $page.RenderString }}
     </div>
   {{ end }}
 
-  {{/* 按照分类字典中的顺序展示已启用的分类 */}}
-  {{ range $groups }}
+  {{/* 按照分类字典顺序展示已启用的分类 */}}
+  {{ range $enabled_groups }}
 
     {{ $group := . }}
 
-    {{/* 获取当前语言的分类名称，缺少译名时使用英文 */}}
+    {{/* 当前语言缺少译名时，使用英文作为备用 */}}
     {{ $label := index $group.labels $lang | default $group.labels.en | default $group.id }}
 
-    {{/* 兼容统一分类 ID、多语言名称及历史别名 */}}
+    {{/* 兼容分类 ID、多语言名称及历史别名 */}}
     {{ $keys := slice $group.id }}
 
     {{ range $group.labels }}
@@ -110,10 +114,9 @@
 
     {{ $keys = uniq $keys }}
 
-    {{/* 筛选属于当前分类的人物 */}}
+    {{/* 筛选并排序人物 */}}
     {{ $query := where $authors ".Params.user_groups" "intersect" $keys }}
 
-    {{/* 人物排序：权重排序使用 Hugo 原生 ByWeight 方法 */}}
     {{ if eq (lower $sort_by) "weight" }}
 
       {{ $query = $query.ByWeight }}
@@ -123,10 +126,7 @@
       {{ end }}
 
     {{ else }}
-
-      {{/* 兼容姓名、日期等其他排序方式 */}}
       {{ $query = sort $query $sort_by $sort_order }}
-
     {{ end }}
 
     {{/* 自动隐藏没有人物的分类 */}}
@@ -138,7 +138,7 @@
 
       {{ range $query }}
 
-        {{/* 获取人物头像及详情页链接 */}}
+        {{/* 获取头像资源及人物详情页链接 */}}
         {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
         {{ $link := .RelPermalink }}
         {{ $src := "" }}
@@ -148,7 +148,7 @@
           {{ $src = partial "asset-url.html" . }}
         {{ end }}
 
-        {{/* R2 头像未配置时，使用 Gravatar 或本地头像 */}}
+        {{/* Gravatar 及本地头像备用机制 */}}
         {{ if not $src }}
 
           {{ if and $page.Site.Params.features.avatar.gravatar .Params.email }}
@@ -157,14 +157,17 @@
 
           {{ else if $avatar }}
 
-            {{ $avatar_image := $avatar.Fill "270x270 Center" }}
-            {{ $src = $avatar_image.RelPermalink }}
+            {{ if eq $avatar.MediaType.SubType "svg" }}
+              {{ $src = $avatar.RelPermalink }}
+            {{ else }}
+              {{ $avatar_image := $avatar.Fill "270x270 Center" }}
+              {{ $src = $avatar_image.RelPermalink }}
+            {{ end }}
 
           {{ end }}
 
         {{ end }}
 
-        {{/* 人物卡片 */}}
         <div class="col-12 col-sm-auto people-person">
 
           {{/* 人物头像 */}}
@@ -177,6 +180,7 @@
                 width="270"
                 height="270"
                 loading="lazy"
+                decoding="async"
                 class="avatar {{ if eq $avatar_shape "square" }}avatar-square{{ else }}avatar-circle{{ end }}"
                 src="{{ $src }}"
                 alt="{{ .Title }}"
@@ -185,9 +189,9 @@
 
           {{ end }}
 
-          {{/* 人物名称及介绍 */}}
           <div class="portrait-title">
 
+            {{/* 人物名称 */}}
             <h2>
               <a href="{{ $link }}">{{ .Title }}</a>
             </h2>

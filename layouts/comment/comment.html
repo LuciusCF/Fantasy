@@ -1,17 +1,34 @@
 
 {{ define "main" }}
 
+{{/* 评论服务配置 */}}
 {{ $server := site.Params.waline_server_url }}
 {{ $turnstile := site.Params.waline_turnstile_key | default "" }}
-{{ $is_zh := hasPrefix .Site.Language.Lang "zh" }}
-{{ $lang := cond $is_zh "zh-CN" "en" }}
+
+{{/* 获取当前网站语言及 Waline 对应语言 */}}
+{{ $site_lang := lower .Site.Language.Lang }}
+{{ $lang := "en" }}
+
+{{ with site.Data.waline_languages }}
+
+  {{ $lang = index . $site_lang | default "en" }}
+
+{{ end }}
+
+{{/* 多语言界面文字 */}}
+{{ $guidelines := i18n "cf_comment_guidelines" }}
+{{ $rules_text := i18n "cf_comment_rules_text" }}
+{{ $loading_text := i18n "cf_comment_loading" }}
+{{ $error_text := i18n "cf_comment_unavailable" }}
+{{ $placeholder := i18n "cf_comment_placeholder" }}
 
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@waline/client@v3/dist/waline.css"
->
+  href="https://unpkg.com/@waline/client@v3/dist/waline.css">
 
 <style>
+
+  /* 评论页面整体布局 */
 
   .cf-comment-container {
     max-width: 1080px;
@@ -30,6 +47,8 @@
     line-height: 1.9;
   }
 
+  /* 评论区规则 */
+
   .cf-comment-notice {
     padding: 16px 20px;
     margin: 24px 0;
@@ -44,6 +63,8 @@
     margin: 8px 0 0;
   }
 
+  /* 评论组件 */
+
   .cf-comment-panel {
     margin-top: 35px;
     padding: 24px;
@@ -57,6 +78,8 @@
     opacity: 0.8;
     padding: 16px;
   }
+
+  /* 手机端自适应 */
 
   @media (max-width: 768px) {
 
@@ -74,6 +97,8 @@
 
 <div class="cf-comment-container">
 
+  {{/* 页面标题及介绍 */}}
+
   <header class="cf-comment-header">
 
     <h1>{{ .Title }}</h1>
@@ -84,42 +109,26 @@
 
   </header>
 
+  {{/* 多语言评论区规则 */}}
+
   <div class="cf-comment-notice">
 
-    {{ if $is_zh }}
+    <strong>{{ $guidelines }}</strong>
 
-      <strong>评论区规则</strong>
-
-      <p>
-        请文明交流，尊重作者及其他读者。
-        评论需要登录，并经管理员审核后公开。
-      </p>
-
-    {{ else }}
-
-      <strong>Community Guidelines</strong>
-
-      <p>
-        Please respect the author and other readers.
-        Login is required. All comments are subject
-        to moderation before publication.
-      </p>
-
-    {{ end }}
+    <p>{{ $rules_text }}</p>
 
   </div>
+
+  {{/* Waline 评论区域 */}}
 
   <div class="cf-comment-panel">
 
     <div
       id="cf-comment-status"
-      role="status"
-    >
-      {{ if $is_zh }}
-        正在加载评论区……
-      {{ else }}
-        Loading comment section...
-      {{ end }}
+      role="status">
+
+      {{ $loading_text }}
+
     </div>
 
     <div
@@ -127,7 +136,9 @@
       data-server="{{ $server }}"
       data-lang="{{ $lang }}"
       data-turnstile="{{ $turnstile }}"
-    ></div>
+      data-placeholder="{{ $placeholder }}"
+      data-error="{{ $error_text }}">
+    </div>
 
   </div>
 
@@ -137,9 +148,16 @@
 
   const container = document.getElementById('waline');
   const status = document.getElementById('cf-comment-status');
-  const zh = container.dataset.lang === 'zh-CN';
 
   try {
+
+    /* 检查评论服务器配置 */
+
+    if (!container.dataset.server) {
+      throw new Error('Waline server URL is not configured.');
+    }
+
+    /* 加载 Waline 客户端 */
 
     const { init } = await import(
       'https://unpkg.com/@waline/client@v3/dist/waline.js'
@@ -151,9 +169,15 @@
 
       serverURL: container.dataset.server,
 
+      /* 所有语言版本共享同一个评论区 */
+
       path: '/comment/',
 
+      /* 根据网站语言自动切换评论组件 */
+
       lang: container.dataset.lang,
+
+      /* 保留原有评论配置 */
 
       login: 'force',
 
@@ -169,13 +193,17 @@
 
       reaction: true,
 
+      /* 多语言评论输入框提示 */
+
       locale: {
-        placeholder: zh
-          ? '欢迎留言。评论将在审核通过后公开。'
-          : 'Your comment will appear after approval.'
+
+        placeholder: container.dataset.placeholder
+
       }
 
     };
+
+    /* Cloudflare Turnstile 人机验证 */
 
     if (container.dataset.turnstile) {
 
@@ -192,9 +220,8 @@
 
     status.hidden = false;
 
-    status.textContent = zh
-      ? '评论服务暂不可用，请稍后重试。'
-      : 'Comment service unavailable. Please try again later.';
+    status.textContent =
+      container.dataset.error;
 
     console.error(error);
 

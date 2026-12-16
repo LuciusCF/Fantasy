@@ -1,0 +1,39 @@
+# Caelum Fantasy — Русский
+# Custom interface translations / 自定义界面词条
+# Novel title translations are provisional / 小说译名可按官方译名调整
+
+# Navigation / 导航
+cf_home: "Главная"
+cf_novel: "Великая пятёрка"
+cf_people: "Персонажи"
+cf_gallery: "Галерея"
+cf_video: "Видео"
+cf_comment: "Комментарии"
+cf_contact: "Связаться с автором"
+
+# Content sections / 内容区块
+cf_latest_chapters: "Последние главы"
+cf_featured_videos: "Избранные видео"
+cf_character_designs: "Дизайн персонажей"
+cf_character_gallery: "Галерея персонажей"
+cf_concept_art: "Концепт-арт"
+
+# Video / 视频
+cf_watch_video: "Смотреть видео"
+cf_video_unavailable: "Видео недоступно"
+cf_video_categories: "Категории видео"
+
+# Comments / 评论
+cf_comment_guidelines: "Правила комментирования"
+cf_comment_loading: "Загрузка комментариев…"
+cf_comment_unavailable: "Сервис комментариев временно недоступен. Пожалуйста, попробуйте позже."
+
+# Utilities / 通用功能
+cf_translate: "Перевести страницу"
+cf_subscribe: "Подписаться на обновления"
+cf_back_to_top: "Наверх"
+
+# Additional interface translations / 补充界面词条
+cf_gallery_categories: Категории галереи
+cf_comment_rules_text: Пожалуйста, уважайте автора и других читателей. Для комментариев необходимо войти в аккаунт. Комментарии публикуются после проверки модератором.
+cf_comment_placeholder: Ваш комментарий будет опубликован после одобрения.

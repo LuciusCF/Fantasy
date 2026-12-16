@@ -1,0 +1,39 @@
+# Caelum Fantasy — 日本語
+# Custom interface translations / 自定义界面词条
+# Novel title translations are provisional / 小说译名可按官方译名调整
+
+# Navigation / 导航
+cf_home: "ホーム"
+cf_novel: "天の五絶"
+cf_people: "登場人物"
+cf_gallery: "ギャラリー"
+cf_video: "動画"
+cf_comment: "コメント"
+cf_contact: "作者へのお問い合わせ"
+
+# Content sections / 内容区块
+cf_latest_chapters: "最新話"
+cf_featured_videos: "おすすめ動画"
+cf_character_designs: "キャラクター設定"
+cf_character_gallery: "設定資料集"
+cf_concept_art: "設定画"
+
+# Video / 视频
+cf_watch_video: "動画を見る"
+cf_video_unavailable: "動画を再生できません"
+cf_video_categories: "動画カテゴリー"
+
+# Comments / 评论
+cf_comment_guidelines: "コメント欄のルール"
+cf_comment_loading: "コメントを読み込んでいます…"
+cf_comment_unavailable: "コメント機能は現在利用できません。しばらくしてからもう一度お試しください。"
+
+# Utilities / 通用功能
+cf_translate: "ページを翻訳"
+cf_subscribe: "更新情報を購読"
+cf_back_to_top: "ページの先頭へ"
+
+# Additional interface translations / 补充界面词条
+cf_gallery_categories: ギャラリーのカテゴリー
+cf_comment_rules_text: 作者や他の読者を尊重し、礼儀正しく交流してください。コメントにはログインが必要で、管理者の承認後に公開されます。
+cf_comment_placeholder: コメントをお寄せください。承認後に公開されます。

@@ -1,15 +1,24 @@
 
 {{/* Hugo Blox: Hero - Cloudflare R2 support */}}
 {{/* Based on Hugo Blox, MIT License */}}
-{{/* License: https://github.com/HugoBlox/hugo-blox-builder/blob/main/LICENSE.md */}}
+{{/* https://github.com/HugoBlox/hugo-blox-builder/blob/main/LICENSE.md */}}
 
-{{/* Initialise */}}
+{{/* 初始化页面及区块参数 */}}
 {{ $page := .wcPage }}
 {{ $block := .wcBlock }}
-{{ $bg := $block.design.background }}
+{{ $content := $block.content | default (dict) }}
+{{ $design := $block.design | default (dict) }}
+{{ $bg := $design.background | default (dict) }}
 
-{{/* Image configuration */}}
-{{ $image_config := $block.content.image | default dict }}
+{{/* 首页标题：支持 i18n */}}
+{{ $title := $content.title | default "" }}
+
+{{ with $content.title_i18n }}
+  {{ $title = (i18n .) | default $title }}
+{{ end }}
+
+{{/* 图片资源配置 */}}
+{{ $image_config := $content.image | default (dict) }}
 {{ $external_image := "" }}
 
 {{ with $image_config.path }}
@@ -17,160 +26,185 @@
 {{ end }}
 
 {{ $has_image := or $external_image $image_config.filename }}
-{{ $image_alt := $image_config.alt | default site.Title }}
+{{ $image_alt := $image_config.alt | default $page.Site.Title }}
 
-{{/* Hero layout */}}
-{{ if $has_image }}
-<div class="row">
-  <div class="col-12 col-md-6 text-center text-md-left">
+{{ with $image_config.alt_i18n }}
+  {{ $image_alt = (i18n .) | default $image_alt }}
 {{ end }}
 
-    {{/* Hero title */}}
-    {{ with $block.content.title }}
-      <h1 class="hero-title">{{ . | markdownify }}</h1>
-    {{ end }}
+{{/* 首页图文布局 */}}
+{{ if $has_image }}
+  <div class="row">
+    <div class="col-12 col-md-6 text-center text-md-left">
+{{ end }}
 
-    {{/* Hero text */}}
-    {{ with $block.content.text }}
-      <div class="hero-lead">
-        {{ . | $page.RenderString | emojify }}
-      </div>
-    {{ end }}
+  {{/* 首页标题 */}}
+  {{ with $title }}
+    <h1 class="hero-title">{{ . | markdownify }}</h1>
+  {{ end }}
 
-    {{/* Call-to-action links */}}
-    {{ with $block.content.cta }}
-      {{ if .url }}
+  {{/* 首页正文 */}}
+  {{ with $content.text }}
+    <div class="hero-lead">
+      {{ . | $page.RenderString | emojify }}
+    </div>
+  {{ end }}
 
-        {{ $pack := or .icon_pack "fas" }}
-        {{ $prefix := $pack }}
+  {{/* 主按钮 */}}
+  {{ with $content.cta }}
+    {{ if .url }}
 
-        {{ if in (slice "fab" "fas" "far" "fal") $pack }}
-          {{ $prefix = "fa" }}
-        {{ end }}
+      {{ $pack := or .icon_pack "fas" }}
+      {{ $prefix := $pack }}
 
-        {{ $link := .url }}
-        {{ $scheme := (urls.Parse $link).Scheme }}
+      {{ if in (slice "fab" "fas" "far" "fal") $pack }}
+        {{ $prefix = "fa" }}
+      {{ end }}
 
-        {{ if not $scheme }}
-          {{ $link = $link | relLangURL }}
-        {{ end }}
+      {{ $link := .url }}
+      {{ $scheme := (urls.Parse $link).Scheme }}
+      {{ $label := .label | default "" }}
 
-        <p class="cta-btns">
+      {{ with .label_i18n }}
+        {{ $label = (i18n .) | default $label }}
+      {{ end }}
 
-          <a
-            href="{{ $link | safeURL }}"
-            {{ if in (slice "http" "https") $scheme }}
-              target="_blank" rel="noopener"
-            {{ end }}
-            class="btn {{ if $bg.text_color_light }}btn-light{{ else }}btn-primary{{ end }} btn-lg mb-md-1"
-          >
-            {{ with .icon }}
-              <i class="{{ $pack }} {{ $prefix }}-{{ . }} pr-1"
-                 aria-hidden="true"></i>
-            {{ end }}
+      {{/* 相对链接自动适配当前语言 */}}
+      {{ if and (not $scheme) (not (hasPrefix $link "#")) (not (hasPrefix $link "//")) }}
+        {{ $link = $link | relLangURL }}
+      {{ end }}
 
-            {{ .label | markdownify | emojify | safeHTML }}
-          </a>
+      <p class="cta-btns">
 
-          {{/* Alternative CTA */}}
-          {{ with $block.content.cta_alt }}
-            {{ if .url }}
+        <a
+          href="{{ $link | safeURL }}"
+          {{ if in (slice "http" "https") $scheme }}
+            target="_blank" rel="noopener"
+          {{ end }}
+          class="btn {{ if $bg.text_color_light }}btn-light{{ else }}btn-primary{{ end }} btn-lg mb-md-1">
 
-              {{ $alt_link := .url }}
-              {{ $alt_scheme := (urls.Parse $alt_link).Scheme }}
-
-              {{ if not $alt_scheme }}
-                {{ $alt_link = $alt_link | relLangURL }}
-              {{ end }}
-
-              <a
-                href="{{ $alt_link | safeURL }}"
-                {{ if in (slice "http" "https") $alt_scheme }}
-                  target="_blank" rel="noopener"
-                {{ end }}
-                class="hero-cta-alt btn-lg pl-md-4"
-              >
-                {{ .label | markdownify | emojify | safeHTML }}
-                <i class="fas fa-angle-right"></i>
-              </a>
-
-            {{ end }}
+          {{ with .icon }}
+            <i
+              class="{{ $pack }} {{ $prefix }}-{{ . }} pr-1"
+              aria-hidden="true">
+            </i>
           {{ end }}
 
-        </p>
+          {{ $label | markdownify | emojify }}
 
-      {{ end }}
-    {{ end }}
+        </a>
 
-    {{/* CTA note */}}
-    {{ with $block.content.cta_note }}
-      <p class="hero-note text-muted mb-3 mb-md-1">
-        {{ .label | markdownify | emojify | safeHTML }}
+        {{/* 第二个按钮 */}}
+        {{ with $content.cta_alt }}
+          {{ if .url }}
+
+            {{ $alt_link := .url }}
+            {{ $alt_scheme := (urls.Parse $alt_link).Scheme }}
+            {{ $alt_label := .label | default "" }}
+
+            {{ with .label_i18n }}
+              {{ $alt_label = (i18n .) | default $alt_label }}
+            {{ end }}
+
+            {{ if and (not $alt_scheme) (not (hasPrefix $alt_link "#")) (not (hasPrefix $alt_link "//")) }}
+              {{ $alt_link = $alt_link | relLangURL }}
+            {{ end }}
+
+            <a
+              href="{{ $alt_link | safeURL }}"
+              {{ if in (slice "http" "https") $alt_scheme }}
+                target="_blank" rel="noopener"
+              {{ end }}
+              class="hero-cta-alt btn-lg pl-md-4">
+
+              {{ $alt_label | markdownify | emojify }}
+              <i class="fas fa-angle-right" aria-hidden="true"></i>
+
+            </a>
+
+          {{ end }}
+        {{ end }}
+
       </p>
+
+    {{ end }}
+  {{ end }}
+
+  {{/* 按钮下方说明 */}}
+  {{ with $content.cta_note }}
+
+    {{ $note := .label | default "" }}
+
+    {{ with .label_i18n }}
+      {{ $note = (i18n .) | default $note }}
     {{ end }}
 
-{{/* Hero image */}}
+    <p class="hero-note text-muted mb-3 mb-md-1">
+      {{ $note | markdownify | emojify }}
+    </p>
+
+  {{ end }}
+
+{{/* 首页图片 */}}
 {{ if $has_image }}
 
-  </div>
+    </div>
 
-  <div class="col-12 mx-auto col-md-6 {{ if $block.content.design.flip }}order-md-first{{ end }} hero-media">
+    {{ $content_design := $content.design | default (dict) }}
+    {{ $flip := or $design.flip $content_design.flip }}
 
-    {{/* Cloudflare R2 external image */}}
-    {{ if $external_image }}
+    <div class="col-12 mx-auto col-md-6 {{ if $flip }}order-md-first{{ end }} hero-media">
 
-      <img
-        src="{{ $external_image }}"
-        alt="{{ $image_alt }}"
-        fetchpriority="high"
-        decoding="async"
-        style="width: 100%; height: auto;"
-      >
+      {{/* Cloudflare R2 外部图片 */}}
+      {{ if $external_image }}
 
-    {{/* Original local image fallback */}}
-    {{ else if $image_config.filename }}
+        <img
+          src="{{ $external_image }}"
+          alt="{{ $image_alt }}"
+          fetchpriority="high"
+          decoding="async"
+          style="width: 100%; height: auto;">
 
-      {{ $image := resources.Get (path.Join "media" $image_config.filename) }}
+      {{/* 本地图片备用机制 */}}
+      {{ else if $image_config.filename }}
 
-      {{ with $image }}
+        {{ $image := resources.Get (path.Join "media" $image_config.filename) }}
 
-        {{ if eq .MediaType.SubType "svg" }}
+        {{ with $image }}
 
-          <img
-            src="{{ .RelPermalink }}"
-            alt="{{ $image_alt }}"
-          >
+          {{ if eq .MediaType.SubType "svg" }}
 
-        {{ else }}
+            <img
+              src="{{ .RelPermalink }}"
+              alt="{{ $image_alt }}">
 
-          {{ $original := . }}
-          {{ $legacy := $original.Resize "400x" }}
-          {{ $srcset := slice }}
+          {{ else }}
 
-          {{ range (slice 1200 800 400) }}
+            {{ $original := . }}
+            {{ $legacy := $original.Resize "400x" }}
+            {{ $srcset := slice }}
 
-            {{ $resized := $original.Resize (printf "%dx" .) }}
+            {{ range (slice 1200 800 400) }}
+              {{ $resized := $original.Resize (printf "%dx" .) }}
+              {{ $srcset = $srcset | append (printf "%s %dw" $resized.RelPermalink .) }}
+            {{ end }}
 
-            {{ $srcset = $srcset | append (printf "%s %dw" $resized.RelPermalink .) }}
+            <img
+              src="{{ $legacy.RelPermalink }}"
+              srcset="{{ delimit $srcset "," }}"
+              width="{{ $original.Width }}"
+              height="{{ $original.Height }}"
+              alt="{{ $image_alt }}"
+              decoding="async">
 
           {{ end }}
-
-          <img
-            src="{{ $legacy.RelPermalink }}"
-            srcset="{{ delimit $srcset "," }}"
-            width="{{ $original.Width }}"
-            height="{{ $original.Height }}"
-            alt="{{ $image_alt }}"
-          >
 
         {{ end }}
 
       {{ end }}
 
-    {{ end }}
+    </div>
 
   </div>
-
-</div>
 
 {{ end }}

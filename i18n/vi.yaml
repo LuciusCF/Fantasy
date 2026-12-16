@@ -1,0 +1,39 @@
+# Caelum Fantasy — Tiếng Việt
+# Custom interface translations / 自定义界面词条
+# Novel title translations are provisional / 小说译名可按官方译名调整
+
+# Navigation / 导航
+cf_home: "Trang chủ"
+cf_novel: "Thiên Chi Ngũ Tuyệt"
+cf_people: "Nhân vật"
+cf_gallery: "Thư viện ảnh"
+cf_video: "Video"
+cf_comment: "Bình luận"
+cf_contact: "Liên hệ tác giả"
+
+# Content sections / 内容区块
+cf_latest_chapters: "Chương mới nhất"
+cf_featured_videos: "Video nổi bật"
+cf_character_designs: "Thiết kế nhân vật"
+cf_character_gallery: "Bộ sưu tập thiết kế nhân vật"
+cf_concept_art: "Tranh ý tưởng"
+
+# Video / 视频
+cf_watch_video: "Xem video"
+cf_video_unavailable: "Hiện không thể phát video"
+cf_video_categories: "Danh mục video"
+
+# Comments / 评论
+cf_comment_guidelines: "Quy định bình luận"
+cf_comment_loading: "Đang tải bình luận…"
+cf_comment_unavailable: "Dịch vụ bình luận tạm thời không khả dụng. Vui lòng thử lại sau."
+
+# Utilities / 通用功能
+cf_translate: "Dịch trang web"
+cf_subscribe: "Đăng ký nhận cập nhật"
+cf_back_to_top: "Về đầu trang"
+
+# Additional interface translations / 补充界面词条
+cf_gallery_categories: Danh mục thư viện ảnh
+cf_comment_rules_text: Vui lòng trao đổi lịch sự, tôn trọng tác giả và các độc giả khác. Bạn cần đăng nhập để bình luận. Bình luận sẽ được công khai sau khi quản trị viên duyệt.
+cf_comment_placeholder: Bình luận của bạn sẽ được đăng sau khi được duyệt.
