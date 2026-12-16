@@ -1,5 +1,5 @@
 ---
-title: 视频
+title: "動画"
 type: video
 layout: video
 translationKey: video
@@ -7,36 +7,36 @@ url: video/
 
 video_groups:
 
-- title: 宣传片
+- title: "プロモーション映像"
   items:
 
   - provider: youtube
     id: "iH41ikZM4A0"
-    title: "《天之五绝》概念宣传片PV1"
+    title: "『Caelum Fantasy』コンセプトPV第1弾"
     description: ""
 
-    # Bilibili 示例
+    # Bilibili 記入例
 
     # - provider: bilibili
 
-    # id: "实际BV号"
+    # id: "実際のBV番号"
 
-    # title: "《天之幻想》宣传片"
+    # title: "『Caelum Fantasy』PV"
 
     # description: ""
 
-- title: 剧情预览
+- title: "ストーリー予告"
   items: 
 
   - provider: youtube
-    id: "b3pAX0hNTqA"
-    title: "《天之幻想》“沪上王家篇”宣传片"
+    id: "mzI0zVg93Q4"
+    title: "『Caelum Fantasy』「上海王家編」PV"
     description: ""
 
-- title: 人物MV
+- title: "キャラクターMV"
   items: []
 
-  # Cloudflare R2 示例
+  # Cloudflare R2 記入例
 
   # - provider: r2
 
@@ -44,18 +44,17 @@ video_groups:
 
   # poster: "image/video/yun-ying-cover.webp"
 
-  # title: "云英 · 人物MV"
+  # title: "雲英・キャラクターMV"
 
   # mime: "video/mp4"
 
   # description: ""
 
-- title: 剧情动画
+- title: "ストーリーアニメ"
   items: []
 
-- title: 其他视频
+- title: "その他の動画"
   items: []
-
 ---
 
-《天之幻想》官方影像集
+『Caelum Fantasy』公式映像集

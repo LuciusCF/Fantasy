@@ -1,26 +1,26 @@
 ---
 # Display name
-title: 王心正
+title: "王心正"
 weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 沪上王家的大公子
+role: "上海王家の長男"
 
 # Organizations/Affiliations
 organizations:
-- name: 沪上王家
+- name: "上海王家"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: 沪上王家的大公子
+bio: "上海王家の長男"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -67,7 +67,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 沪上王家
+- wang_clan_of_shanghai
 
 # Cloudflare R2 avatar
 avatar_path: "image/people/wangxinzheng/avatar.webp"
@@ -75,19 +75,17 @@ avatar_path: "image/people/wangxinzheng/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/wangxinzheng/threepiece-suit.webp"
-    title: "西装三件套"
-
-
+    title: "スリーピーススーツ"
 ---
 
-王心正是上国富豪沪上王家的家主，也是王心洁的哥哥。王心正外表儒雅俊朗，实则有霹雳手段，让下属心惊胆寒。
+王心正は上国屈指の富豪である上海王家の当主で、王心潔の兄。端正な顔立ちと上品な物腰の持ち主だが、ひとたび事を起こせば、その苛烈な手腕で部下を震え上がらせる。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元985年5月6日
+光影紀元985年5月6日
 
-###### 身高：
+###### 身長
 
-181厘米
+181 cm
 
 {{< character_gallery >}}

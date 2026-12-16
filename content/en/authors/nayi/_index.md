@@ -1,25 +1,25 @@
 ---
 # Display name
-title: Nayi
+title: "Nayi"
 weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 西纯
+role: "The Pure One of the West"
 
 # Organizations/Affiliations
 organizations:
-- name: 西京
+- name: "Western Metropolis"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 天光的挚友
+bio: "A close friend of Lucius Caelum."
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 五绝
+- five_supremes
 
 # Cloudflare R2 avatar
 avatar_path: "image/people/nayi/avatar.webp"
@@ -74,20 +74,20 @@ avatar_path: "image/people/nayi/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/nayi/common-suit.webp"
-    title: "平民装"
+    title: "Everyday clothes"
 
   - path: "image/people/nayi/race-suit.webp"
-    title: "民族装"
+    title: "Traditional dress"
 ---
 
-娜依是西族族长那卡尔汗的独女，天光的挚友，精通音乐，素有“人间乐神”的称号。
+Nayi is the only daughter of Nakar Khan, chief of the Xi people, and a close friend of Lucius Caelum. Her mastery of music has long earned her the title “Goddess of Music on Earth.”
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元996年2月27日
+February 27, 996 of the Lidow Era
 
-###### 身高：
+###### Height
 
-170厘米
+168 cm
 
 {{< character_gallery >}}

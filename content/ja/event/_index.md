@@ -1,5 +1,5 @@
 ---
-title: Recent & Upcoming Events
+title: "最近のイベントと今後の予定"
 
 # Listing view
 view: compact

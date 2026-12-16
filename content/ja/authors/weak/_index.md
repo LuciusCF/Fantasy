@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 魏克
+title: "魏克"
 weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 上国科大的老师
+role: "上国科学技術大学の教員"
 
 # Organizations/Affiliations
 organizations:
-- name: 上国科大
+- name: "上国科学技術大学"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 天光的师弟
+bio: "天光の弟弟子。"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 上国科大
+- ustc
 
 
 # Cloudflare R2 avatar
@@ -75,26 +75,26 @@ avatar_path: "image/people/weak/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/weak/common-suit1.webp"
-    title: "日常装1"
+    title: "普段着 1"
 
   - path: "image/people/weak/common-suit2.webp"
-    title: "日常装2"
+    title: "普段着 2"
 
   - path: "image/people/weak/expression1.webp"
-    title: "表情包1"
+    title: "スタンプ集 1"
 
   - path: "image/people/weak/expression2.webp"
-    title: "表情包2"
+    title: "スタンプ集 2"
 ---
 
-魏克是天光的师弟，于1020年获得博士学位，后成为上国科大的老师。魏克常常声称自己铁拳无敌，刚猛无双。周围的人称其为“魏老湿”。
+魏克は天光の弟弟子。1020年に博士号を取得し、のちに上国科学技術大学の教員となった。「我が鉄拳は無敵、剛腕に並ぶ者なし」が口癖。周囲からは「魏老師」をもじって「魏老湿」と呼ばれている。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元992年1月19日
+光影紀元992年1月19日
 
-###### 身高：
+###### 身長
 
-172厘米
+172 cm
 
 {{< character_gallery >}}

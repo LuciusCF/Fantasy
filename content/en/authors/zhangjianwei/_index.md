@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 张剑伟
-
+title: "Jianwei Zhang"
+weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 上国上将，北方军区总司令
+role: "General of Shina and commander-in-chief of the Northern Military Region"
 
 # Organizations/Affiliations
 organizations:
-- name: 北方军区
+- name: "Northern Military Region"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 上国北方军区的总司令
+bio: "Commander-in-chief of Shina’s Northern Military Region."
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 北方军
+- northern_army
 
 
 # Cloudflare R2 avatar
@@ -75,17 +75,17 @@ avatar_path: "image/people/zhangjianwei/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhangjianwei/military-suit.webp"
-    title: "北方军礼服装"
+    title: "Northern Army dress uniform"
 ---
 
-张剑伟上将是北方军区的总司令，和东南军区的林虎既是老同学，也是老战友。
+General Jianwei Zhang commands the Northern Military Region. He and Hu Lin of the Southeastern Military Region are old classmates and longtime comrades-in-arms.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元968年1月21日
+January 21, 968 of the Lidow Era
 
-###### 身高：
+###### Height
 
-179厘米
+179 cm
 
 {{< character_gallery >}}

@@ -1,16 +1,16 @@
 ---
 # Display name
-title: 夏晴
+title: "夏晴"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 红衣精英女仆
+role: "赤い制服の精鋭メイド"
 
 # Organizations/Affiliations
 organizations:
-- name: 沪上王家
+- name: "上海王家"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -18,8 +18,8 @@ bio:
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 沪上王家
+- wang_clan_of_shanghai
 
 
 # Cloudflare R2 avatar
@@ -75,17 +75,17 @@ avatar_path: "image/people/xiaqing/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xiaqing/maid-suit.webp"
-    title: "红衣精英女仆装"
+    title: "精鋭メイドの赤い制服"
 ---
 
-夏晴为沪上王家四大精英女仆之一，为人严谨细致，一丝不苟。
+夏晴は上海王家に仕える四人の精鋭メイドの一人。几帳面で細やかな気配りを欠かさず、何事にも一切手を抜かない。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元998年3月6日
+光影紀元998年3月6日
 
-###### 身高：
+###### 身長
 
-167厘米
+167 cm
 
 {{< character_gallery >}}

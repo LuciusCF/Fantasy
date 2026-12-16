@@ -1,26 +1,26 @@
 ---
 # Display name
-title: 王小影
+title: "王小影"
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 花店打工少女
+role: "花屋でアルバイトをする少女"
 
 # Organizations/Affiliations
 organizations:
-- name: 南港特别行政区
+- name: "南港特別行政区"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-#亦正亦邪的小魔女
+#善と悪の両面を持つ小悪魔
 bio: 
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -67,13 +67,9 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 南港特别行政区
-
-
+- southport
 ---
 
-王小影是南港特别行政区的一个平民少女，在初次见到天光时便帮助了天光。
+王小影は南港特別行政区に暮らす、ごく普通の少女。天光と初めて出会ったその日に、彼に手を差し伸べた。
 
-
-
-{{< character_gallery >}} 
+{{< character_gallery >}}

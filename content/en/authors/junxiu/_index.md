@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 隽秀
+title: "Junxiu"
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 流落到西部的少女
+role: "A girl adrift in the West"
 
 # Organizations/Affiliations
 organizations:
-- name: 不明
+- name: "Unknown"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 流落到西部的少女，被娜依收留
+bio: "A girl who wandered west and found shelter with Nayi."
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,15 +66,15 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 西京
+- xijing
 ---
 
-隽秀为流落到西部的少女，在西京恐袭事件现场被天光所救，后被娜依收留，成为娜依府邸的侍女。
+Junxiu had drifted far from home into the western lands when Lucius Caelum rescued her at the scene of a terrorist attack in the Western Metropolis. Nayi later took her in, and she became a maid in Nayi’s household.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元1001年5月13日
+May 13, 1001 of the Lidow Era
 
-###### 身高：
+###### Height
 
-163厘米
+163 cm

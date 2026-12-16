@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 赵安
+title: "趙安"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 北傲
+role: "北傲"
 
 # Organizations/Affiliations
 organizations:
-- name: 中央内务部
+- name: "中央内務部"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 天光的挚友，视天光为一生的劲敌。
+bio: "天光の親友であり、彼を生涯の好敵手と見なしている。"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 五绝
+- five_supremes
 
 # Cloudflare R2 avatar
 avatar_path: "image/people/zhaoan/avatar.webp"
@@ -74,31 +74,31 @@ avatar_path: "image/people/zhaoan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhaoan/red-suit.webp"
-    title: "红西装"
+    title: "赤いスーツ"
 
   - path: "image/people/zhaoan/royal-suit.webp"
-    title: "宫殿套装"
+    title: "宮廷衣装"
 
   - path: "image/people/zhaoan/sky-suit.webp"
-    title: "天空装"
+    title: "天空の装い"
 ---
 
-赵安为赵氏家族第五代独女，中央内务部部长。其人傲气无双，不把大多数人放在眼里，争强好胜，凡事力求绝顶，视天光为一生之劲敌。
+趙安は趙一族の五代目にあたる唯一の娘で、中央内務部の長を務める。並外れて気位が高く、ほとんどの人間を眼中に置かない。大の負けず嫌いで何事にも頂点を目指し、天光を生涯の好敵手と見なしている。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元990年2月18日
+光影紀元990年2月18日
 
-###### 身高：
+###### 身長
 
-180厘米
+180 cm
 
-**MBTI：**
+**MBTI**
 
 ENTJ
 
-###### 最爱的颜色：
+###### 好きな色
 
-红色
+赤
 
 {{< character_gallery >}}

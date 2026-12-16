@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 张伦泰
-
+title: "Luntai Zhang"
+weight: 20
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 北方军区少校
+role: "Major in the Northern Military Region"
 
 # Organizations/Affiliations
 organizations:
-- name: 北方军区
+- name: "Northern Military Region"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 北方军区少校
+bio: "Major in the Northern Military Region"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 北方军
+- northern_army
 
 
 # Cloudflare R2 avatar
@@ -75,17 +75,17 @@ avatar_path: "image/people/zhangluntai/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhangluntai/military-suit.webp"
-    title: "北方军礼服装"
+    title: "Northern Army dress uniform"
 ---
 
-张伦泰是北方军区总司令张剑伟的独生子，同时也是云英的同门师兄，年纪轻轻已经成为北方军的少校，是军中公认的明日之星。
+Luntai Zhang is the only son of General Jianwei Zhang, commander-in-chief of the Northern Military Region. He trained under the same master as Ying Yun and was her senior. Already a major in the Northern Army at a young age, he is widely regarded as a rising star in the ranks.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元992年7月16日
+July 16, 992 of the Lidow Era
 
-###### 身高：
+###### Height
 
-185厘米
+185 cm
 
 {{< character_gallery >}}

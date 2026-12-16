@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 彤彤
-
+title: "Tongtong"
+weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 神秘画师
+role: "A mysterious painter"
 
 # Organizations/Affiliations
 organizations:
-- name: 神秘人物
+- name: "A figure shrouded in mystery"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 神秘画师
+bio: "A mysterious painter"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 神秘人物
+- mysterious_individual
 
 
 # Cloudflare R2 avatar
@@ -75,26 +75,26 @@ avatar_path: "image/people/tongtong/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/tongtong/white-suit.webp"
-    title: "白色洋装"
+    title: "White dress"
 
   - path: "image/people/tongtong/threepoints.webp"
-    title: "守护灵 三点"
+    title: "Three Dots, her guardian spirit"
 ---
 
-彤彤为神秘画师，无人知道其来历，她会以各种不同的身份、性格、面目出现在世间，留下神秘莫测的画作。彤彤和天光之间似乎有某种联系，她的画作每次都能给天光启示。
+No one knows where the painter Tongtong comes from. She appears in the world under different identities, each time with a new face and temperament, leaving enigmatic paintings in her wake. She and Lucius Caelum seem to share a bond. Every one of her paintings offers him a new insight.
 
-彤彤头上的袖珍尺寸白猫是她的守护灵，三点。
+The tiny white cat perched on Tongtong’s head is her guardian spirit, Three Dots.
 
-###### 出生日期：
+###### Date of birth
 
-不明
+Unknown
 
-###### 身高：
+###### Height
 
-163厘米
+163 cm
 
-###### 守护灵：
+###### Guardian spirit
 
-三点
+Three Dots
 
 {{< character_gallery >}}

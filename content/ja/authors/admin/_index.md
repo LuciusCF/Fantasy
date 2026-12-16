@@ -1,6 +1,6 @@
 ---
 # Display name
-title: 天光
+title: "天光"
 weight: 30
 # Full Name (for SEO)
 #first_name: Nelson
@@ -10,11 +10,11 @@ weight: 30
 superuser: true
 
 # Role/position
-role: 中神通
+role: "中神通"
 
 # Organizations/Affiliations
 organizations:
-  - name: 天之家族
+  - name: "天一族"
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
@@ -69,7 +69,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - 五绝
+  - five_supremes
 
 # Cloudflare R2 avatar
 avatar_path: "image/people/admin/avatar.webp"
@@ -77,24 +77,23 @@ avatar_path: "image/people/admin/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/admin/black-white-coat.webp"
-    title: "黑白风衣装"
+    title: "モノトーンのトレンチコート"
 
   - path: "image/people/admin/sky-suit.webp"
-    title: "天空装"
-
+    title: "天空の装い"
 ---
 
-天光是江南地区天之家族的公子，为人沉稳冷静，喜怒不形于色，其身世成谜。
+天光は江南地方の天一族の御曹司。沈着冷静で、喜怒を顔に出さない。その出生には謎が多い。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元990年2月18日
+光影紀元990年2月18日
 
-###### 身高：
+###### 身長
 
-180厘米
+180 cm
 
-**MBTI：**
+**MBTI**
 
 INTJ
 

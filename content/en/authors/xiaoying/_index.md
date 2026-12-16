@@ -1,26 +1,26 @@
 ---
 # Display name
-title: 王小影
+title: "Xiaoying Wang"
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 花店打工少女
+role: "A girl who works part-time at a flower shop"
 
 # Organizations/Affiliations
 organizations:
-- name: 南港特别行政区
+- name: "Southport Special Administrative Region"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-#亦正亦邪的小魔女
+#A little witch who walks the line between good and evil
 bio: 
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -67,13 +67,9 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 南港特别行政区
-
-
+- southport
 ---
 
-王小影是南港特别行政区的一个平民少女，在初次见到天光时便帮助了天光。
+Xiaoying Wang is an ordinary girl from the Southport Special Administrative Region. She came to Lucius Caelum’s aid the very first time they met.
 
-
-
-{{< character_gallery >}} 
+{{< character_gallery >}}

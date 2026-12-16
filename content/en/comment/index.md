@@ -1,13 +1,12 @@
 ---
-title: Comment
+title: "Comment Wall"
 type: comment
 layout: comment
 translationKey: comment
 url: comment/
 commentable: false
-
 ---
 
-Welcome to the Caelum Fantasy reader community.
+Welcome to the *Caelum Fantasy* comment wall.
 
-Feel free to share your thoughts about the story, characters, worldbuilding, artwork and videos, or offer suggestions to the author.
+Share your thoughts on the plot, characters, worldbuilding, art, and videos. You can also leave suggestions for the author.

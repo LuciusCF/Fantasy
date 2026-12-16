@@ -1,21 +1,18 @@
 ---
-# Leave the homepage title empty to use the site title
-title:
+title: "Caelum Fantasy"
 date: 2026-12-16
 type: landing
 
 sections:
   - block: hero
     content:
-      title:         
+      title:
       image:
-        path: "image/home/sky-palace.webp"
+        path: "image/home/sky-palace-five-supremes.webp"
         alt_i18n: cf_novel
-      text: |
-        《天之幻想》是一个奇幻类故事，发生在虚构的架空世界——光影世界，通过主角们的视角逐步揭开了这个独特的幻想世界的种种奥秘。该系列分为三部分，第一部分为《天之五绝》。
 
-        {{< i18n_novel_link >}}
-
+      text_i18n: cf_novel_intro
+      show_novel_link: true
 
   - block: home-video
     content:
@@ -23,19 +20,19 @@ sections:
       items:
 
         - provider: youtube
-          id: "b3pAX0hNTqA"
-          title: "《天之幻想》“沪上王家篇”宣传片"
+          id: "mzI0zVg93Q4"
+          title: "『Caelum Fantasy』「上海王家編」PV"
 
         - provider: youtube
           id: "iH41ikZM4A0"
-          title: "《天之五绝》概念宣传片PV1"
+          title: "『Caelum Fantasy』コンセプトPV第1弾"
 
     design:
       columns: '1'
 
   - block: collection
     content:
-      title: 最新章节
+      title_i18n: cf_latest_chapters
       subtitle:
       text:
       count: 5
@@ -51,6 +48,4 @@ sections:
     design:
       view: card
       columns: '1'
-
-
 ---

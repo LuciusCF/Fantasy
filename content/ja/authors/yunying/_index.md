@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 云英
+title: "雲英"
 weight: 20
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 东南军特种部队鹰小队上尉
+role: "東南軍特殊部隊「鷹小隊」大尉"
 
 # Organizations/Affiliations
 organizations:
-- name: 东南军区
+- name: "東南軍区"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 神秘军人
+bio: "謎に包まれた軍人。"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 东南军
+- southeastern_army
 
 
 # Cloudflare R2 avatar
@@ -75,20 +75,20 @@ avatar_path: "image/people/yunying/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/yunying/military-suit.webp"
-    title: "东南军礼服装"
+    title: "東南軍の礼装"
 
   - path: "image/people/yunying/common-suit.webp"
-    title: "平民装"
+    title: "平服"
 ---
 
-云英是上国东南军区特种部队鹰小队上尉，奉东南军司令之命前往西京调查丢失弹头之事，从而被牵扯进一桩惊天阴谋。
+雲英は上国東南軍区の特殊部隊「鷹小隊」に所属する大尉。東南軍司令官の命で、行方不明の弾頭を調べるため西京に向かい、世を揺るがす陰謀に巻き込まれていく。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元992年8月3日
+光影紀元992年8月3日
 
-###### 身高：
+###### 身長
 
-175厘米
+175 cm
 
 {{< character_gallery >}}

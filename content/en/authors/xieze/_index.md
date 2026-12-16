@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 谢泽
-
+title: "Ze Xie"
+weight: 20
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 进击的型男团成员
+role: "Member of the Dashing Gentlemen"
 
 # Organizations/Affiliations
 organizations:
-- name: 上国科学技术大学进击的型男团
+- name: "The Dashing Gentlemen of the University of Science and Technology of Shina"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 进击的型男团成员
+bio: "Member of the Dashing Gentlemen"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 上国科大
+- ustc
 
 
 # Cloudflare R2 avatar
@@ -75,24 +75,24 @@ avatar_path: "image/people/xieze/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xieze/xieze.webp"
-    title: "谢泽"
+    title: "Ze Xie"
 
   - path: "image/people/xieze/mona.webp"
-    title: "美娜"
+    title: "Mona"
 ---
 
-上国科学技术大学进击的型男团成员之一，为上国科大材料科学与工程系大三学生，为人真诚温柔。
+A member of the Dashing Gentlemen at the University of Science and Technology of Shina, Ze Xie is a third-year student in the Department of Materials Science and Engineering. He is gentle and sincere.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元997年11月7日
+November 7, 997 of the Lidow Era
 
-###### 身高：
+###### Height
 
-178厘米
+178 cm
 
-###### 机械姬：
+###### Android companion
 
-美娜
+Mona
 
 {{< character_gallery >}}

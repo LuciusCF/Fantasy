@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Lucius Caelum
+title: "Lucius Caelum"
 weight: 30
 # Full Name (for SEO)
 #first_name: Nelson
@@ -10,11 +10,11 @@ weight: 30
 superuser: true
 
 # Role/position
-role: 中神通
+role: "The Sage of the Center"
 
 # Organizations/Affiliations
 organizations:
-  - name: Caelum Family
+  - name: "Caelum Family"
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
@@ -69,7 +69,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - 五绝
+  - five_supremes
 
 # Cloudflare R2 avatar
 avatar_path: "image/people/admin/avatar.webp"
@@ -77,24 +77,23 @@ avatar_path: "image/people/admin/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/admin/black-white-coat.webp"
-    title: "黑白风衣装"
+    title: "Black-and-white trench coat"
 
   - path: "image/people/admin/sky-suit.webp"
-    title: "天空装"
-
+    title: "Sky outfit"
 ---
 
-天光是江南地区天之家族的公子，为人沉稳冷静，喜怒不形于色，其身世成谜。
+Lucius Caelum is a young scion of Jiangnan’s Caelum family. Calm and collected, he rarely lets joy or anger show. The circumstances of his birth remain a mystery.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元990年2月18日
+February 18, 990 of the Lidow Era
 
-###### 身高：
+###### Height
 
-180厘米
+180 cm
 
-**MBTI：**
+**MBTI**
 
 INTJ
 

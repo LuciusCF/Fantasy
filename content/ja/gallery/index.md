@@ -1,41 +1,42 @@
 ---
-title: 画廊
+title: "ギャラリー"
 type: gallery
 layout: gallery
+translationKey: gallery
 url: gallery/
 
-# 是否自动汇总人物设定图
+# キャラクター設定画を自動でまとめる
 
 include_character_gallery: true
 
-# 其他画廊分类
+# その他のギャラリー分類
 
 gallery_groups:
 
-- title: 场景设定
+- title: "背景設定"
   items:
 
-  - path: "image/home/sky-palace.webp"
-    title: "天之宫"
+  # image/home/sky-palace.webp (HTTP 404)
+  - path: "image/home/sky-palace-five-supremes.webp"
+    title: "天の宮殿"
 
-- title: 建筑设定
+- title: "建築設定"
   items: []
 
-- title: 武器与装备
+- title: "武器と装備"
   items: 
 
   - path: "image/gallery/weapon/heart-sword.png"
-    title: "心之剑"
+    title: "心の剣"
 
-- title: 科技设定
+- title: "技術設定"
   items: []
 
-- title: 载具设定
+- title: "乗り物の設定"
   items: []
 
-- title: 小说插画
+- title: "小説の挿絵"
   items: []
-
 ---
 
-《天之五绝》美术设定集
+『Caelum 5 Supremes』美術設定集

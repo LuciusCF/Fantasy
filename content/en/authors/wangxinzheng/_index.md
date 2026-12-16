@@ -1,26 +1,26 @@
 ---
 # Display name
-title: 王心正
-
+title: "Xinzheng Wang"
+weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 沪上王家的大公子
+role: "Eldest son of the Wang clan of Shanghai"
 
 # Organizations/Affiliations
 organizations:
-- name: 沪上王家
+- name: "Wang Clan of Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: 沪上王家的大公子
+bio: "Eldest son of the Wang clan of Shanghai"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -67,7 +67,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 沪上王家
+- wang_clan_of_shanghai
 
 # Cloudflare R2 avatar
 avatar_path: "image/people/wangxinzheng/avatar.webp"
@@ -75,19 +75,17 @@ avatar_path: "image/people/wangxinzheng/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/wangxinzheng/threepiece-suit.webp"
-    title: "西装三件套"
-
-
+    title: "Three-piece suit"
 ---
 
-王心正是上国富豪沪上王家的家主，也是王心洁的哥哥。王心正外表儒雅俊朗，实则有霹雳手段，让下属心惊胆寒。
+Xinzheng Wang heads the Wang clan of Shanghai, one of Shina’s wealthiest families. He is Xinjie Wang’s older brother. For all his good looks and refined manners, his ruthless methods strike fear into his subordinates.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元985年5月6日
+May 6, 985 of the Lidow Era
 
-###### 身高：
+###### Height
 
-181厘米
+181 cm
 
 {{< character_gallery >}}

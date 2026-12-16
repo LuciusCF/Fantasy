@@ -1,12 +1,13 @@
 ---
 # Display name
-# title: 天光
+# title: "天光"
+title: "作者へのお問い合わせ"
 ---
 
 <img title="" src="face.jpg" alt="" width="206" data-align="left">
 
-作者：天公子
+作者：天家の若君
 
-时而是天光，时而是赵安，时而温婉，时而热烈。
+時には天光、時には趙安。時にはたおやかに、時には情熱のままに。
 
-如有任何反馈，请发送至CaelumFantasy@gmail.com
+ご意見やご感想は <CaelumFantasy@gmail.com> までお寄せください。

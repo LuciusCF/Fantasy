@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 娜依
+title: "娜依"
 weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 西纯
+role: "西純"
 
 # Organizations/Affiliations
 organizations:
-- name: 西京
+- name: "西京"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 天光的挚友
+bio: "天光の親友。"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 五绝
+- five_supremes
 
 # Cloudflare R2 avatar
 avatar_path: "image/people/nayi/avatar.webp"
@@ -74,20 +74,20 @@ avatar_path: "image/people/nayi/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/nayi/common-suit.webp"
-    title: "平民装"
+    title: "平服"
 
   - path: "image/people/nayi/race-suit.webp"
-    title: "民族装"
+    title: "民族衣装"
 ---
 
-娜依是西族族长那卡尔汗的独女，天光的挚友，精通音乐，素有“人间乐神”的称号。
+娜依は西族の族長ナカル・ハーンの一人娘で、天光の親友。音楽に精通し、かねてより「地上の楽神」と謳われている。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元996年2月27日
+光影紀元996年2月27日
 
-###### 身高：
+###### 身長
 
-170厘米
+168 cm
 
 {{< character_gallery >}}

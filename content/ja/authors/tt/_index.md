@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 彤彤
+title: "彤彤"
 weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 神秘画师
+role: "謎の絵師"
 
 # Organizations/Affiliations
 organizations:
-- name: 神秘人物
+- name: "謎の人物"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 神秘画师
+bio: "謎の絵師"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -75,25 +75,25 @@ avatar_path: "image/people/tongtong/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/tongtong/white-suit.webp"
-    title: "白色洋装"
+    title: "白いワンピース"
 
   - path: "image/people/tongtong/threepoints.webp"
-    title: "守护灵 三点"
+    title: "守護霊の三点"
 ---
 
-彤彤为神秘画师，无人知道其来历，她会以各种不同的身份、性格、面目出现在世间，留下神秘莫测的画作。彤彤和天光之间似乎有某种联系，她的画作每次都能给天光启示。
+絵師の彤彤がどこから来たのか、知る者はいない。身分も性格も顔立ちも変えては世に現れ、謎めいた絵を残していく。天光とは何かしらの縁があるらしく、その絵はいつも天光にひらめきを与える。
 
-彤彤头上的袖珍尺寸白猫是她的守护灵，三点。
+彤彤の頭にちょこんと乗っている小さな白猫は、守護霊の三点だ。
 
-###### 出生日期：
+###### 生年月日
 
 不明
 
-###### 身高：
+###### 身長
 
-163厘米
+163 cm
 
-###### 守护灵：
+###### 守護霊
 
 三点
 

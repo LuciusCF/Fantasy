@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 赵怀恩
+title: "趙懐恩"
 weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 内务部部长副官
+role: "内務大臣の副官"
 
 # Organizations/Affiliations
 organizations:
-- name: 中央内务部
+- name: "中央内務部"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 赵安的副官
+bio: "趙安の副官。"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 内务部
+- ministry_of_internal_affairs
 
 
 # Cloudflare R2 avatar
@@ -75,24 +75,24 @@ avatar_path: "image/people/zhaohuaien/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhaohuaien/black-suit.webp"
-    title: "内务部装"
+    title: "内務部の制服"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "帝都军礼服装"
+    title: "帝都軍の礼装"
 ---
 
-赵怀恩从小就被培养成赵安的副手，和赵安一起长大，现为内务部部长副官，是赵安的得力助手。他对赵安忠心耿耿，随时可以为了他的赵大小姐赴汤蹈火。
+趙懐恩は幼い頃から趙安の補佐役となるべく教育を受け、彼女とともに育った。今は内務大臣の副官として、趙安の頼れる右腕を務める。趙安への忠誠は揺るぎなく、敬愛するお嬢様のためなら、たとえ火の中、水の中もいとわない。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元989年8月15日
+光影紀元989年8月15日
 
-###### 身高：
+###### 身長
 
-183厘米
+183 cm
 
-###### 最在乎的人：
+###### 最も大切な人
 
-赵安
+趙安
 
 {{< character_gallery >}}

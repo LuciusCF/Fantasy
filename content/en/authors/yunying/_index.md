@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 云英
-
+title: "Ying Yun"
+weight: 20
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 东南军特种部队鹰小队上尉
+role: "Captain in Eagle Squad, Southeastern Army Special Forces"
 
 # Organizations/Affiliations
 organizations:
-- name: 东南军区
+- name: "Southeastern Military Region"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 神秘军人
+bio: "A soldier of mysterious origins."
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 东南军
+- southeastern_army
 
 
 # Cloudflare R2 avatar
@@ -75,20 +75,20 @@ avatar_path: "image/people/yunying/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/yunying/military-suit.webp"
-    title: "东南军礼服装"
+    title: "Southeastern Army dress uniform"
 
   - path: "image/people/yunying/common-suit.webp"
-    title: "平民装"
+    title: "Civilian clothes"
 ---
 
-云英是上国东南军区特种部队鹰小队上尉，奉东南军司令之命前往西京调查丢失弹头之事，从而被牵扯进一桩惊天阴谋。
+Ying Yun is a captain in Eagle Squad, a special forces unit in Shina’s Southeastern Military Region. Her commander sends her to the Western Metropolis to investigate a missing warhead, drawing her into a staggering conspiracy.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元992年8月3日
+August 3, 992 of the Lidow Era
 
-###### 身高：
+###### Height
 
-175厘米
+175 cm
 
 {{< character_gallery >}}

@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 隽秀
+title: "雋秀"
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 流落到西部的少女
+role: "西部に流れ着いた少女"
 
 # Organizations/Affiliations
 organizations:
-- name: 不明
+- name: "不明"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 流落到西部的少女，被娜依收留
+bio: "西部に流れ着き、娜依に引き取られた少女。"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,15 +66,15 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 西京
+- xijing
 ---
 
-隽秀为流落到西部的少女，在西京恐袭事件现场被天光所救，后被娜依收留，成为娜依府邸的侍女。
+西部に流れ着いた少女、雋秀は、西京で起きたテロの現場で天光に命を救われた。のちに娜依に引き取られ、その屋敷で侍女として働くようになる。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元1001年5月13日
+光影紀元1001年5月13日
 
-###### 身高：
+###### 身長
 
-163厘米
+163 cm

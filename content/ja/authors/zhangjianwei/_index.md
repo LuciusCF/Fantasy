@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 张剑伟
+title: "張剣偉"
 weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 上国上将，北方军区总司令
+role: "上国の上将、北方軍区総司令官"
 
 # Organizations/Affiliations
 organizations:
-- name: 北方军区
+- name: "北方軍区"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 上国北方军区的总司令
+bio: "上国の北方軍区総司令官。"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 北方军
+- northern_army
 
 
 # Cloudflare R2 avatar
@@ -75,17 +75,17 @@ avatar_path: "image/people/zhangjianwei/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhangjianwei/military-suit.webp"
-    title: "北方军礼服装"
+    title: "北方軍の礼装"
 ---
 
-张剑伟上将是北方军区的总司令，和东南军区的林虎既是老同学，也是老战友。
+張剣偉上将は北方軍区の総司令官。東南軍区の林虎とは、かつての学友であり、長年の戦友でもある。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元968年1月21日
+光影紀元968年1月21日
 
-###### 身高：
+###### 身長
 
-179厘米
+179 cm
 
 {{< character_gallery >}}

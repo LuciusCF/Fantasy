@@ -20,86 +20,86 @@ en:
 
 # 日语
 ja:
-   languageCode: ja-JP
-   languageName: "日本語"
-   contentDir: content/ja
-   weight: 30
-   hasCJKLanguage: true
+  languageCode: ja-JP
+  languageName: "日本語"
+  contentDir: content/ja
+  weight: 30
+  hasCJKLanguage: true
 
 # 韩语
-# ko:
-#   languageCode: ko-KR
-#   languageName: "한국어"
-#   contentDir: content/ko
-#   weight: 40
-#   hasCJKLanguage: true
+ko:
+  languageCode: ko-KR
+  languageName: "한국어"
+  contentDir: content/ko
+  weight: 40
+  hasCJKLanguage: true
 
 # 法语
-# fr:
-#   languageCode: fr-FR
-#   languageName: "Français"
-#   contentDir: content/fr
-#   weight: 50
+fr:
+  languageCode: fr-FR
+  languageName: "Français"
+  contentDir: content/fr
+  weight: 50
 
 # 西班牙语
-# es:
-#   languageCode: es
-#   languageName: "Español"
-#   contentDir: content/es
-#   weight: 60
+es:
+  languageCode: es
+  languageName: "Español"
+  contentDir: content/es
+  weight: 60
 
 # 俄语
-# ru:
-#   languageCode: ru-RU
-#   languageName: "Русский"
-#   contentDir: content/ru
-#   weight: 70
+ru:
+  languageCode: ru-RU
+  languageName: "Русский"
+  contentDir: content/ru
+  weight: 140
 
 # 泰语
-# th:
-#   languageCode: th-TH
-#   languageName: "ไทย"
-#   contentDir: content/th
-#   weight: 80
+th:
+  languageCode: th-TH
+  languageName: "ไทย"
+  contentDir: content/th
+  weight: 110
 
 # 越南语
-# vi:
-#   languageCode: vi-VN
-#   languageName: "Tiếng Việt"
-#   contentDir: content/vi
-#   weight: 90
+vi:
+  languageCode: vi-VN
+  languageName: "Tiếng Việt"
+  contentDir: content/vi
+  weight: 120
 
 # 巴西葡萄牙语
-# pt-br:
-#   languageCode: pt-BR
-#   languageName: "Português (Brasil)"
-#   contentDir: content/pt-br
-#   weight: 100
+pt-br:
+  languageCode: pt-BR
+  languageName: "Português (Brasil)"
+  contentDir: content/pt-br
+  weight: 90
 
 # 印度尼西亚语
-# id:
-#   languageCode: id-ID
-#   languageName: "Bahasa Indonesia"
-#   contentDir: content/id
-#   weight: 110
+id:
+  languageCode: id-ID
+  languageName: "Bahasa Indonesia"
+  contentDir: content/id
+  weight: 130
 
 # 德语
-# de:
-#   languageCode: de-DE
-#   languageName: "Deutsch"
-#   contentDir: content/de
-#   weight: 120
+de:
+  languageCode: de-DE
+  languageName: "Deutsch"
+  contentDir: content/de
+  weight: 70
 
 # 意大利语
-# it:
-#   languageCode: it-IT
-#   languageName: "Italiano"
-#   contentDir: content/it
-#   weight: 130
+it:
+  languageCode: it-IT
+  languageName: "Italiano"
+  contentDir: content/it
+  weight: 80
 
 # 土耳其语
-# tr:
-#   languageCode: tr-TR
-#   languageName: "Türkçe"
-#   contentDir: content/tr
-#   weight: 140
+tr:
+  languageCode: tr-TR
+  languageName: "Türkçe"
+  contentDir: content/tr
+  weight: 100

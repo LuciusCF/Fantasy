@@ -1,5 +1,5 @@
 ---
-title: Video
+title: "Videos"
 type: video
 layout: video
 translationKey: video
@@ -7,36 +7,36 @@ url: video/
 
 video_groups:
 
-- title: Promotional Video
+- title: "Trailers"
   items:
 
   - provider: youtube
     id: "iH41ikZM4A0"
-    title: "《Caelum Fantasy》 Concept PV1"
+    title: "Caelum Fantasy — Concept Trailer 1"
     description: ""
 
-    # Bilibili 示例
+    # Bilibili Example
 
     # - provider: bilibili
 
-    # id: "实际BV号"
+    # id: "YOUR_BV_ID"
 
-    # title: "《天之幻想》宣传片"
+    # title: "Caelum Fantasy — Trailer"
 
     # description: ""
 
-- title: Episode Preview
+- title: "Story previews"
   items: 
 
   - provider: youtube
-    id: "b3pAX0hNTqA"
-    title: "《Caelum Fantasy》 “Wang Clan of Shanghai” PV"
+    id: "mzI0zVg93Q4"
+    title: "Caelum Fantasy — Trailer for the Wang Clan of Shanghai Arc"
     description: ""
 
-- title: Character MV
+- title: "Character music videos"
   items: []
 
-  # Cloudflare R2 示例
+  # Cloudflare R2 Example
 
   # - provider: r2
 
@@ -44,18 +44,17 @@ video_groups:
 
   # poster: "image/video/yun-ying-cover.webp"
 
-  # title: "云英 · 人物MV"
+  # title: "Ying Yun · Character music video"
 
   # mime: "video/mp4"
 
   # description: ""
 
-- title: Story Video
+- title: "Story animations"
   items: []
 
-- title: Other
+- title: "Other videos"
   items: []
-
 ---
 
-《Caelum Fantasy》 Official Video Collection 
+Official *Caelum Fantasy* Video Collection

@@ -1,16 +1,16 @@
 ---
 # Display name
-title: 夏晴
-
+title: "Qing Xia"
+weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 红衣精英女仆
+role: "Elite maid in red"
 
 # Organizations/Affiliations
 organizations:
-- name: 沪上王家
+- name: "Wang Clan of Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -18,8 +18,8 @@ bio:
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 沪上王家
+- wang_clan_of_shanghai
 
 
 # Cloudflare R2 avatar
@@ -75,17 +75,17 @@ avatar_path: "image/people/xiaqing/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xiaqing/maid-suit.webp"
-    title: "红衣精英女仆装"
+    title: "Red uniform of the elite maids"
 ---
 
-夏晴为沪上王家四大精英女仆之一，为人严谨细致，一丝不苟。
+Qing Xia is one of the four elite maids of the Wang clan of Shanghai. Meticulous and disciplined, she never overlooks the smallest detail.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元998年3月6日
+March 6, 998 of the Lidow Era
 
-###### 身高：
+###### Height
 
-167厘米
+167 cm
 
 {{< character_gallery >}}

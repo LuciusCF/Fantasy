@@ -1,26 +1,26 @@
 ---
 # Display name
-title: 王心洁
+title: "王心潔"
 weight: 50
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 东魔
+role: "東魔"
 
 # Organizations/Affiliations
 organizations:
-- name: 沪上王家
+- name: "上海王家"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-#亦正亦邪的小魔女
+#善と悪の両面を持つ小悪魔
 bio: 
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -67,8 +67,8 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 五绝
-#王心洁为上国第一富豪，王氏家族之女，其人古灵精怪，亦正亦邪，家族企业内的人称她为小公主，而外人称她为小魔女。
+- five_supremes
+#王心潔は上国一の富豪、王家の令嬢。いたずら好きで善悪の両面を持つ。一族の会社では「お姫様」、外では「小悪魔」と呼ばれている。
 
 
 # Cloudflare R2 avatar
@@ -77,23 +77,23 @@ avatar_path: "image/people/xinjie/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xinjie/richgirl-suit.webp"
-    title: "富家女装"
+    title: "令嬢の装い"
 
   - path: "image/people/xinjie/dinner-suit.webp"
-    title: "晚宴装"
+    title: "イブニングドレス"
 
   - path: "image/people/xinjie/sniper-suit.webp"
-    title: "狙击手装"
+    title: "狙撃手の装い"
 ---
 
-王心洁是上国富豪，沪上王家的小女儿，其人古灵精怪，亦正亦邪，看似天真浪漫的外表下，其实蕴藏着极深的心机。
+王心潔は上国屈指の富豪、上海王家の末娘。機転が利くいたずら好きで、善にも悪にも転ぶ。天真爛漫な表情の裏で、実は深く策を巡らせている。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元1000年7月14日
+光影紀元1000年7月14日
 
-###### 身高：
+###### 身長
 
-164厘米
+164 cm
 
 {{< character_gallery >}}

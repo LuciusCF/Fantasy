@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 赵怀恩
-
+title: "Huai’en Zhao"
+weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 内务部部长副官
+role: "Aide to the Minister of Internal Affairs"
 
 # Organizations/Affiliations
 organizations:
-- name: 中央内务部
+- name: "Central Ministry of Internal Affairs"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 赵安的副官
+bio: "An Zhao’s aide."
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 内务部
+- ministry_of_internal_affairs
 
 
 # Cloudflare R2 avatar
@@ -75,24 +75,24 @@ avatar_path: "image/people/zhaohuaien/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhaohuaien/black-suit.webp"
-    title: "内务部装"
+    title: "Ministry of Internal Affairs uniform"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "帝都军礼服装"
+    title: "Imperial Capital Army dress uniform"
 ---
 
-赵怀恩从小就被培养成赵安的副手，和赵安一起长大，现为内务部部长副官，是赵安的得力助手。他对赵安忠心耿耿，随时可以为了他的赵大小姐赴汤蹈火。
+Huai’en Zhao grew up alongside An Zhao and was trained from childhood to be her right hand. Today he serves as aide to the Minister of Internal Affairs and is her most trusted assistant. Utterly devoted to Lady Zhao, he would walk through fire for her.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元989年8月15日
+August 15, 989 of the Lidow Era
 
-###### 身高：
+###### Height
 
-183厘米
+183 cm
 
-###### 最在乎的人：
+###### Person he cares about most
 
-赵安
+An Zhao
 
 {{< character_gallery >}}

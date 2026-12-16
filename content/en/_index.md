@@ -1,42 +1,38 @@
 ---
-# Leave the homepage title empty to use the site title
-title:
+title: "Caelum Fantasy"
 date: 2026-12-16
 type: landing
 
 sections:
   - block: hero
     content:
-      title:         
+      title:
       image:
-        path: "image/home/sky-palace.webp"
+        path: "image/home/sky-palace-five-supremes.webp"
         alt_i18n: cf_novel
-      text: |
-        《Caelum Fantasy》 is a fantasy story set in a fictional, invented realm known as the "Lidow World". Through the perspectives of the protagonists, the various mysteries of this unique fantasy world are gradually unveiled. The series is divided into three parts, the first of which is 《Caelum Five Supremes》.
 
-        {{< i18n_novel_link >}}
-
+      text_i18n: cf_novel_intro
+      show_novel_link: true
 
   - block: home-video
     content:
       title_i18n: cf_featured_videos
-      text: ""
       items:
 
         - provider: youtube
-          id: "b3pAX0hNTqA"
-          title: "《Caelum Fantasy》“Wang Clan of Shanghai”PV"
+          id: "mzI0zVg93Q4"
+          title: "Caelum Fantasy — Trailer for the Wang Clan of Shanghai Arc"
 
         - provider: youtube
           id: "iH41ikZM4A0"
-          title: "《Caelum Fantasy》Concept PV1"
+          title: "Caelum Fantasy — Concept Trailer 1"
 
     design:
       columns: '1'
 
   - block: collection
     content:
-      title: Latest Post
+      title_i18n: cf_latest_chapters
       subtitle:
       text:
       count: 5
@@ -52,5 +48,4 @@ sections:
     design:
       view: card
       columns: '1'
-
 ---

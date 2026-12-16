@@ -1,26 +1,26 @@
 ---
 # Display name
-title: Xinjie Wang
+title: "Xinjie Wang"
 weight: 50
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 东魔
+role: "The Demon of the East"
 
 # Organizations/Affiliations
 organizations:
-- name: 沪上王家
+- name: "Wang Clan of Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-#亦正亦邪的小魔女
+#A little witch who walks the line between good and evil
 bio: 
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -67,8 +67,8 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 五绝
-#王心洁为上国第一富豪，王氏家族之女，其人古灵精怪，亦正亦邪，家族企业内的人称她为小公主，而外人称她为小魔女。
+- five_supremes
+#Xinjie Wang is the daughter of Shina’s richest family. Clever and mischievous, she can be good or wicked. Employees of the family business call her the Little Princess, while outsiders call her the Little Witch.
 
 
 # Cloudflare R2 avatar
@@ -77,23 +77,23 @@ avatar_path: "image/people/xinjie/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xinjie/richgirl-suit.webp"
-    title: "富家女装"
+    title: "Heiress’s outfit"
 
   - path: "image/people/xinjie/dinner-suit.webp"
-    title: "晚宴装"
+    title: "Evening gown"
 
   - path: "image/people/xinjie/sniper-suit.webp"
-    title: "狙击手装"
+    title: "Sniper outfit"
 ---
 
-王心洁是上国富豪，沪上王家的小女儿，其人古灵精怪，亦正亦邪，看似天真浪漫的外表下，其实蕴藏着极深的心机。
+Xinjie Wang is the youngest daughter of the Wang clan of Shanghai, one of Shina’s wealthiest families. Clever and mischievous, she walks the line between good and evil. Beneath her wide-eyed innocence lies a deeply calculating mind.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元1000年7月14日
+July 14, 1000 of the Lidow Era
 
-###### 身高：
+###### Height
 
-164厘米
+164 cm
 
 {{< character_gallery >}}

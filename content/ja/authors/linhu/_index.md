@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 林虎
-weithg: 10
+title: "林虎"
+weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 上国上将，东南军区总司令
+role: "上国の上将、東南軍区総司令官"
 
 # Organizations/Affiliations
 organizations:
-- name: 东南军区
+- name: "東南軍区"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 上国东南军区的总司令
+bio: "上国の東南軍区総司令官。"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 东南军
+- southeastern_army
 
 
 # Cloudflare R2 avatar
@@ -75,18 +75,17 @@ avatar_path: "image/people/linhu/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/linhu/military-suit.webp"
-    title: "东南军礼服装"
-
+    title: "東南軍の礼装"
 ---
 
-林虎上将是东南军区的总司令，总管东南军区全部军队，是地方实权派武官。同时，林虎也是云英的父亲。
+林虎上将は東南軍区の総司令官として、軍区内の全軍を統率する。地方で実権を握る軍人であり、雲英の父でもある。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元968年4月29日
+光影紀元968年4月29日
 
-###### 身高：
+###### 身長
 
-178厘米
+178 cm
 
 {{< character_gallery >}}

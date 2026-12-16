@@ -1,13 +1,12 @@
 ---
-title: 评论墙
+title: "コメント広場"
 type: comment
 layout: comment
 translationKey: comment
 url: comment/
 commentable: false
-
 ---
 
-欢迎来到《天之幻想》的评论墙。
+『Caelum Fantasy』のコメント広場へようこそ。
 
-你可以在这里分享对小说剧情、人物、世界观、美术设定及视频作品的看法，也可以向作者提出建议。
+物語の展開や登場人物、世界観、美術設定、映像作品などの感想をお寄せください。作者へのご提案もお待ちしています。

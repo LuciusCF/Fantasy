@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 林虎
-
+title: "Hu Lin"
+weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 上国上将，东南军区总司令
+role: "General of Shina and commander-in-chief of the Southeastern Military Region"
 
 # Organizations/Affiliations
 organizations:
-- name: 东南军区
+- name: "Southeastern Military Region"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 上国东南军区的总司令
+bio: "Commander-in-chief of Shina’s Southeastern Military Region."
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 东南军
+- southeastern_army
 
 
 # Cloudflare R2 avatar
@@ -75,18 +75,17 @@ avatar_path: "image/people/linhu/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/linhu/military-suit.webp"
-    title: "东南军礼服装"
-
+    title: "Southeastern Army dress uniform"
 ---
 
-林虎上将是东南军区的总司令，总管东南军区全部军队，是地方实权派武官。同时，林虎也是云英的父亲。
+General Hu Lin commands every unit in the Southeastern Military Region and wields considerable power in the region. He is also Ying Yun’s father.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元968年4月29日
+April 29, 968 of the Lidow Era
 
-###### 身高：
+###### Height
 
-178厘米
+178 cm
 
 {{< character_gallery >}}

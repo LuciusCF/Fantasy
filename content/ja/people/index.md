@@ -1,6 +1,6 @@
 ---
 
-title: 人物
+title_i18n: cf_people
 date: 2026-12-16
 type: landing
 translationKey: people
@@ -17,5 +17,4 @@ sections:
     show_interests: false
     show_role: true
     show_social: true
-
 ---

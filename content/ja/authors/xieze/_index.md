@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 谢泽
+title: "謝沢"
 weight: 20
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 进击的型男团成员
+role: "「進撃のイケメン軍団」の一員"
 
 # Organizations/Affiliations
 organizations:
-- name: 上国科学技术大学进击的型男团
+- name: "上国科学技術大学「進撃のイケメン軍団」"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 进击的型男团成员
+bio: "「進撃のイケメン軍団」の一員"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 上国科大
+- ustc
 
 
 # Cloudflare R2 avatar
@@ -75,23 +75,23 @@ avatar_path: "image/people/xieze/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xieze/xieze.webp"
-    title: "谢泽"
+    title: "謝沢"
 
   - path: "image/people/xieze/mona.webp"
     title: "美娜"
 ---
 
-上国科学技术大学进击的型男团成员之一，为上国科大材料科学与工程系大三学生，为人真诚温柔。
+上国科学技術大学の「進撃のイケメン軍団」の一員。材料科学工学科の三年生で、誠実で心優しい青年だ。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元997年11月7日
+光影紀元997年11月7日
 
-###### 身高：
+###### 身長
 
-178厘米
+178 cm
 
-###### 机械姬：
+###### 機械姫
 
 美娜
 

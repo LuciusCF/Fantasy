@@ -1,12 +1,13 @@
 ---
 # Display name
-# title: 天光
+# title: "Lucius Caelum"
+title: "Contact the Author"
 ---
 
 <img title="" src="face.jpg" alt="" width="206" data-align="left">
 
-作者：天公子
+Author · Young Master Caelum
 
-时而是天光，时而是赵安，时而温婉，时而热烈。
+Sometimes I’m Lucius Caelum, sometimes An Zhao. Sometimes gentle, sometimes full of fire.
 
-如有任何反馈，请发送至CaelumFantasy@gmail.com
+Send your feedback to <CaelumFantasy@gmail.com>.

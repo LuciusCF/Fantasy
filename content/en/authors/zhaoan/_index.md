@@ -1,25 +1,25 @@
 ---
 # Display name
-title: An Zhao
+title: "An Zhao"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 北傲
+role: "The Proud One of the North"
 
 # Organizations/Affiliations
 organizations:
-- name: 中央内务部
+- name: "Central Ministry of Internal Affairs"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 天光的挚友，视天光为一生的劲敌。
+bio: "A close friend of Lucius Caelum who sees him as her lifelong rival."
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 五绝
+- five_supremes
 
 # Cloudflare R2 avatar
 avatar_path: "image/people/zhaoan/avatar.webp"
@@ -74,31 +74,31 @@ avatar_path: "image/people/zhaoan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhaoan/red-suit.webp"
-    title: "红西装"
+    title: "Red suit"
 
   - path: "image/people/zhaoan/royal-suit.webp"
-    title: "宫殿套装"
+    title: "Court attire"
 
   - path: "image/people/zhaoan/sky-suit.webp"
-    title: "天空装"
+    title: "Sky outfit"
 ---
 
-赵安为赵氏家族第五代独女，中央内务部部长。其人傲气无双，不把大多数人放在眼里，争强好胜，凡事力求绝顶，视天光为一生之劲敌。
+An Zhao is the only daughter of the fifth generation of the Zhao family and heads the Central Ministry of Internal Affairs. Fiercely proud, she considers few people her equal. She strives to be the best at everything and sees Lucius Caelum as her lifelong rival.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元990年2月18日
+February 18, 990 of the Lidow Era
 
-###### 身高：
+###### Height
 
-180厘米
+180 cm
 
-**MBTI：**
+**MBTI**
 
 ENTJ
 
-###### 最爱的颜色：
+###### Favorite color
 
-红色
+Red
 
 {{< character_gallery >}}

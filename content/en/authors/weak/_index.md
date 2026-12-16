@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 魏克
-
+title: "Weak"
+weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 上国科大的老师
+role: "Lecturer at USTC"
 
 # Organizations/Affiliations
 organizations:
-- name: 上国科大
+- name: "USTC"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 天光的师弟
+bio: "A junior fellow disciple of Lucius Caelum."
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 上国科大
+- ustc
 
 
 # Cloudflare R2 avatar
@@ -75,26 +75,26 @@ avatar_path: "image/people/weak/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/weak/common-suit1.webp"
-    title: "日常装1"
+    title: "Everyday outfit 1"
 
   - path: "image/people/weak/common-suit2.webp"
-    title: "日常装2"
+    title: "Everyday outfit 2"
 
   - path: "image/people/weak/expression1.webp"
-    title: "表情包1"
+    title: "Reaction stickers 1"
 
   - path: "image/people/weak/expression2.webp"
-    title: "表情包2"
+    title: "Reaction stickers 2"
 ---
 
-魏克是天光的师弟，于1020年获得博士学位，后成为上国科大的老师。魏克常常声称自己铁拳无敌，刚猛无双。周围的人称其为“魏老湿”。
+Weak followed Lucius Caelum into the tutelage of the same mentor. He earned his doctorate in 1020 and went on to teach at USTC. He often boasts that no one can beat his iron fists or match his raw power. His friends jokingly call him “Professor Weak.”
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元992年1月19日
+January 19, 992 of the Lidow Era
 
-###### 身高：
+###### Height
 
-172厘米
+172 cm
 
 {{< character_gallery >}}

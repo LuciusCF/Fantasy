@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 张伦泰
+title: "張倫泰"
 weight: 20
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 北方军区少校
+role: "北方軍区少佐"
 
 # Organizations/Affiliations
 organizations:
-- name: 北方军区
+- name: "北方軍区"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 北方军区少校
+bio: "北方軍区少佐"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 北方军
+- northern_army
 
 
 # Cloudflare R2 avatar
@@ -75,17 +75,17 @@ avatar_path: "image/people/zhangluntai/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhangluntai/military-suit.webp"
-    title: "北方军礼服装"
+    title: "北方軍の礼装"
 ---
 
-张伦泰是北方军区总司令张剑伟的独生子，同时也是云英的同门师兄，年纪轻轻已经成为北方军的少校，是军中公认的明日之星。
+張倫泰は北方軍区総司令官・張剣偉の一人息子で、雲英の兄弟子でもある。若くしてすでに北方軍の少佐に昇り、軍の誰もが将来を嘱望する新星だ。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元992年7月16日
+光影紀元992年7月16日
 
-###### 身高：
+###### 身長
 
-185厘米
+185 cm
 
 {{< character_gallery >}}

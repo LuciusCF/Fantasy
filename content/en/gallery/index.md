@@ -1,42 +1,42 @@
 ---
-title: Gallery
+title: "Gallery"
 type: gallery
 layout: gallery
 translationKey: gallery
 url: gallery/
 
-# 是否自动汇总人物设定图
+# Include character art automatically
 
 include_character_gallery: true
 
-# 其他画廊分类
+# Other gallery categories
 
 gallery_groups:
 
-- title: Scene
+- title: "Environment design"
   items:
 
-  - path: "image/home/sky-palace.webp"
+  # image/home/sky-palace.webp (HTTP 404)
+  - path: "image/home/sky-palace-five-supremes.webp"
     title: "Sky Palace"
 
-- title: Architecture
+- title: "Architecture"
   items: []
 
-- title: Weapon
+- title: "Weapons and equipment"
   items: 
 
   - path: "image/gallery/weapon/heart-sword.png"
     title: "Heart Sword"
 
-- title: Technology
+- title: "Technology"
   items: []
 
-- title: Vehicle
+- title: "Vehicles"
   items: []
 
-- title: Illustration
+- title: "Novel illustrations"
   items: []
-
 ---
 
-《Caelum Fantasy》Artbook
+The Art of *Caelum 5 Supremes*

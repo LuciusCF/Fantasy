@@ -1,25 +1,25 @@
 ---
 # Display name
-title: Wan Dou
+title: "Wan Dou"
 weight: 20
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 南逗
+role: "The Trickster of the South"
 
 # Organizations/Affiliations
 organizations:
-- name: 家庭主妇
+- name: "Homemaker"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 天光的学妹，有“女中诸葛”之称。
+bio: "A younger schoolmate of Lucius Caelum, known as “the female Zhuge Liang.”"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- Exploring the unknown
+#- Writing
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 五绝
+- five_supremes
 
 
 # Cloudflare R2 avatar
@@ -75,26 +75,26 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "港岛名媛装"
+    title: "Hong Kong socialite’s outfit"
 
   - path: "image/people/douwan/lawer-suit.webp"
-    title: "律师装"
+    title: "Lawyer’s suit"
 
   - path: "image/people/douwan/dinner-suit.webp"
-    title: "晚宴装"
+    title: "Evening gown"
 ---
 
-窦婉为天光的学妹，和丈夫定居于南港特区，现为一家庭主妇。窦婉聪明绝顶，有“女中诸葛”之称。同时，她性格怪异，以逗人玩为乐，天光称她为南逗。然而，她的笑容下隐藏着不为人知的过去。
+Wan Dou was one of Lucius Caelum’s younger schoolmates. She has settled in the Southport Special Administrative Region with her husband and is now a homemaker. Her brilliant mind has earned her the nickname “the female Zhuge Liang.” Eccentric by nature, she delights in teasing people, which is why Lucius Caelum calls her the Trickster of the South. Behind her smile lies a past no one knows.
 
-###### 出生日期：
+###### Date of birth
 
-光影纪元991年6月26日
+June 26, 991 of the Lidow Era
 
-###### 身高：
+###### Height
 
-170厘米
+170 cm
 
-###### 身材：
+###### Bra size
 
 38F
 

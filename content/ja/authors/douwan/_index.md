@@ -1,25 +1,25 @@
 ---
 # Display name
-title: 窦婉
+title: "竇婉"
 weight: 20
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: 南逗
+role: "南逗"
 
 # Organizations/Affiliations
 organizations:
-- name: 家庭主妇
+- name: "専業主婦"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 天光的学妹，有“女中诸葛”之称。
+bio: "天光の後輩。「女諸葛」と称される才女。"
 
 
 #interests:
-#- 探索未知的世界
-#- 写作
+#- 未知の世界を探ること
+#- 執筆
 #- 
 
 #education:
@@ -66,7 +66,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 五绝
+- five_supremes
 
 
 # Cloudflare R2 avatar
@@ -75,26 +75,26 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "港岛名媛装"
+    title: "香港島の令嬢スタイル"
 
   - path: "image/people/douwan/lawer-suit.webp"
-    title: "律师装"
+    title: "弁護士のスーツ"
 
   - path: "image/people/douwan/dinner-suit.webp"
-    title: "晚宴装"
+    title: "イブニングドレス"
 ---
 
-窦婉为天光的学妹，和丈夫定居于南港特区，现为一家庭主妇。窦婉聪明绝顶，有“女中诸葛”之称。同时，她性格怪异，以逗人玩为乐，天光称她为南逗。然而，她的笑容下隐藏着不为人知的过去。
+天光の後輩である竇婉は、夫とともに南港特別行政区に移り住み、今は専業主婦をしている。頭脳明晰で「女諸葛」の異名を持つ。一方で、人をからかうのが何より好きな変わり者でもあり、天光からは「南逗」と呼ばれている。その笑顔の裏には、誰も知らない過去が隠されている。
 
-###### 出生日期：
+###### 生年月日
 
-光影纪元991年6月26日
+光影紀元991年6月26日
 
-###### 身高：
+###### 身長
 
-170厘米
+170 cm
 
-###### 身材：
+###### ブラサイズ
 
 38F
 
