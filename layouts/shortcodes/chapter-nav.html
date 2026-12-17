@@ -1,6 +1,3 @@
-{{- if eq .Page.Lang "ar" -}}
-  {{- partial "chapter-nav-ar.html" .Page -}}
-{{- else -}}
 <nav class="pagination-nav" aria-label="章节翻页">
   <div class="pagination justify-content-between">
     <!-- 左侧按钮：显示“上一章”，但使用 NextInSection 来纠正顺序 -->
@@ -36,4 +33,3 @@
     </div>
   </div>
 </nav>
-{{- end -}}

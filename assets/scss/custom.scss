@@ -77,7 +77,6 @@
         line-height: 1.95;
         bdi { white-space: nowrap; }
       }
-      .hero-novel-link { font-weight: 600; }
       .hero-media { height: auto; }
     }
 
@@ -97,46 +96,12 @@
       }
     }
 
-    // The section cascade also applies to future chapters, but not to profiles.
+    // Reserve the reading face for novel text. UI pages use only Noto Sans Arabic.
     .cf-novel .article > .article-container > .article-style {
       font: 1.25rem/2 'Noto Naskh Arabic', serif;
       text-align: start;
       word-break: normal;
       overflow-wrap: break-word;
-    }
-
-    .pagination-nav {
-      margin-block: 2rem;
-      font: .9rem/1.65 $ui;
-
-      .pagination {
-        padding-inline: 0;
-        flex-wrap: wrap;
-        gap: .75rem;
-      }
-      .page-item-previous, .page-item-next { flex: 1 1 13rem; }
-      .pagination-btn {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        width: 100%;
-        min-width: 0;
-        min-height: 44px;
-        height: 100%;
-        font-size: inherit;
-        white-space: normal;
-        text-align: start;
-        line-height: inherit;
-      }
-      .chapter-direction {
-        display: flex;
-        align-items: center;
-        gap: .4em;
-        font-weight: 600;
-      }
-      .page-item-next .pagination-btn { text-align: end; }
-      .page-item-next .chapter-direction { flex-direction: row-reverse; }
-      .pagination-title { font-size: .92em; }
     }
 
     .people-widget .portrait-title h3 { font-size: .8rem; line-height: 1.8; }
@@ -206,7 +171,6 @@
       h1 { font-size: 1.7rem; }
       .wg-hero .hero-media { margin-block-start: 1.25rem; }
       .people-widget .portrait-title h3 { font-size: .9rem; }
-      .pagination-nav .pagination { gap: .5rem; }
     }
   }
 }

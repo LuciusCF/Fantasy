@@ -27,10 +27,6 @@ cf_novel_entrance: "اقرأ «نوابغ السماء الخمسة»"
 cf_novel_intro: |-
   تدور أحداث سلسلة «خيال السماء» <bdi dir="ltr" lang="en">(Caelum Fantasy)</bdi> في عالمٍ متخيّل يُسمّى عالم النور والظل. ومن خلال عيون أبطالها، تنكشف لنا أسرار هذا العالم شيئًا فشيئًا. تتألّف السلسلة من ثلاثة أجزاء، أوّلها **«نوابغ السماء الخمسة»**.
 
-cf_chapter_navigation: "التنقّل بين الفصول"
-cf_first_chapter: "هذا أول فصل"
-cf_last_chapter: "هذا آخر فصل متاح"
-
 # Hugo Blox — التنقّل والقراءة
 toggle_navigation: "فتح قائمة التنقّل أو إغلاقها"
 table_of_contents: "فهرس الفصول"
@@ -108,7 +104,7 @@ authors: "الشخصيات"
 
 # البحث والمساعدة
 search: "البحث"
-search_placeholder: "ابحث عن فصل أو شخصية…"
+search_placeholder: "ابحث عن شخصية أو موضوع…"
 search_results: "من نتائج البحث"
 search_no_results: "لم نعثر على نتائج مطابقة."
 search_common_queries: "عمليات بحث شائعة"

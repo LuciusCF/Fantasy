@@ -8,6 +8,18 @@ cascade:
       path: /404
     seo:
       title: "الصفحة غير موجودة | {brand}"
+  - _target:
+      path: /authors
+    title: "دليل الشخصيات"
+  - _target:
+      path: /categories
+    title: "التصنيفات"
+  - _target:
+      path: /publication_types
+    title: "أنواع الإصدارات"
+  - _target:
+      path: /tags
+    title: "الوسوم"
 
 sections:
   - block: hero
@@ -18,31 +30,12 @@ sections:
         alt_i18n: cf_novel
 
       text_i18n: cf_novel_intro
-      show_novel_link: true
+      show_novel_link: false
 
   - block: home-video
     content:
       title_i18n: cf_featured_videos
 
     design:
-      columns: '1'
-
-  - block: collection
-    content:
-      title_i18n: cf_latest_chapters
-      subtitle:
-      text:
-      count: 5
-      filters:
-        author: ''
-        category: ''
-        exclude_featured: false
-        publication_type: ''
-        tag: ''
-      offset: 0
-      order: desc
-      page_type: post
-    design:
-      view: card
       columns: '1'
 ---

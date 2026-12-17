@@ -114,14 +114,12 @@ ar:
   title: "خيال السماء"
   # Hugo 的 page/1/ 空重定向不经过 Blox 的 RTL 页面模板。
   pagination:
+    pagerSize: 30
     disableAliases: true
-  # Netlify 开启 GitInfo 时也保留原章明确指定的 lastmod。
-  frontmatter:
-    lastmod: ["lastmod", ":git", "date", "publishDate"]
   params:
     marketing:
       seo:
-        description: "اقرأ مقتطفات من رواية «نوابغ السماء الخمسة» واستكشف شخصيات سلسلة «خيال السماء» ورسومها ومقاطع الفيديو في عالم النور والظل."
+        description: "اكتشف عالم النور والظل في سلسلة «خيال السماء». تعرّف إلى شخصيات رواية «نوابغ السماء الخمسة» وتصفّح الرسوم ومقاطع الفيديو."
     footer:
       copyright:
         notice: "© {year} خيال السماء. هذا العمل متاح بموجب رخصة {license}"
