@@ -1,0 +1,38 @@
+{{/* 首页与视频页共用同一个播放器，片名和介绍由各自页面排版。 */}}
+{{ $item := .item }}
+{{ $watch := i18n "cf_watch_video" }}
+{{ $unavailable := i18n "cf_video_unavailable" }}
+
+{{ if $item.embed_url }}
+  <iframe
+    src="{{ $item.embed_url }}"
+    title="{{ $item.title }}"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share"
+    allowfullscreen>
+  </iframe>
+{{ else if $item.video_url }}
+  <video controls playsinline preload="none"
+    {{ if $item.cors }}crossorigin="anonymous"{{ end }}
+    {{ with $item.poster }}poster="{{ . }}"{{ end }}>
+    <source src="{{ $item.video_url }}" {{ with $item.mime }}type="{{ . }}"{{ end }}>
+    {{ range $track := $item.tracks }}
+      <track kind="subtitles" src="{{ $track.src }}" srclang="{{ $track.tag }}"
+        label="{{ $track.label }}" {{ if $track.selected }}default{{ end }}>
+    {{ end }}
+    {{ $unavailable }}
+  </video>
+{{ else if $item.watch_url }}
+  <a class="{{ .placeholder }}" href="{{ $item.watch_url }}" target="_blank" rel="noopener"
+     aria-label="{{ $watch }} · {{ $item.title }}">
+    {{ if $item.poster }}
+      <img src="{{ $item.poster }}" alt="{{ $item.title }}" loading="lazy"
+           decoding="async" referrerpolicy="strict-origin-when-cross-origin">
+    {{ else }}
+      {{ $watch }}
+    {{ end }}
+  </a>
+{{ else }}
+  <div class="{{ .placeholder }}">{{ $unavailable }}</div>
+{{ end }}

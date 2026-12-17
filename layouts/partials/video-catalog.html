@@ -1,0 +1,68 @@
+{{/* 按页面语言生成首页精选及视频页分类。两处共用同一条视频记录。 */}}
+{{- $lang := lower . -}}
+{{- $catalog := site.Data.videos | default (dict) -}}
+{{- if not $catalog.categories -}}
+  {{- errorf "请在 data/videos.yaml 中定义 categories" -}}
+{{- end -}}
+{{- if not (reflect.IsMap $catalog.items) -}}
+  {{- errorf "请在 data/videos.yaml 中定义 items，没有视频时填 {}" -}}
+{{- end -}}
+
+{{- $categories := slice -}}
+{{- $ids := slice -}}
+{{- range $category := $catalog.categories -}}
+  {{- $id := $category.id | default "" -}}
+  {{- if or (not $id) (in $ids $id) -}}
+    {{- errorf "data/videos.yaml 中的分类 id 缺失或重名 %q" $id -}}
+  {{- end -}}
+  {{- $labels := $category.labels | default (dict) -}}
+  {{- $title := index $labels $lang | default $labels.en | default $labels.zh -}}
+  {{- if not $title -}}
+    {{- errorf "data/videos.yaml 中的分类 %q 缺少 %s 名称及英中文备用名称" $id $lang -}}
+  {{- end -}}
+  {{- $ids = $ids | append $id -}}
+  {{- $categories = $categories | append (dict "id" $id "title" $title) -}}
+{{- end -}}
+
+{{- $items := slice -}}
+{{- range $key, $video := $catalog.items -}}
+  {{- if not (in $ids $video.category) -}}
+    {{- errorf "data/videos.yaml 中视频 %q 的 category 未在 categories 中定义 %v" $key $video.category -}}
+  {{- end -}}
+  {{- if and (isset $video "show_on_home") (ne (printf "%T" $video.show_on_home) "bool") -}}
+    {{- errorf "data/videos.yaml 中 %q 的 show_on_home 只能填不带引号的 true 或 false" $key -}}
+  {{- end -}}
+  {{- $weight := 1000 -}}
+  {{- if isset $video "weight" -}}
+    {{- if not (findRE `^[0-9]+$` (string $video.weight)) -}}
+      {{- errorf "data/videos.yaml 中 %q 的 weight 应为非负整数" $key -}}
+    {{- else -}}
+      {{- $weight = int $video.weight -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{/* 标题和介绍始终取自同一个语种，留空的介绍不显示。 */}}
+  {{- $texts := $video.translations | default (dict) -}}
+  {{- $text := index $texts $lang -}}
+  {{- if not $text.title }}{{ $text = $texts.en }}{{ end -}}
+  {{- if not $text.title }}{{ $text = $texts.zh }}{{ end -}}
+  {{- if not $text.title -}}
+    {{- errorf "data/videos.yaml 中 %q 缺少 %s 标题，请补充对应译名或提供英文、中文备用标题" $key $lang -}}
+  {{- end -}}
+
+  {{/* 播放语言取当前页面语言，独立于上面的文案回退。 */}}
+  {{- $source := partial "video-url.html" (dict "key" $key "video" $video "providers" $catalog.providers "lang" $lang) -}}
+  {{- $item := merge $source (dict
+    "title" $text.title "description" ($text.description | default "")
+    "category" $video.category "weight" $weight
+    "show_on_home" ($video.show_on_home | default false)) -}}
+  {{- $items = $items | append $item -}}
+{{- end -}}
+
+{{- $items = sort $items "weight" "asc" -}}
+{{- $groups := slice -}}
+{{- range $category := $categories -}}
+  {{- $members := where $items "category" $category.id -}}
+  {{- $groups = $groups | append (dict "title" $category.title "items" $members) -}}
+{{- end -}}
+{{- return (dict "home" (where $items "show_on_home" true) "groups" $groups "count" (len $items)) -}}

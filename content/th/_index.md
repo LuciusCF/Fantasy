@@ -17,15 +17,6 @@ sections:
   - block: home-video
     content:
       title_i18n: cf_featured_videos
-      items:
-
-        - provider: youtube
-          id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — ตัวอย่างตอนตระกูลหวังแห่งฮู่ซ่าง"
-
-        - provider: youtube
-          id: "iH41ikZM4A0"
-          title: "Caelum Fantasy — วิดีโอเปิดตัวแนวคิดชุดที่ 1"
 
     design:
       columns: '1'

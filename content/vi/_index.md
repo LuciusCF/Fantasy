@@ -17,15 +17,6 @@ sections:
   - block: home-video
     content:
       title_i18n: cf_featured_videos
-      items:
-
-        - provider: youtube
-          id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — Trailer phần Vương Gia Hỗ Thượng"
-
-        - provider: youtube
-          id: "iH41ikZM4A0"
-          title: "Caelum Fantasy — Video giới thiệu ý tưởng số 1"
 
     design:
       columns: '1'

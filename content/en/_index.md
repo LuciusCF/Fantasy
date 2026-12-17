@@ -17,15 +17,6 @@ sections:
   - block: home-video
     content:
       title_i18n: cf_featured_videos
-      items:
-
-        - provider: youtube
-          id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — Trailer for the Wang Family of Shanghai Arc"
-
-        - provider: youtube
-          id: "iH41ikZM4A0"
-          title: "Caelum Fantasy — Concept Trailer 1"
 
     design:
       columns: '1'

@@ -17,15 +17,6 @@ sections:
   - block: home-video
     content:
       title_i18n: cf_featured_videos
-      items:
-
-        - provider: youtube
-          id: "mzI0zVg93Q4"
-          title: "『Caelum Fantasy』「滬上王家編」PV"
-
-        - provider: youtube
-          id: "iH41ikZM4A0"
-          title: "『Caelum Fantasy』コンセプトPV第1弾"
 
     design:
       columns: '1'

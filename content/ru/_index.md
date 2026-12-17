@@ -17,15 +17,6 @@ sections:
   - block: home-video
     content:
       title_i18n: cf_featured_videos
-      items:
-
-        - provider: youtube
-          id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — Трейлер арки «Семья Ван из Хушана»"
-
-        - provider: youtube
-          id: "iH41ikZM4A0"
-          title: "Caelum Fantasy — Концептуальный трейлер № 1"
 
     design:
       columns: '1'

@@ -1,0 +1,200 @@
+# 《天之幻想》视频总表
+# 新增时，在 items 下复制一整条记录，给它取一个不重复的英文名称。文件中部有空白示例。
+# category 可选 trailers（宣传片）、story_previews（剧情预览）、character_mv（人物 MV）、
+# story_animations（剧情动画）、other（其他视频）。分类和译名见下方 categories。
+# show_on_home 填 true 或 false，不加引号。省略时只进视频页。weight 越小越靠前，省略时为 1000。
+# translations 中标题与介绍成对选用。标题缺失时依次使用英文、中文。介绍可留空，也可用 Markdown。
+# id 用英文双引号包住，注意大小写。平台和资源地址的其他写法见文件末尾。
+# auto_subtitles 默认为 true，按页面语言请求字幕。false 时不主动指定默认字幕，观众仍可操作播放器。
+# 平台需要已有的字幕轨，R2 和直链需提供 .vtt 文件。标题和介绍不会被用来生成字幕。
+
+items:
+
+  # 《天之幻想》“沪上王家篇”宣传片
+  wang_family_trailer:
+    provider: youtube
+    id: "mzI0zVg93Q4"
+    auto_subtitles: true
+    category: story_previews
+    show_on_home: true
+    weight: 10
+    translations:
+      zh: {title: "《天之幻想》“沪上王家篇”宣传片", description: ""}
+      en: {title: "Caelum Fantasy — Trailer for the Wang Family of Shanghai Arc", description: ""}
+      ja: {title: "『Caelum Fantasy』「滬上王家編」PV", description: ""}
+      ko: {title: "《Caelum Fantasy》 ‘호상 왕가 편’ 예고편", description: ""}
+      fr: {title: "Caelum Fantasy — Bande-annonce de l’arc de la Famille Wang de Shanghai", description: ""}
+      es: {title: "Caelum Fantasy — Tráiler del arco de la Familia Wang de Shanghái", description: ""}
+      ru: {title: "Caelum Fantasy — Трейлер арки «Семья Ван из Хушана»", description: ""}
+      th: {title: "Caelum Fantasy — ตัวอย่างตอนตระกูลหวังแห่งฮู่ซ่าง", description: ""}
+      vi: {title: "Caelum Fantasy — Trailer phần Vương Gia Hỗ Thượng", description: ""}
+      pt-br: {title: "Caelum Fantasy — Trailer do arco da Família Wang de Xangai", description: ""}
+      id: {title: "Caelum Fantasy — Trailer kisah Keluarga Wang Shanghai", description: ""}
+      de: {title: "Caelum Fantasy – Trailer zum Handlungsbogen um die Familie Wang von Shanghai", description: ""}
+      it: {title: "Caelum Fantasy — Trailer dell’arco della Famiglia Wang di Shanghai", description: ""}
+      tr: {title: "Caelum Fantasy — Şanghay Wang Ailesi bölümünün fragmanı", description: ""}
+
+  # 《天之幻想》概念宣传片PV1
+  concept_pv1:
+    provider: youtube
+    id: "iH41ikZM4A0"
+    auto_subtitles: true
+    category: trailers
+    show_on_home: true
+    weight: 20
+    translations:
+      zh: {title: "《天之幻想》概念宣传片PV1", description: ""}
+      en: {title: "Caelum Fantasy — Concept Trailer 1", description: ""}
+      ja: {title: "『Caelum Fantasy』コンセプトPV第1弾", description: ""}
+      ko: {title: "《Caelum Fantasy》 콘셉트 영상 1편", description: ""}
+      fr: {title: "Caelum Fantasy — Bande-annonce conceptuelle n° 1", description: ""}
+      es: {title: "Caelum Fantasy — Tráiler conceptual 1", description: ""}
+      ru: {title: "Caelum Fantasy — Концептуальный трейлер № 1", description: ""}
+      th: {title: "Caelum Fantasy — วิดีโอเปิดตัวแนวคิดชุดที่ 1", description: ""}
+      vi: {title: "Caelum Fantasy — Video giới thiệu ý tưởng số 1", description: ""}
+      pt-br: {title: "Caelum Fantasy — Trailer conceitual 1", description: ""}
+      id: {title: "Caelum Fantasy — Trailer konsep 1", description: ""}
+      de: {title: "Caelum Fantasy – Konzepttrailer 1", description: ""}
+      it: {title: "Caelum Fantasy — Trailer concettuale 1", description: ""}
+      tr: {title: "Caelum Fantasy — Konsept tanıtımı 1", description: ""}
+
+  # 新视频示例。复制到 items 下，去掉每行开头的注释标记，保留缩进。
+  # new_trailer:
+  #   provider: youtube
+  #   id: "替换为视频ID"
+  #   auto_subtitles: true
+  #   category: trailers
+  #   show_on_home: true
+  #   weight: 30
+  #   translations:
+  #     zh: {title: "中文标题", description: "中文介绍"}
+  #     en: {title: "", description: ""}
+  #     ja: {title: "", description: ""}
+  #     ko: {title: "", description: ""}
+  #     fr: {title: "", description: ""}
+  #     es: {title: "", description: ""}
+  #     ru: {title: "", description: ""}
+  #     th: {title: "", description: ""}
+  #     vi: {title: "", description: ""}
+  #     pt-br: {title: "", description: ""}
+  #     id: {title: "", description: ""}
+  #     de: {title: "", description: ""}
+  #     it: {title: "", description: ""}
+  #     tr: {title: "", description: ""}
+
+# 视频页按以下分类的先后顺序展示。没有视频的分类自动隐藏。
+
+categories:
+
+  - id: trailers
+    labels:
+      zh: "宣传片"
+      en: "Trailers"
+      ja: "プロモーション映像"
+      ko: "홍보 영상"
+      fr: "Bandes-annonces"
+      es: "Tráileres"
+      ru: "Трейлеры"
+      th: "วิดีโอประชาสัมพันธ์"
+      vi: "Video quảng bá"
+      pt-br: "Trailers"
+      id: "Video promosi"
+      de: "Trailer"
+      it: "Trailer"
+      tr: "Tanıtım filmleri"
+
+  - id: story_previews
+    labels:
+      zh: "剧情预览"
+      en: "Story previews"
+      ja: "ストーリー予告"
+      ko: "스토리 미리보기"
+      fr: "Aperçus de l’intrigue"
+      es: "Avances de la historia"
+      ru: "Анонсы сюжета"
+      th: "ตัวอย่างเนื้อเรื่อง"
+      vi: "Hé lộ cốt truyện"
+      pt-br: "Prévias da história"
+      id: "Cuplikan cerita"
+      de: "Einblicke in die Handlung"
+      it: "Anteprime della storia"
+      tr: "Hikâyeden kesitler"
+
+  - id: character_mv
+    labels:
+      zh: "人物MV"
+      en: "Character music videos"
+      ja: "キャラクターMV"
+      ko: "캐릭터 뮤직비디오"
+      fr: "Clips musicaux des personnages"
+      es: "Videos musicales de los personajes"
+      ru: "Музыкальные клипы о персонажах"
+      th: "มิวสิกวิดีโอตัวละคร"
+      vi: "MV nhân vật"
+      pt-br: "Clipes musicais dos personagens"
+      id: "Video musik karakter"
+      de: "Musikvideos zu den Figuren"
+      it: "Video musicali dei personaggi"
+      tr: "Karakterlere özel müzik klipleri"
+
+  - id: story_animations
+    labels:
+      zh: "剧情动画"
+      en: "Story animations"
+      ja: "ストーリーアニメ"
+      ko: "스토리 애니메이션"
+      fr: "Récits animés"
+      es: "Animaciones de la historia"
+      ru: "Сюжетная анимация"
+      th: "แอนิเมชันเนื้อเรื่อง"
+      vi: "Hoạt hình cốt truyện"
+      pt-br: "Animações da história"
+      id: "Animasi cerita"
+      de: "Animierte Geschichten"
+      it: "Storie animate"
+      tr: "Hikâye animasyonları"
+
+  - id: other
+    labels:
+      zh: "其他视频"
+      en: "Other videos"
+      ja: "その他の動画"
+      ko: "기타 영상"
+      fr: "Autres vidéos"
+      es: "Otros videos"
+      ru: "Другие видео"
+      th: "วิดีโออื่น ๆ"
+      vi: "Video khác"
+      pt-br: "Outros vídeos"
+      id: "Video lainnya"
+      de: "Weitere Videos"
+      it: "Altri video"
+      tr: "Diğer videolar"
+
+# 不同平台只需替换一条视频记录中的来源字段，保留分类、排序、首页开关和译文。
+# YouTube          provider: youtube    使用 id（11 位视频 ID）
+# Bilibili         provider: bilibili   使用 id（含 BV 前缀的完整 BV 号）
+# Vimeo            provider: vimeo      使用 id（数字编号）
+# Cloudflare R2    provider: r2         使用 path，例如 "video/mv/yun-ying.mp4"
+# 视频文件直链      provider: direct     使用 url（HTTPS 文件地址）
+# 嵌入播放器        provider: embed      使用 embed_url（HTTPS 播放器地址），Cloudflare Stream 可填 stream
+# 外部观看链接      provider: link       使用 url（HTTPS 网页地址）
+# R2 与直链可选填 poster 和 mime。外链可选填 poster。
+
+# 以下可选字段写在该视频的 translations 下，与对应语言的 title、description 写在一起。
+# 根据视频来源选用，不要重复创建同一个语言条目。
+# 1. YouTube、Vimeo、Cloudflare Stream 默认跟随网页语言。若上传时的代码不同，可以单独指定。
+#     zh: {title: "片名", description: "", subtitle_code: "zh"}
+# 2. B 站没有公开的站外播放器默认字幕参数。若另有带日文字幕的版本，可指定它的 BV 号。
+#     ja: {title: "作品名", description: "", video_id: "BV1Demo12345"}
+# 3. R2 或视频文件直链可添加 WebVTT 字幕。按页面语言标记默认轨，播放器列出全部已填字幕。
+#     zh: {title: "片名", description: "", subtitle_file: "video/subs/trailer.zh.vtt"}
+#     en: {title: "Title", description: "", subtitle_file: "/subtitles/trailer.en.vtt"}
+# 字幕路径以 / 开头表示站内文件，普通相对路径走资源域名，也支持 HTTPS 绝对地址。
+# 跨域字幕需为视频和字幕配置 CORS。若没有该语言的字幕，不会把备用译文当作字幕。
+
+# 自定义平台示例。去掉下面两行的注释标记，替换成实际播放器地址格式并保留 {id}。
+# 在视频记录中写 provider: my_player，再填该平台的视频 id。仅在对方支持时使用语言占位符 {lang}。
+# 示例中的 cc 是演示参数，需按目标网站的播放器文档替换。显式参数不会被 auto_subtitles 删除。
+# providers:
+#   my_player: "https://player.example.org/embed/{id}?cc={lang}"

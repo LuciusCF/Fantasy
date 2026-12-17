@@ -3,16 +3,11 @@
 
 {{/* 视频页面配置 */}}
 
-{{ $groups := .Params.video_groups }}
-
-{{/* 获取当前网站语言，用于 YouTube 字幕匹配 */}}
-
-{{ $youtube_lang := lower .Site.Language.Lang }}
+{{ $catalog := partialCached "video-catalog.html" .Site.Language.Lang .Site.Language.Lang }}
+{{ $groups := $catalog.groups }}
 
 {{/* 多语言界面文字 */}}
 
-{{ $watch_label := i18n "cf_watch_video" }}
-{{ $error_label := i18n "cf_video_unavailable" }}
 {{ $categories_label := i18n "cf_video_categories" }}
 
 <style>
@@ -195,6 +190,7 @@
 
   {{/* 分类导航，自动隐藏空白分类 */}}
 
+  {{ if $catalog.count }}
   <nav
     class="cf-video-navigation"
     aria-label="{{ $categories_label }}">
@@ -212,6 +208,7 @@
     {{ end }}
 
   </nav>
+  {{ end }}
 
   {{/* 按照配置顺序展示视频分类 */}}
 
@@ -229,186 +226,13 @@
 
           {{ range $group.items }}
 
-            {{/* 初始化视频参数 */}}
-
             {{ $item := . }}
-            {{ $provider := lower ($item.provider | default "youtube") }}
-            {{ $embed_url := "" }}
-            {{ $video_url := "" }}
-            {{ $watch_url := $item.watch_url | default "" }}
-            {{ $poster := "" }}
-            {{ $mime := $item.mime | default "" }}
-
-            {{/* 获取自定义封面 */}}
-
-            {{ with $item.poster }}
-              {{ $poster = partial "asset-url.html" . }}
-            {{ end }}
-
-            {{/* 根据视频来源生成播放地址 */}}
-
-            {{ if eq $provider "youtube" }}
-
-              {{/* YouTube：自动匹配当前网站语言的字幕 */}}
-
-              {{ with $item.id }}
-
-                {{ $embed_url = partial "youtube-url.html" (dict
-                  "id" .
-                  "lang" $youtube_lang
-                ) }}
-
-                {{ $watch_url = $watch_url | default (printf "https://www.youtube.com/watch?v=%s" .) }}
-
-              {{ end }}
-
-            {{ else if eq $provider "bilibili" }}
-
-              {{ with $item.id }}
-
-                {{ $embed_url = printf "https://player.bilibili.com/player.html?bvid=%s&page=1&autoplay=0" . }}
-
-                {{ $watch_url = $watch_url | default (printf "https://www.bilibili.com/video/%s/" .) }}
-
-              {{ end }}
-
-            {{ else if eq $provider "vimeo" }}
-
-              {{ with $item.id }}
-
-                {{ $embed_url = printf "https://player.vimeo.com/video/%s" . }}
-
-                {{ $watch_url = $watch_url | default (printf "https://vimeo.com/%s" .) }}
-
-              {{ end }}
-
-            {{ else if eq $provider "r2" }}
-
-              {{ with $item.path }}
-                {{ $video_url = partial "asset-url.html" . }}
-              {{ end }}
-
-            {{ else if eq $provider "direct" }}
-
-              {{ $video_url = $item.url | default "" }}
-
-            {{ else if or (eq $provider "stream") (eq $provider "embed") }}
-
-              {{ $embed_url = $item.embed_url | default "" }}
-
-            {{ else if eq $provider "link" }}
-
-              {{ $watch_url = $item.url | default $watch_url }}
-
-            {{ end }}
-
-            {{/* 自定义嵌入地址优先 */}}
-
-            {{ with $item.embed_url }}
-              {{ $embed_url = . }}
-            {{ end }}
-
-            {{/* 安全检查：仅接受 HTTPS 地址 */}}
-
-            {{ if not (hasPrefix $embed_url "https://") }}
-              {{ $embed_url = "" }}
-            {{ end }}
-
-            {{ if not (hasPrefix $video_url "https://") }}
-              {{ $video_url = "" }}
-            {{ end }}
-
-            {{ if not (hasPrefix $watch_url "https://") }}
-              {{ $watch_url = "" }}
-            {{ end }}
-
-            {{ if not (hasPrefix $poster "https://") }}
-              {{ $poster = "" }}
-            {{ end }}
 
             <article class="cf-video-card">
 
               <div class="cf-video-player">
-
-                {{/* 第三方平台嵌入播放器 */}}
-
-                {{ if $embed_url }}
-
-                  <iframe
-                    src="{{ $embed_url }}"
-                    title="{{ $item.title }}"
-                    loading="lazy"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share"
-                    allowfullscreen>
-                  </iframe>
-
-                {{/* Cloudflare R2 及其他直接视频文件 */}}
-
-                {{ else if $video_url }}
-
-                  <video
-                    controls
-                    playsinline
-                    preload="none"
-                    {{ with $poster }}poster="{{ . }}"{{ end }}>
-
-                    <source
-                      src="{{ $video_url }}"
-                      {{ with $mime }}type="{{ . }}"{{ end }}>
-
-                    {{ $error_label }}
-
-                  </video>
-
-                {{/* 仅提供外链的视频 */}}
-
-                {{ else if $watch_url }}
-
-                  {{ if $poster }}
-
-                    <a
-                      href="{{ $watch_url }}"
-                      target="_blank"
-                      rel="noopener"
-                      aria-label="{{ $watch_label }}">
-
-                      <img
-                        src="{{ $poster }}"
-                        alt="{{ $item.title }}"
-                        loading="lazy"
-                        decoding="async"
-                        referrerpolicy="strict-origin-when-cross-origin">
-
-                    </a>
-
-                  {{ else }}
-
-                    <a
-                      href="{{ $watch_url }}"
-                      target="_blank"
-                      rel="noopener"
-                      class="cf-video-placeholder">
-
-                      {{ $watch_label }}
-
-                    </a>
-
-                  {{ end }}
-
-                {{/* 没有有效视频地址 */}}
-
-                {{ else }}
-
-                  <div class="cf-video-placeholder">
-                    {{ $error_label }}
-                  </div>
-
-                {{ end }}
-
+                {{ partial "video-item.html" (dict "item" $item "placeholder" "cf-video-placeholder") }}
               </div>
-
-              {{/* 视频标题及介绍，不显示平台名称 */}}
 
               <div class="cf-video-info">
 

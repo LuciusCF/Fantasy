@@ -1,13 +1,9 @@
 
-{{ $src := partial "asset-url.html" (.Get "path") }}
-
-{{ $poster := "" }}
-
-{{ with .Get "poster" }}
-  {{ $poster = partial "asset-url.html" . }}
-{{ end }}
-
-{{ if $src }}
+{{ if .Get "path" }}
+{{ $source := partial "video-url.html" (dict
+  "key" "asset_video" "lang" .Page.Site.Language.Lang
+  "video" (dict "provider" "r2" "path" (.Get "path") "poster" (.Get "poster"))
+) }}
 
 <div style="margin: 1.5rem 0;">
 
@@ -19,8 +15,8 @@
     controls
     playsinline
     preload="none"
-    {{ with $poster }}poster="{{ . }}"{{ end }}
-    src="{{ $src }}"
+    {{ with $source.poster }}poster="{{ . }}"{{ end }}
+    src="{{ $source.video_url }}"
     style="width: 100%; height: auto;"
   >
     您的浏览器不支持视频播放。

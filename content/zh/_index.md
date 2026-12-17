@@ -18,15 +18,6 @@ sections:
   - block: home-video
     content:
       title_i18n: cf_featured_videos
-      items:
-
-        - provider: youtube
-          id: "mzI0zVg93Q4"
-          title: "《天之幻想》“沪上王家篇”宣传片"
-
-        - provider: youtube
-          id: "iH41ikZM4A0"
-          title: "《天之幻想》概念宣传片PV1"
 
     design:
       columns: '1'

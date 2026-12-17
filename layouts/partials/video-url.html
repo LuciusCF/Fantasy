@@ -1,0 +1,144 @@
+{{/* 全站视频地址和字幕的统一入口。首页、视频页、正文视频和背景视频共用。 */}}
+{{- $key := .key -}}
+{{- $video := .video -}}
+{{- $lang := lower .lang -}}
+{{- $texts := $video.translations | default (dict) -}}
+{{- $local := index $texts $lang | default (dict) -}}
+{{- $tags := dict "zh" "zh-Hans" "pt-br" "pt-BR" -}}
+{{- $languagePattern := `^[A-Za-z]{2,3}(-[A-Za-z0-9]{1,8})*$` -}}
+{{- $provider := lower ($video.provider | default "") -}}
+{{- $id := $local.video_id | default $video.id | default "" | string -}}
+{{- $code := $local.subtitle_code | default "" -}}
+{{- $auto := true -}}
+{{- if isset $video "auto_subtitles" -}}
+  {{- if ne (printf "%T" $video.auto_subtitles) "bool" -}}
+    {{- errorf "data/videos.yaml 中 %q 的 auto_subtitles 请填写 true 或 false" $key -}}
+  {{- end -}}
+  {{- $auto = $video.auto_subtitles -}}
+{{- end -}}
+{{- if and $code (not (findRE $languagePattern $code)) -}}
+  {{- errorf "data/videos.yaml 中 %q 的 %s 字幕代码无效" $key $lang -}}
+{{- end -}}
+
+{{- $embed := "" -}}
+{{- $file := "" -}}
+{{- $resource := false -}}
+{{- $watch := $video.watch_url | default "" -}}
+{{- $poster := "" -}}
+{{- $tracks := slice -}}
+{{- $cors := false -}}
+{{- $patterns := dict "youtube" `^[A-Za-z0-9_-]{11}$` "bilibili" `^BV[A-Za-z0-9]{10}$` "vimeo" `^[0-9]+$` -}}
+{{- with $pattern := index $patterns $provider -}}
+  {{- if not (findRE $pattern $id) -}}
+    {{- errorf "请检查 data/videos.yaml 中 %q 的 %s 视频 ID（页面语言 %s）" $key $provider $lang -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if eq $provider "youtube" -}}
+  {{/* 兼容现有字幕映射。单片 subtitle_code 只覆盖字幕，不改变界面语言。 */}}
+  {{- $mapped := index (site.Data.youtube_languages | default (dict)) $lang | default (index $tags $lang) | default $lang -}}
+  {{- $ui := cond (eq $lang "zh") "zh-CN" $mapped -}}
+  {{- $embed = printf "https://www.youtube.com/embed/%s?hl=%s" $id $ui -}}
+  {{- if $auto -}}
+    {{- $embed = printf "https://www.youtube.com/embed/%s?cc_load_policy=1&cc_lang_pref=%s&hl=%s" $id ($code | default $mapped) $ui -}}
+  {{- end -}}
+  {{- $watch = $watch | default (printf "https://www.youtube.com/watch?v=%s" $id) -}}
+{{- else if eq $provider "bilibili" -}}
+  {{/* B 站的站外播放器没有公开的默认字幕参数。可按语言选用另一个 BV 号。 */}}
+  {{- $embed = printf "https://player.bilibili.com/player.html?bvid=%s&p=1&autoplay=0" $id -}}
+  {{- $watch = $watch | default (printf "https://www.bilibili.com/video/%s/" $id) -}}
+{{- else if eq $provider "vimeo" -}}
+  {{- $embed = printf "https://player.vimeo.com/video/%s" $id -}}
+  {{- $watch = $watch | default (printf "https://vimeo.com/%s" $id) -}}
+{{- else if eq $provider "hugo_media" -}}
+  {{/* 背景视频来自 Hugo assets/media，缺少资源时沿用原有的隐藏行为。 */}}
+  {{- $resource = resources.Get (printf "media/%s" $video.path) -}}
+{{- else if eq $provider "r2" "direct" -}}
+  {{- if eq $provider "r2" -}}
+    {{- $path := $video.path | default "" -}}
+    {{- if and (in $path "://") (not (hasPrefix $path "https://")) -}}
+      {{- errorf "data/videos.yaml 中 %q 的 path 应为资源路径或 HTTPS 地址" $key -}}
+    {{- end -}}
+    {{- $file = partial "asset-url.html" $path -}}
+  {{- else -}}
+    {{- $file = $video.url | default "" -}}
+  {{- end -}}
+  {{- if not $file -}}
+    {{- errorf "data/videos.yaml 中 %q 缺少视频文件的 path 或 url" $key -}}
+  {{- end -}}
+{{- else if eq $provider "link" -}}
+  {{- $watch = $video.url | default $watch -}}
+  {{- if not $watch }}{{ errorf "data/videos.yaml 中 %q 缺少 url" $key }}{{ end -}}
+{{- else if eq $provider "embed" "stream" -}}
+  {{- $embed = $video.embed_url | default "" -}}
+  {{- if not $embed }}{{ errorf "data/videos.yaml 中 %q 缺少 embed_url" $key }}{{ end -}}
+{{- else if $format := index (.providers | default (dict)) $provider -}}
+  {{- if not (and (findRE `^https://[^/{}\s]+/\S*\{id\}\S*$` $format) (findRE `^[A-Za-z0-9_~-]+$` $id)) -}}
+    {{- errorf "请检查 data/videos.yaml 中 %q 的 ID 和 providers 中 %q 的地址" $key $provider -}}
+  {{- end -}}
+  {{- $embed = replace $format "{id}" $id -}}
+{{- else -}}
+  {{- errorf "data/videos.yaml 中 %q 的 provider 缺失或未定义 %q" $key $provider -}}
+{{- end -}}
+
+{{/* 原生播放器使用 WebVTT 字幕，按网站的语言顺序列出可用轨道。 */}}
+{{- if $file -}}
+  {{- $origin := urls.Parse site.BaseURL -}}
+  {{- range $language := site.Languages -}}
+    {{- $trackLang := lower $language.Lang -}}
+    {{- $text := index $texts $trackLang | default (dict) -}}
+    {{- with $text.subtitle_file -}}
+      {{- $src := . -}}
+      {{- if or (hasPrefix $src "//") (and (in $src "://") (not (hasPrefix $src "https://"))) -}}
+        {{- errorf "data/videos.yaml 中 %q 的 %s 字幕应使用资源路径、站内路径或 HTTPS 地址" $key $trackLang -}}
+      {{- end -}}
+      {{- if not (hasPrefix $src "/") -}}
+        {{- $src = partial "asset-url.html" $src -}}
+      {{- end -}}
+      {{- if not (findRE `^(https://[^/\s]+)?/[^/?#\s][^?#\s]*\.vtt([?#]\S*)?$` $src) -}}
+        {{- errorf "data/videos.yaml 中 %q 的 %s 字幕需要 .vtt 文件" $key $trackLang -}}
+      {{- end -}}
+      {{- $parsed := urls.Parse $src -}}
+      {{- if and $parsed.Host (or (ne $parsed.Host $origin.Host) (ne $parsed.Scheme $origin.Scheme)) -}}
+        {{- $cors = true -}}
+      {{- end -}}
+      {{- $tag := $text.subtitle_code | default (index $tags $trackLang) | default $trackLang -}}
+      {{- if not (findRE $languagePattern $tag) -}}
+        {{- errorf "data/videos.yaml 中 %q 的 %s 字幕代码无效" $key $trackLang -}}
+      {{- end -}}
+      {{- $tracks = $tracks | append (dict "src" $src "tag" $tag "label" $language.LanguageName "selected" (and $auto (eq $lang $trackLang))) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{/* 只为已知播放器添加其文档支持的参数。保留其他参数、签名及片段。 */}}
+{{- if $embed -}}
+  {{- $param := "" -}}
+  {{- $tag := $code | default (cond (eq $lang "pt-br") "pt-BR" $lang) -}}
+  {{- if findRE `^https://player\.vimeo\.com/video/` $embed -}}
+    {{- $param = "texttrack" -}}
+    {{- $tag = $code | default (cond (eq $lang "zh") "zh-hans" $lang) -}}
+  {{- else if findRE `^https://(customer-[A-Za-z0-9-]+\.cloudflarestream\.com/[^/?#]+/iframe([/?#]|$)|iframe\.videodelivery\.net/)` $embed -}}
+    {{- $param = "defaultTextTrack" -}}
+  {{- end -}}
+  {{- if findRE `^https://[^/{}\s]+/\S*\{lang\}` $embed -}}
+    {{- $embed = replace $embed "{lang}" $tag -}}
+  {{- end -}}
+  {{- if and $auto $param -}}
+    {{- $base := index (split $embed "#") 0 -}}
+    {{- if not (findRE (printf `[?&]%s(=|&|$)` $param) $base) -}}
+      {{- $sep := cond (in $base "?") "&" "?" -}}
+      {{- if or (hasSuffix $base "?") (hasSuffix $base "&") }}{{ $sep = "" }}{{ end -}}
+      {{- $embed = printf "%s%s%s=%s%s" $base $sep $param $tag (strings.TrimPrefix $base $embed) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $video.poster }}{{ $poster = partial "asset-url.html" . }}{{ end -}}
+{{- range $url := slice $embed $file $watch $poster -}}
+  {{- if and $url (not (findRE `^https://[^/{}\s]+(/[^{}\s]*)?$` $url)) -}}
+    {{- errorf "data/videos.yaml 中 %q 的播放器、视频、观看地址或封面无效，请使用 HTTPS" $key -}}
+  {{- end -}}
+{{- end -}}
+{{/* 站内相对地址仅由 Hugo 本地资源生成。 */}}
+{{- with $resource }}{{ $file = .RelPermalink }}{{ end -}}
+{{- return (dict "embed_url" $embed "video_url" $file "watch_url" $watch "poster" $poster "mime" $video.mime "tracks" $tracks "cors" $cors) -}}

@@ -17,15 +17,6 @@ sections:
   - block: home-video
     content:
       title_i18n: cf_featured_videos
-      items:
-
-        - provider: youtube
-          id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — Şanghay Wang Ailesi bölümünün fragmanı"
-
-        - provider: youtube
-          id: "iH41ikZM4A0"
-          title: "Caelum Fantasy — Konsept tanıtımı 1"
 
     design:
       columns: '1'
