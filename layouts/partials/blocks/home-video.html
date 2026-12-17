@@ -1,8 +1,12 @@
 
 {{/* 首页视频区配置 */}}
+{{ $page := .wcPage }}
 {{ $block := .wcBlock }}
 {{ $content := $block.content | default (dict) }}
 {{ $items := $content.items }}
+
+{{/* 获取当前网站语言，用于 YouTube 字幕匹配 */}}
+{{ $youtube_lang := lower $page.Site.Language.Lang }}
 
 {{/* 多语言界面文字 */}}
 {{ $error_label := i18n "cf_video_unavailable" }}
@@ -84,6 +88,8 @@
     line-height: 1.6;
   }
 
+  /* 视频无法播放时的占位提示 */
+
   .cf-home-video-placeholder {
     display: flex;
     align-items: center;
@@ -124,12 +130,15 @@
     {{ range $items }}
 
       {{/* 初始化视频参数 */}}
+
       {{ $item := . }}
       {{ $provider := lower ($item.provider | default "youtube") }}
       {{ $embed_url := "" }}
       {{ $video_url := "" }}
       {{ $poster := "" }}
       {{ $mime := $item.mime | default "" }}
+
+      {{/* 获取视频封面 */}}
 
       {{ with $item.poster }}
         {{ $poster = partial "asset-url.html" . }}
@@ -139,8 +148,15 @@
 
       {{ if eq $provider "youtube" }}
 
+        {{/* YouTube：自动匹配当前网站语言的字幕 */}}
+
         {{ with $item.id }}
-          {{ $embed_url = printf "https://www.youtube.com/embed/%s" . }}
+
+          {{ $embed_url = partial "youtube-url.html" (dict
+            "id" .
+            "lang" $youtube_lang
+          ) }}
+
         {{ end }}
 
       {{ else if eq $provider "bilibili" }}
@@ -208,7 +224,7 @@
               allowfullscreen>
             </iframe>
 
-          {{/* R2 及其他直接视频文件 */}}
+          {{/* Cloudflare R2 及其他直接视频文件 */}}
 
           {{ else if $video_url }}
 
@@ -225,6 +241,8 @@
               {{ $error_label }}
 
             </video>
+
+          {{/* 视频无法播放时显示多语言提示 */}}
 
           {{ else }}
 
@@ -245,9 +263,11 @@
           </h3>
 
           {{ with $item.description }}
+
             <div class="cf-home-video-description">
               {{ . | markdownify }}
             </div>
+
           {{ end }}
 
         </div>

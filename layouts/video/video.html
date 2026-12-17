@@ -1,8 +1,16 @@
 
 {{ define "main" }}
 
-{{/* 视频页面配置及多语言界面文字 */}}
+{{/* 视频页面配置 */}}
+
 {{ $groups := .Params.video_groups }}
+
+{{/* 获取当前网站语言，用于 YouTube 字幕匹配 */}}
+
+{{ $youtube_lang := lower .Site.Language.Lang }}
+
+{{/* 多语言界面文字 */}}
+
 {{ $watch_label := i18n "cf_watch_video" }}
 {{ $error_label := i18n "cf_video_unavailable" }}
 {{ $categories_label := i18n "cf_video_categories" }}
@@ -194,7 +202,11 @@
     {{ range $index, $group := $groups }}
 
       {{ if $group.items }}
-        <a href="#video-{{ $index }}">{{ $group.title }}</a>
+
+        <a href="#video-{{ $index }}">
+          {{ $group.title }}
+        </a>
+
       {{ end }}
 
     {{ end }}
@@ -207,7 +219,9 @@
 
     {{ if $group.items }}
 
-      <section id="video-{{ $index }}" class="cf-video-section">
+      <section
+        id="video-{{ $index }}"
+        class="cf-video-section">
 
         <h2>{{ $group.title }}</h2>
 
@@ -235,23 +249,37 @@
 
             {{ if eq $provider "youtube" }}
 
+              {{/* YouTube：自动匹配当前网站语言的字幕 */}}
+
               {{ with $item.id }}
-                {{ $embed_url = printf "https://www.youtube.com/embed/%s" . }}
+
+                {{ $embed_url = partial "youtube-url.html" (dict
+                  "id" .
+                  "lang" $youtube_lang
+                ) }}
+
                 {{ $watch_url = $watch_url | default (printf "https://www.youtube.com/watch?v=%s" .) }}
+
               {{ end }}
 
             {{ else if eq $provider "bilibili" }}
 
               {{ with $item.id }}
+
                 {{ $embed_url = printf "https://player.bilibili.com/player.html?bvid=%s&page=1&autoplay=0" . }}
+
                 {{ $watch_url = $watch_url | default (printf "https://www.bilibili.com/video/%s/" .) }}
+
               {{ end }}
 
             {{ else if eq $provider "vimeo" }}
 
               {{ with $item.id }}
+
                 {{ $embed_url = printf "https://player.vimeo.com/video/%s" . }}
+
                 {{ $watch_url = $watch_url | default (printf "https://vimeo.com/%s" .) }}
+
               {{ end }}
 
             {{ else if eq $provider "r2" }}
