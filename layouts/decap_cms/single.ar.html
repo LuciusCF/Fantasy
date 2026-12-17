@@ -1,0 +1,15 @@
+{{/* The Decap plugin hard-codes lang="en-us". Keep its scripts and config intact. */}}
+<!doctype html>
+<html lang="{{ site.LanguageCode }}" dir="{{ site.Language.LanguageDirection }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إدارة المحتوى</title>
+  {{ partial "hooks/head-end/arabic.html" . }}
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+</body>
+</html>

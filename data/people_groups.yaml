@@ -20,6 +20,7 @@
 # de: 德语
 # it: 意大利语
 # tr: 土耳其语
+# ar: 阿拉伯语
 
 groups:
 
@@ -40,6 +41,7 @@ groups:
       de: "5 Supremes"
       it: "5 Supremes"
       tr: "5 Supremes"
+      ar: "النوابغ الخمسة"
 
   - id: southeastern_army
     enabled: true
@@ -58,6 +60,7 @@ groups:
       de: "Südostarmee"
       it: "Esercito del Sud-Est"
       tr: "Güneydoğu Ordusu"
+      ar: "جيش الجنوب الشرقي"
 
   - id: northern_army
     enabled: true
@@ -76,6 +79,7 @@ groups:
       de: "Nordarmee"
       it: "Esercito del Nord"
       tr: "Kuzey Ordusu"
+      ar: "جيش الشمال"
 
   - id: ministry_of_internal_affairs
     enabled: true
@@ -94,6 +98,7 @@ groups:
       de: "Ministerium für Innere Angelegenheiten"
       it: "Ministero degli Affari Interni"
       tr: "İçişleri Bakanlığı"
+      ar: "وزارة الداخلية"
 
   - id: wang_clan_of_shanghai
     enabled: true
@@ -112,6 +117,7 @@ groups:
       de: "Familie Wang von Shanghai"
       it: "Famiglia Wang di Shanghai"
       tr: "Şanghay Wang Ailesi"
+      ar: "عائلة وانغ في شنغهاي"
 
   - id: ustc
     enabled: true
@@ -130,6 +136,7 @@ groups:
       de: "Universität für Wissenschaft und Technik von Shina (USTC)"
       it: "Università della Scienza e della Tecnologia di Sina (USTC)"
       tr: "Şin Bilim ve Teknoloji Üniversitesi (USTC)"
+      ar: "جامعة شانغو للعلوم والتكنولوجيا (USTC)"
 
   - id: mysterious_individual
     enabled: true
@@ -148,6 +155,7 @@ groups:
       de: "Mysteriöse Lebewesen"
       it: "Creature misteriose"
       tr: "Gizemli Canlılar"
+      ar: "مخلوقات غامضة"
 
   - id: southport
     enabled: false
@@ -166,6 +174,7 @@ groups:
       de: "Sonderverwaltungszone Südkong"
       it: "Regione Amministrativa Speciale di Sud Kong"
       tr: "Güney Kong Özel İdari Bölgesi"
+      ar: "منطقة نانغانغ الإدارية الخاصة"
 
   - id: xijing
     enabled: false
@@ -184,3 +193,4 @@ groups:
       de: "Westmetropole"
       it: "Metropoli dell’Ovest"
       tr: "Batı Metropolü"
+      ar: "العاصمة الغربية"

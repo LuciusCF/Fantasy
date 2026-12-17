@@ -29,6 +29,7 @@ main:
         de: "Caelum 5 Supremes"
         it: "Caelum 5 Supremes"
         tr: "Caelum 5 Supremes"
+        ar: "نوابغ السماء الخمسة"
 
   # 人物
   - identifier: people
@@ -51,6 +52,7 @@ main:
         de: "Figuren"
         it: "Personaggi"
         tr: "Karakterler"
+        ar: "الشخصيات"
 
   # 视频
   - identifier: video
@@ -73,6 +75,7 @@ main:
         de: "Videos"
         it: "Video"
         tr: "Videolar"
+        ar: "الفيديو"
 
   # 画廊
   - identifier: gallery
@@ -95,6 +98,7 @@ main:
         de: "Galerie"
         it: "Galleria"
         tr: "Galeri"
+        ar: "معرض الصور"
 
   # 评论墙
   - identifier: comment
@@ -117,6 +121,7 @@ main:
         de: "Kommentare"
         it: "Commenti"
         tr: "Yorumlar"
+        ar: "التعليقات"
 
   # 联系作者
   - identifier: contact
@@ -139,3 +144,4 @@ main:
         de: "Autor kontaktieren"
         it: "Contatta l’autore"
         tr: "Yazarla İletişim"
+        ar: "راسل الكاتب"

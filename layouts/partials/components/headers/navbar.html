@@ -69,6 +69,9 @@
 
   {{/* 获取当前语言的菜单及语言名称字典 */}}
   {{ $main_menu := site.Menus.main }}
+  {{- if and (eq $page.Lang "ar") (not (site.GetPage "/post")) }}
+    {{- $main_menu = where $main_menu "Identifier" "ne" "novel" }}
+  {{- end }}
   {{ $right_menu := site.Menus.main_right }}
   {{ $language_names := site.Data.i18n.languages | default (dict) }}
 

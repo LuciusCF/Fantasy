@@ -1,0 +1,176 @@
+// This file is imported by the shared theme. The Arabic head hook alone emits CSS.
+@mixin cf-arabic {
+  // Fontsource Variable 5.3.1, Arabic subsets. See static/fonts/ar/OFL.txt.
+  @font-face {
+    font-family: 'Noto Sans Arabic';
+    src: url('../fonts/ar/noto-sans-arabic.woff2') format('woff2');
+    font-weight: 100 900;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Noto Naskh Arabic';
+    src: url('../fonts/ar/noto-naskh-arabic.woff2') format('woff2');
+    font-weight: 400 700;
+    font-display: swap;
+  }
+
+  html[lang='ar'][dir='rtl'] {
+    $ui: 'Noto Sans Arabic', system-ui, sans-serif;
+    font-family: $ui;
+    line-height: 1.85;
+
+    h1, h2, h3, h4, h5, h6, .section-subheading, .navbar-light {
+      font-family: $ui;
+      letter-spacing: normal;
+      line-height: 1.55;
+    }
+
+    // Keep the Bootstrap collapse button and language switcher at opposite ends.
+    #navbar-main {
+      .navbar-nav { padding-inline-start: 0; }
+      .navbar-brand { margin-inline: auto; }
+      .nav-icons {
+        margin-inline: auto 0 !important;
+        padding-inline: .75rem 0 !important;
+        gap: .85rem;
+
+        li { padding-inline: 0; }
+        .fa-globe { margin-inline: 0 !important; }
+      }
+
+      .i18n-dropdown .dropdown-menu {
+        inset-inline: auto 0;
+        text-align: start;
+        max-height: calc(100vh - 80px);
+        max-height: calc(100dvh - 80px);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+
+        .dropdown-item span { unicode-bidi: isolate; }
+        .dropdown-item[hreflang] span { direction: ltr; }
+      }
+
+      @media (max-width: 991.98px) {
+        .navbar-brand-mobile-wrapper { pointer-events: none; }
+        .navbar-brand {
+          pointer-events: auto;
+          max-width: calc(100% - 9rem);
+
+          img { max-width: 100%; object-fit: contain; }
+        }
+        .main-menu-item {
+          text-align: start !important;
+          max-height: calc(100vh - 50px);
+          max-height: calc(100dvh - 50px);
+          overflow-y: auto;
+        }
+      }
+    }
+
+    .wg-hero {
+      .row { align-items: center; }
+      .hero-title { text-align: start; font-size: 2.1rem; }
+      .hero-lead {
+        text-align: start;
+        font-size: 1.1rem;
+        line-height: 1.95;
+        bdi { white-space: nowrap; }
+      }
+      .hero-media { height: auto; }
+    }
+
+    .article-metadata {
+      letter-spacing: normal;
+      line-height: 1.9;
+
+      .article-date { direction: ltr; unicode-bidi: isolate; }
+    }
+    .article-style {
+      ul, ol { padding-inline: 1.5em 0; }
+      blockquote {
+        border: 0;
+        border-inline-start: .18em solid #b2c7dd;
+        padding-inline: 1em;
+        color: inherit;
+      }
+    }
+
+    // Reserve the reading face for novel text. UI pages use only Noto Sans Arabic.
+    .cf-novel .article > .article-container > .article-style {
+      font: 1.25rem/2 'Noto Naskh Arabic', serif;
+      text-align: start;
+      word-break: normal;
+      overflow-wrap: break-word;
+    }
+
+    .people-widget .portrait-title h3 { font-size: .8rem; line-height: 1.8; }
+    .portrait-title h2, .portrait-title h3, .author-card .card-subtitle {
+      font-weight: 400;
+    }
+    .author-card {
+      .avatar { margin-inline: 0 1rem !important; }
+      .media-body { min-width: 0; }
+    }
+    .character-gallery-section img { margin-block: 0; }
+    .cf-gallery-caption, .cf-video-title, .cf-home-video-title {
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+    .cf-video-card:only-child {
+      grid-column: 1 / -1;
+      max-width: 720px;
+      justify-self: center;
+    }
+
+    .cf-contact {
+      padding: .25rem;
+      .form-control { line-height: 1.8; text-align: start; }
+      input { height: auto; }
+      button { min-height: 44px; padding-inline: 1rem; }
+    }
+    .article-style a[href^='mailto:'], #waline input[type='email'], #waline input[type='url'] {
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+    #waline {
+      .wl-reaction-list, .wl-meta-head, .wl-footer { flex-wrap: wrap; }
+      @media (max-width: 360px) {
+        .wl-reaction-list {
+          display: grid;
+          grid-template-columns: repeat(3, max-content);
+          gap: 1rem 1.5rem;
+        }
+      }
+      .wl-info { flex-basis: auto; }
+      .wl-text-number { direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+      .wl-sort { padding-inline: 0; }
+      .wl-editor, .wl-content { text-align: start; line-height: 1.9; }
+      .wl-content { unicode-bidi: plaintext; overflow-wrap: anywhere; }
+      .wl-card .wl-admin-actions { text-align: end; }
+    }
+
+    .col-search-close { text-align: end; }
+    #search-box::before {
+      inset-inline: .8rem auto;
+      top: 50%;
+      margin-top: -.5rem;
+    }
+    #search-box #search-query {
+      padding-block: .45rem;
+      padding-inline: 2.25rem 1rem;
+      height: auto;
+      line-height: 1.8;
+      text-align: start;
+      font-size: 1rem;
+    }
+    .search-hit-description { font-size: .9rem; line-height: 1.8; }
+    .search-hit + .search-hit { margin-block-start: 1rem; }
+
+    @media (max-width: 767.98px) {
+      h1 { font-size: 1.7rem; }
+      .wg-hero .hero-media { margin-block-start: 1.25rem; }
+      .people-widget .portrait-title h3 { font-size: .9rem; }
+    }
+  }
+}
