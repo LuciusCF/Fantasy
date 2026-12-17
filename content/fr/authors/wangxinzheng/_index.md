@@ -6,16 +6,16 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Fils aîné du clan Wang de Shanghai"
+role: "Premier Jeune Maître de la Famille Wang de Shanghai"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clan Wang de Shanghai"
+- name: "Famille Wang de Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "Fils aîné du clan Wang de Shanghai"
+bio: "Premier Jeune Maître de la Famille Wang de Shanghai"
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Costume trois-pièces"
 ---
 
-Xinzheng Wang dirige le clan Wang de Shanghai, l’une des familles les plus riches de Shina. Il est le frère aîné de Xinjie Wang. Sous ses traits séduisants et ses manières raffinées se cache une poigne de fer qui fait trembler ses subordonnés.
+Xinzheng Wang dirige la Famille Wang de Shanghai, l’une des familles les plus riches de Shine. Il est le frère aîné de Xinjie Wang. Sous ses traits séduisants et ses manières raffinées se cache une poigne de fer qui fait trembler ses subordonnés.
 
 ###### Date de naissance
 
-6 mai de l’an 985 de l’ère de Lidow
+6 mai de l’an 985 de l’Ère Lidow
 
 ###### Taille
 

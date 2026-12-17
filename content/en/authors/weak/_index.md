@@ -87,7 +87,7 @@ gallery:
     title: "Reaction stickers 2"
 ---
 
-Weak followed Lucius Caelum into the tutelage of the same mentor. He earned his doctorate in 1020 and went on to teach at USTC. He often boasts that no one can beat his iron fists or match his raw power. His friends jokingly call him “Professor Weak.”
+Weak followed Lucius Caelum into the tutelage of the same mentor. He earned his doctorate in 1020 and went on to teach at USTC. He often boasts that no one can beat his iron fists or match his raw power. His friends jokingly call him “Prof. Weak Wet.”
 
 ###### Date of birth
 

@@ -6,15 +6,15 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Jenderal Shina dan panglima Wilayah Militer Tenggara"
+role: "Jenderal Sina dan Panglima Tertinggi Komando Militer Tenggara"
 
 # Organizations/Affiliations
 organizations:
-- name: "Wilayah Militer Tenggara"
+- name: "Komando Militer Tenggara"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Panglima Wilayah Militer Tenggara Shina."
+bio: "Panglima Tertinggi Komando Militer Tenggara Sina."
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "Seragam kebesaran Angkatan Darat Tenggara"
 ---
 
-Jenderal Hu Lin memimpin seluruh pasukan di Wilayah Militer Tenggara. Sebagai panglima, ia memegang kekuasaan besar di kawasan tersebut. Ia juga ayah Ying Yun.
+Jenderal Hu Lin memimpin seluruh pasukan di Komando Militer Tenggara. Sebagai panglima, ia memegang kekuasaan besar di kawasan tersebut. Ia juga ayah Ying Yun.
 
 ###### Tanggal lahir
 

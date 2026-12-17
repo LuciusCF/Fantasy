@@ -21,7 +21,7 @@ sections:
 
         - provider: youtube
           id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — Trailer do arco do clã Wang de Xangai"
+          title: "Caelum Fantasy — Trailer do arco da Família Wang de Xangai"
 
         - provider: youtube
           id: "iH41ikZM4A0"

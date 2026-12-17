@@ -6,15 +6,15 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Jenderal Shina dan panglima Wilayah Militer Utara"
+role: "Jenderal Sina dan Panglima Tertinggi Komando Militer Utara"
 
 # Organizations/Affiliations
 organizations:
-- name: "Wilayah Militer Utara"
+- name: "Komando Militer Utara"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Panglima Wilayah Militer Utara Shina."
+bio: "Panglima Tertinggi Komando Militer Utara Sina."
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "Seragam kebesaran Angkatan Darat Utara"
 ---
 
-Jenderal Jianwei Zhang adalah panglima Wilayah Militer Utara. Ia dan Hu Lin dari Wilayah Militer Tenggara dahulu teman sekelas dan sudah lama menjadi kawan seperjuangan.
+Jenderal Jianwei Zhang adalah Panglima Tertinggi Komando Militer Utara. Ia dan Hu Lin dari Komando Militer Tenggara dahulu teman sekelas dan sudah lama menjadi kawan seperjuangan.
 
 ###### Tanggal lahir
 

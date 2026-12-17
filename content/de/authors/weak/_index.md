@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Dozent an der Universität für Wissenschaft und Technologie Shina"
+role: "Dozent an der Universität für Wissenschaft und Technik von Shina (USTC)"
 
 # Organizations/Affiliations
 organizations:
-- name: "Universität für Wissenschaft und Technologie Shina"
+- name: "Universität für Wissenschaft und Technik von Shina (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -87,7 +87,7 @@ gallery:
     title: "Reaktionssticker 2"
 ---
 
-Weak und Lucius Caelum hatten denselben Meister, bei dem Weak später in die Lehre ging. Im Jahr 1020 promovierte er und wurde danach Dozent an der Universität für Wissenschaft und Technologie Shina. Er prahlt gern damit, dass seine eisernen Fäuste unbesiegbar seien und niemand es an Kraft mit ihm aufnehmen könne. Seine Freunde nennen ihn scherzhaft „Professor Weak“.
+Weak und Lucius Caelum hatten denselben Meister, bei dem Weak später in die Lehre ging. Im Jahr 1020 promovierte er und wurde danach Dozent an der Universität für Wissenschaft und Technik von Shina (USTC). Er prahlt gern damit, dass seine eisernen Fäuste unbesiegbar seien und niemand es an Kraft mit ihm aufnehmen könne. Seine Freunde nennen ihn scherzhaft „Prof. Weak Wet“.
 
 ###### Geburtsdatum
 

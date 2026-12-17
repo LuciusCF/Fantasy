@@ -10,7 +10,7 @@ role: "東魔"
 
 # Organizations/Affiliations
 organizations:
-- name: "上海王家"
+- name: "滬上王家"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -86,7 +86,7 @@ gallery:
     title: "狙撃手の装い"
 ---
 
-王心潔は上国屈指の富豪、上海王家の末娘。機転が利くいたずら好きで、善にも悪にも転ぶ。天真爛漫な表情の裏で、実は深く策を巡らせている。
+王心潔は上国屈指の富豪、滬上王家の末娘。機転が利くいたずら好きで、善にも悪にも転ぶ。天真爛漫な表情の裏で、実は深く策を巡らせている。
 
 ###### 生年月日
 

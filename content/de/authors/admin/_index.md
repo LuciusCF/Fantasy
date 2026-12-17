@@ -10,7 +10,7 @@ weight: 30
 superuser: true
 
 # Role/position
-role: "Der Weise der Mitte"
+role: "Göttlicher der Mitte"
 
 # Organizations/Affiliations
 organizations:

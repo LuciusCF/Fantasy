@@ -6,7 +6,7 @@ weight: 40
 superuser: false
 
 # Role/position
-role: "Sang Angkuh dari Utara"
+role: "Sang Angkuh Utara"
 
 # Organizations/Affiliations
 organizations:

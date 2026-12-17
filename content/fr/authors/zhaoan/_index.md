@@ -6,11 +6,11 @@ weight: 40
 superuser: false
 
 # Role/position
-role: "La Fière du Nord"
+role: "Orgueil du Nord"
 
 # Organizations/Affiliations
 organizations:
-- name: "Ministère central de l’Intérieur"
+- name: "Ministère central des Affaires intérieures"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -83,11 +83,11 @@ gallery:
     title: "Tenue céleste"
 ---
 
-An Zhao est l’unique fille de la cinquième génération de la famille Zhao. Elle dirige le ministère central de l’Intérieur. D’une fierté sans pareille, elle juge bien peu de gens dignes de son attention. Compétitrice dans l’âme, elle veut exceller en tout et voit en Lucius Caelum le rival de sa vie.
+An Zhao est l’unique fille de la cinquième génération de la famille Zhao. Elle dirige le Ministère central des Affaires intérieures. D’une fierté sans pareille, elle juge bien peu de gens dignes de son attention. Compétitrice dans l’âme, elle veut exceller en tout et voit en Lucius Caelum le rival de sa vie.
 
 ###### Date de naissance
 
-18 février de l’an 990 de l’ère de Lidow
+18 février de l’an 990 de l’Ère Lidow
 
 ###### Taille
 

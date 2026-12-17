@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Maggiore della Regione militare del Nord"
+role: "Maggiore della Regione Militare del Nord"
 
 # Organizations/Affiliations
 organizations:
-- name: "Regione militare del Nord"
+- name: "Regione Militare del Nord"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Maggiore della Regione militare del Nord"
+bio: "Maggiore della Regione Militare del Nord"
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Alta uniforme dell’Esercito del Nord"
 ---
 
-Luntai Zhang è l’unico figlio di Jianwei Zhang, comandante in capo della Regione militare del Nord. Ha preceduto Ying Yun alla scuola del loro comune maestro. Già maggiore dell’Esercito del Nord in giovane età, è considerato da tutti i suoi commilitoni un astro nascente.
+Luntai Zhang è l’unico figlio di Jianwei Zhang, comandante in capo della Regione Militare del Nord. Ha preceduto Ying Yun alla scuola del loro comune maestro. Già maggiore dell’Esercito del Nord in giovane età, è considerato da tutti i suoi commilitoni un astro nascente.
 
 ###### Data di nascita
 
-16 luglio dell’anno 992 dell’era di Lidow
+16 luglio dell’anno 992 dell’Era Lidow
 
 ###### Altezza
 

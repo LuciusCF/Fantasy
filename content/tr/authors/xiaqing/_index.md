@@ -1,12 +1,12 @@
 ---
 # Display name
-title: "Qing Xia"
+title: "Qing Yaz"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Kırmızılı seçkin hizmetçi"
+role: "Kırmızı giyimli seçkin hizmetçi"
 
 # Organizations/Affiliations
 organizations:
@@ -78,7 +78,7 @@ gallery:
     title: "Seçkin hizmetçilerin kırmızı üniforması"
 ---
 
-Qing Xia, Şanghay Wang ailesinin dört seçkin hizmetçisinden biridir. Titiz ve disiplinlidir, en küçük ayrıntıyı bile gözden kaçırmaz.
+Qing Yaz, Şanghay Wang Ailesi’nin dört seçkin hizmetçisinden biridir. Titiz ve disiplinlidir, en küçük ayrıntıyı bile gözden kaçırmaz.
 
 ###### Doğum tarihi
 

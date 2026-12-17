@@ -6,7 +6,7 @@ weight: 40
 superuser: false
 
 # Role/position
-role: "A Orgulhosa do Norte"
+role: "Orgulho do Norte"
 
 # Organizations/Affiliations
 organizations:
@@ -87,7 +87,7 @@ An Zhao é a única filha da quinta geração da família Zhao e comanda o Minis
 
 ###### Data de nascimento
 
-18 de fevereiro do ano 990 da Era de Lidow
+18 de fevereiro do ano 990 da Era Lidow
 
 ###### Altura
 

@@ -78,12 +78,12 @@ gallery:
     title: "Vestido branco"
 
   - path: "image/people/tongtong/threepoints.webp"
-    title: "Três Pontos, seu espírito guardião"
+    title: "Sandian, seu Espírito Guardião"
 ---
 
 Ninguém sabe de onde veio a pintora Tongtong. Cada vez que surge no mundo, assume outra identidade, outro temperamento e outro rosto, deixando para trás pinturas enigmáticas. Parece haver um elo entre ela e Lucius Caelum. Cada quadro que pinta traz a ele uma nova revelação.
 
-O minúsculo gato branco que fica no alto da cabeça de Tongtong é Três Pontos, seu espírito guardião.
+O minúsculo gato branco que fica no alto da cabeça de Tongtong é Sandian, seu Espírito Guardião.
 
 ###### Data de nascimento
 
@@ -93,8 +93,8 @@ Desconhecida
 
 163 cm
 
-###### Espírito guardião
+###### Espírito Guardião
 
-Três Pontos
+Sandian
 
 {{< character_gallery >}}

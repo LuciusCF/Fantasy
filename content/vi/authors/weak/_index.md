@@ -1,20 +1,20 @@
 ---
 # Display name
-title: "Weak"
+title: "Ngụy Khắc"
 weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Giảng viên Đại học Khoa học và Công nghệ Thượng Quốc"
+role: "Giảng viên Đại học Khoa học và Công nghệ Thượng Quốc (USTC)"
 
 # Organizations/Affiliations
 organizations:
-- name: "Đại học Khoa học và Công nghệ Thượng Quốc"
+- name: "Đại học Khoa học và Công nghệ Thượng Quốc (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Sư đệ của Lucius Caelum."
+bio: "Sư đệ của Thiên Quang."
 
 
 #interests:
@@ -87,11 +87,11 @@ gallery:
     title: "Bộ biểu cảm 2"
 ---
 
-Weak là sư đệ của Lucius Caelum. Anh nhận bằng tiến sĩ năm 1020, sau đó trở thành giảng viên Đại học Khoa học và Công nghệ Thượng Quốc. Anh thường tự nhận mình có thiết quyền vô địch, sức mạnh vô song. Mọi người xung quanh gọi đùa anh là “thầy Weak”.
+Ngụy Khắc là sư đệ của Thiên Quang. Anh nhận bằng tiến sĩ năm 1020, sau đó trở thành giảng viên Đại học Khoa học và Công nghệ Thượng Quốc (USTC). Anh thường tự nhận mình có thiết quyền vô địch, sức mạnh vô song. Mọi người xung quanh gọi anh là “Ngụy lão thấp”.
 
 ###### Ngày sinh
 
-Ngày 19 tháng 1 năm 992 theo lịch Quang Ảnh
+Ngày 19 tháng 1 năm 992 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

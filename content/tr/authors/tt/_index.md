@@ -78,12 +78,12 @@ gallery:
     title: "Beyaz elbise"
 
   - path: "image/people/tongtong/threepoints.webp"
-    title: "Koruyucu ruhu Üç Nokta"
+    title: "Koruyucu Ruhu Sandian"
 ---
 
 Ressam Tongtong’un nereden geldiğini kimse bilmez. Her seferinde farklı bir kimlik, mizaç ve yüzle insanların karşısına çıkar, ardında esrarengiz tablolar bırakır. Lucius Caelum ile arasında bir bağ var gibidir. Yaptığı her resim Lucius Caelum’a yeni bir şeyler esinler.
 
-Tongtong’un başına tünemiş küçücük beyaz kedi onun koruyucu ruhu Üç Nokta’dır.
+Tongtong’un başına tünemiş küçücük beyaz kedi onun Koruyucu Ruhu Sandian’dır.
 
 ###### Doğum tarihi
 
@@ -93,8 +93,8 @@ Bilinmiyor
 
 163 cm
 
-###### Koruyucu ruh
+###### Koruyucu Ruh
 
-Üç Nokta
+Sandian
 
 {{< character_gallery >}}

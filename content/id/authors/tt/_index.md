@@ -78,12 +78,12 @@ gallery:
     title: "Gaun putih"
 
   - path: "image/people/tongtong/threepoints.webp"
-    title: "Tiga Titik, roh penjaganya"
+    title: "Sandian, Roh Pelindungnya"
 ---
 
 Tak seorang pun tahu dari mana pelukis Tongtong berasal. Setiap kali muncul di dunia, ia tampil dengan identitas, watak, dan wajah yang berbeda, lalu meninggalkan lukisan yang penuh teka-teki. Tampaknya ada ikatan antara Tongtong dan Lucius Caelum. Setiap lukisannya selalu memberi Lucius Caelum ilham baru.
 
-Kucing putih mungil yang bertengger di kepala Tongtong adalah roh penjaganya, Tiga Titik.
+Kucing putih mungil yang bertengger di kepala Tongtong adalah Roh Pelindungnya, Sandian.
 
 ###### Tanggal lahir
 
@@ -93,8 +93,8 @@ Tidak diketahui
 
 163 cm
 
-###### Roh penjaga
+###### Roh Pelindung
 
-Tiga Titik
+Sandian
 
 {{< character_gallery >}}

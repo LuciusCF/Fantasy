@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Aiutante di campo della ministra dell’Interno"
+role: "Aiutante di campo della ministra degli Affari Interni"
 
 # Organizations/Affiliations
 organizations:
-- name: "Ministero centrale dell’Interno"
+- name: "Ministero centrale degli Affari Interni"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,17 +75,17 @@ avatar_path: "image/people/zhaohuaien/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhaohuaien/black-suit.webp"
-    title: "Uniforme del Ministero dell’Interno"
+    title: "Uniforme del Ministero degli Affari Interni"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "Alta uniforme dell’Esercito della Capitale imperiale"
+    title: "Alta uniforme dell’Esercito della Capitale"
 ---
 
-Huai’en Zhao è cresciuto accanto ad An Zhao e fin da bambino è stato preparato ad affiancarla. Oggi è l’aiutante di campo della ministra dell’Interno e il suo fidato braccio destro. La sua lealtà verso la signorina Zhao è assoluta. Per lei si getterebbe nel fuoco senza esitare.
+Huai’en Zhao è cresciuto accanto ad An Zhao e fin da bambino è stato preparato ad affiancarla. Oggi è l’aiutante di campo della ministra degli Affari Interni e il suo fidato braccio destro. La sua lealtà verso la Signorina Zhao è assoluta. Per lei si getterebbe nel fuoco senza esitare.
 
 ###### Data di nascita
 
-15 agosto dell’anno 989 dell’era di Lidow
+15 agosto dell’anno 989 dell’Era Lidow
 
 ###### Altezza
 

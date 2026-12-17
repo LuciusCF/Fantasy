@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Thành viên nhóm Mỹ Nam Xung Kích"
+role: "Thành viên Biệt đội Soái ca Tiến công"
 
 # Organizations/Affiliations
 organizations:
-- name: "Nhóm Mỹ Nam Xung Kích của Đại học Khoa học và Công nghệ Thượng Quốc"
+- name: "Biệt đội Soái ca Tiến công của Đại học Khoa học và Công nghệ Thượng Quốc (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Thành viên nhóm Mỹ Nam Xung Kích"
+bio: "Thành viên Biệt đội Soái ca Tiến công"
 
 
 #interests:
@@ -78,21 +78,21 @@ gallery:
     title: "Tạ Trạch"
 
   - path: "image/people/xieze/mona.webp"
-    title: "Mỹ Na"
+    title: "Mona"
 ---
 
-Tạ Trạch là thành viên nhóm Mỹ Nam Xung Kích của Đại học Khoa học và Công nghệ Thượng Quốc. Anh là sinh viên năm ba khoa Khoa học và Kỹ thuật Vật liệu, tính tình chân thành, dịu dàng.
+Tạ Trạch là thành viên Biệt đội Soái ca Tiến công của Đại học Khoa học và Công nghệ Thượng Quốc (USTC). Anh là sinh viên năm ba khoa Khoa học và Kỹ thuật Vật liệu, tính tình chân thành, dịu dàng.
 
 ###### Ngày sinh
 
-Ngày 7 tháng 11 năm 997 theo lịch Quang Ảnh
+Ngày 7 tháng 11 năm 997 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 
 178 cm
 
-###### Người máy đồng hành
+###### Cơ Giới Cơ
 
-Mỹ Na
+Mona
 
 {{< character_gallery >}}

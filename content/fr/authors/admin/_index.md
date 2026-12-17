@@ -10,7 +10,7 @@ weight: 30
 superuser: true
 
 # Role/position
-role: "Le Sage du Centre"
+role: "Divin Central"
 
 # Organizations/Affiliations
 organizations:
@@ -83,11 +83,11 @@ gallery:
     title: "Tenue céleste"
 ---
 
-Lucius Caelum est un jeune homme de la famille Caelum, originaire du Jiangnan. D’un calme à toute épreuve, il ne laisse paraître ni sa joie ni sa colère. Sa naissance reste entourée de mystère.
+Lucius Caelum est un jeune homme de la Famille Caelum, originaire du Jiangnan. D’un calme à toute épreuve, il ne laisse paraître ni sa joie ni sa colère. Sa naissance reste entourée de mystère.
 
 ###### Date de naissance
 
-18 février de l’an 990 de l’ère de Lidow
+18 février de l’an 990 de l’Ère Lidow
 
 ###### Taille
 

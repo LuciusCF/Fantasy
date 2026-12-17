@@ -18,7 +18,7 @@ gallery_groups:
 
   # image/home/sky-palace.webp (HTTP 404)
   - path: "image/home/sky-palace-five-supremes.webp"
-    title: "天の宮殿"
+    title: "天の宮殿の前の5絶"
 
 - title: "建築設定"
   items: []
@@ -39,4 +39,4 @@ gallery_groups:
   items: []
 ---
 
-『Caelum 5 Supremes』美術設定集
+『Caelum Fantasy』美術設定集

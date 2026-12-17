@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Professor da Universidade de Ciência e Tecnologia de Shina"
+role: "Professor da Universidade de Ciência e Tecnologia de Shina (USTC)"
 
 # Organizations/Affiliations
 organizations:
-- name: "Universidade de Ciência e Tecnologia de Shina"
+- name: "Universidade de Ciência e Tecnologia de Shina (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -87,11 +87,11 @@ gallery:
     title: "Figurinhas de reação 2"
 ---
 
-Weak começou a estudar com o mesmo mestre de Lucius Caelum algum tempo depois dele. Concluiu o doutorado em 1020 e passou a dar aulas na Universidade de Ciência e Tecnologia de Shina. Vive se gabando de que seus punhos de ferro são invencíveis e de que ninguém tem tanta força quanto ele. A turma o chama, de brincadeira, de “Professor Weak”.
+Weak começou a estudar com o mesmo mestre de Lucius Caelum algum tempo depois dele. Concluiu o doutorado em 1020 e passou a dar aulas na Universidade de Ciência e Tecnologia de Shina (USTC). Vive se gabando de que seus punhos de ferro são invencíveis e de que ninguém tem tanta força quanto ele. A turma o chama, de brincadeira, de “Prof. Weak Wet”.
 
 ###### Data de nascimento
 
-19 de janeiro do ano 992 da Era de Lidow
+19 de janeiro do ano 992 da Era Lidow
 
 ###### Altura
 

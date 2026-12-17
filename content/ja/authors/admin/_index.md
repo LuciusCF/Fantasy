@@ -14,7 +14,7 @@ role: "中神通"
 
 # Organizations/Affiliations
 organizations:
-  - name: "天一族"
+  - name: "天之家族"
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
@@ -83,7 +83,7 @@ gallery:
     title: "天空の装い"
 ---
 
-天光は江南地方の天一族の御曹司。沈着冷静で、喜怒を顔に出さない。その出生には謎が多い。
+天光は江南地方の天之家族の御曹司。沈着冷静で、喜怒を顔に出さない。その出生には謎が多い。
 
 ###### 生年月日
 

@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "The Pure One of the West"
+role: "Western Purity"
 
 # Organizations/Affiliations
 organizations:
@@ -80,7 +80,7 @@ gallery:
     title: "Traditional dress"
 ---
 
-Nayi is the only daughter of Nakar Khan, chief of the Xi people, and a close friend of Lucius Caelum. Her mastery of music has long earned her the title “Goddess of Music on Earth.”
+Nayi is the only daughter of Nakar Khan, chieftain of the Western People, and a close friend of Lucius Caelum. Her mastery of music has long earned her the title “Goddess of Music on Earth.”
 
 ###### Date of birth
 

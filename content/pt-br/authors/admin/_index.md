@@ -10,7 +10,7 @@ weight: 30
 superuser: true
 
 # Role/position
-role: "O Sábio do Centro"
+role: "Divino Central"
 
 # Organizations/Affiliations
 organizations:
@@ -83,11 +83,11 @@ gallery:
     title: "Traje celeste"
 ---
 
-Lucius Caelum é um jovem da família Caelum, da região de Jiangnan. Sereno e senhor de si, raramente deixa transparecer alegria ou raiva. As circunstâncias de seu nascimento são um mistério.
+Lucius Caelum é um jovem da Família Caelum, da região de Jiangnan. Sereno e senhor de si, raramente deixa transparecer alegria ou raiva. As circunstâncias de seu nascimento são um mistério.
 
 ###### Data de nascimento
 
-18 de fevereiro do ano 990 da Era de Lidow
+18 de fevereiro do ano 990 da Era Lidow
 
 ###### Altura
 

@@ -6,16 +6,16 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "上海王家の長男"
+role: "滬上王家の大公子"
 
 # Organizations/Affiliations
 organizations:
-- name: "上海王家"
+- name: "滬上王家"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "上海王家の長男"
+bio: "滬上王家の大公子"
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "スリーピーススーツ"
 ---
 
-王心正は上国屈指の富豪である上海王家の当主で、王心潔の兄。端正な顔立ちと上品な物腰の持ち主だが、ひとたび事を起こせば、その苛烈な手腕で部下を震え上がらせる。
+王心正は上国屈指の富豪である滬上王家の当主で、王心潔の兄。端正な顔立ちと上品な物腰の持ち主だが、ひとたび事を起こせば、その苛烈な手腕で部下を震え上がらせる。
 
 ###### 生年月日
 

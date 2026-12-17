@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Bạn thân của Lucius Caelum."
+bio: "Bạn thân của Thiên Quang."
 
 
 #interests:
@@ -80,11 +80,11 @@ gallery:
     title: "Trang phục dân tộc"
 ---
 
-Na Y là con gái duy nhất của Na Khả Nhĩ Hãn, tộc trưởng Tây tộc, và là bạn thân của Lucius Caelum. Tinh thông âm nhạc, cô từ lâu đã được người đời tôn là “Nhạc thần chốn nhân gian”.
+Na Y là con gái duy nhất của Nakar Hãn, Tộc trưởng Tây tộc, và là bạn thân của Thiên Quang. Tinh thông âm nhạc, cô từ lâu đã được người đời tôn là “Nhân Gian Nhạc Thần”.
 
 ###### Ngày sinh
 
-Ngày 27 tháng 2 năm 996 theo lịch Quang Ảnh
+Ngày 27 tháng 2 năm 996 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

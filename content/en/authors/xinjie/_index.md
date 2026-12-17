@@ -6,11 +6,11 @@ weight: 50
 superuser: false
 
 # Role/position
-role: "The Demon of the East"
+role: "Eastern Demon"
 
 # Organizations/Affiliations
 organizations:
-- name: "Wang Clan of Shanghai"
+- name: "Wang Family of Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -86,7 +86,7 @@ gallery:
     title: "Sniper outfit"
 ---
 
-Xinjie Wang is the youngest daughter of the Wang clan of Shanghai, one of Shina’s wealthiest families. Clever and mischievous, she walks the line between good and evil. Beneath her wide-eyed innocence lies a deeply calculating mind.
+Xinjie Wang is the youngest daughter of the Wang Family of Shanghai, one of Shina’s wealthiest families. Clever and mischievous, she walks the line between good and evil. Beneath her wide-eyed innocence lies a deeply calculating mind.
 
 ###### Date of birth
 

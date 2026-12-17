@@ -70,6 +70,6 @@ user_groups:
 - southport
 ---
 
-Vương Tiểu Ảnh là một cô gái bình dân ở Đặc khu hành chính Nam Cảng. Ngay trong lần đầu gặp mặt, cô đã ra tay giúp đỡ Lucius Caelum.
+Vương Tiểu Ảnh là một cô gái bình dân ở Đặc khu hành chính Nam Cảng. Ngay trong lần đầu gặp mặt, cô đã ra tay giúp đỡ Thiên Quang.
 
 {{< character_gallery >}}

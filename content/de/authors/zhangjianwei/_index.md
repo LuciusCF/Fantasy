@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "General von Shina und Oberbefehlshaber des nördlichen Militärbezirks"
+role: "General von Shina und Oberbefehlshaber des Militärbezirks Nord"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Oberbefehlshaber des nördlichen Militärbezirks von Shina."
+bio: "Oberbefehlshaber des Militärbezirks Nord von Shina."
 
 
 #interests:

@@ -10,7 +10,7 @@ role: "Çiçekçide yarı zamanlı çalışan genç kız"
 
 # Organizations/Affiliations
 organizations:
-- name: "Southport Özel İdari Bölgesi"
+- name: "Güney Kong Özel İdari Bölgesi"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -70,6 +70,6 @@ user_groups:
 - southport
 ---
 
-Xiaoying Wang, Southport Özel İdari Bölgesi’nde yaşayan, halktan bir genç kızdır. Lucius Caelum ile daha ilk karşılaşmalarında ona yardım etmiştir.
+Xiaoying Wang, Güney Kong Özel İdari Bölgesi’nde yaşayan, halktan bir genç kızdır. Lucius Caelum ile daha ilk karşılaşmalarında ona yardım etmiştir.
 
 {{< character_gallery >}}

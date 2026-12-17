@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Membro dei Belli all’Assalto"
+role: "Membro de L’Attacco dei Belli"
 
 # Organizations/Affiliations
 organizations:
-- name: "I Belli all’Assalto dell’Università di Scienza e Tecnologia di Shina"
+- name: "L’Attacco dei Belli dell’Università della Scienza e della Tecnologia di Sina (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Membro dei Belli all’Assalto"
+bio: "Membro de L’Attacco dei Belli"
 
 
 #interests:
@@ -81,17 +81,17 @@ gallery:
     title: "Mona"
 ---
 
-Ze Xie fa parte dei Belli all’Assalto dell’Università di Scienza e Tecnologia di Shina. Frequenta il terzo anno di Scienza e ingegneria dei materiali ed è un ragazzo sincero e gentile.
+Ze Xie fa parte de L’Attacco dei Belli dell’Università della Scienza e della Tecnologia di Sina (USTC). Frequenta il terzo anno di Scienza e ingegneria dei materiali ed è un ragazzo sincero e gentile.
 
 ###### Data di nascita
 
-7 novembre dell’anno 997 dell’era di Lidow
+7 novembre dell’anno 997 dell’Era Lidow
 
 ###### Altezza
 
 178 cm
 
-###### Compagna androide
+###### Fanciulla meccanica
 
 Mona
 

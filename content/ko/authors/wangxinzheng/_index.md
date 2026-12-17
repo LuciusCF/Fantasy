@@ -6,16 +6,16 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "상하이 왕씨 가문의 장남"
+role: "호상 왕가의 대공자"
 
 # Organizations/Affiliations
 organizations:
-- name: "상하이 왕씨 가문"
+- name: "호상 왕가"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "상하이 왕씨 가문의 장남"
+bio: "호상 왕가의 대공자"
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "스리피스 정장"
 ---
 
-왕심정은 상국의 손꼽히는 부호인 상하이 왕씨 가문의 가주이자 왕심결의 오빠다. 겉보기에는 잘생기고 온화한 귀공자지만, 일단 행동에 나서면 그 가차 없는 수완에 부하들마저 벌벌 떤다.
+왕심정은 상국의 손꼽히는 부호인 호상 왕가의 가주이자 왕심결의 오빠다. 겉보기에는 잘생기고 온화한 귀공자지만, 일단 행동에 나서면 그 가차 없는 수완에 부하들마저 벌벌 떤다.
 
 ###### 생년월일
 

@@ -18,7 +18,7 @@ gallery_groups:
 
   # image/home/sky-palace.webp (HTTP 404)
   - path: "image/home/sky-palace-five-supremes.webp"
-    title: "Gök Sarayı"
+    title: "Gök Sarayı Önündeki 5 Yüce"
 
 - title: "Mimari tasarımlar"
   items: []
@@ -27,7 +27,7 @@ gallery_groups:
   items: 
 
   - path: "image/gallery/weapon/heart-sword.png"
-    title: "Kalbin Kılıcı"
+    title: "Yürek Kılıcı"
 
 - title: "Teknoloji tasarımları"
   items: []
@@ -39,4 +39,4 @@ gallery_groups:
   items: []
 ---
 
-*Caelum 5 Supremes* tasarım albümü
+*Caelum Fantasy* tasarım albümü

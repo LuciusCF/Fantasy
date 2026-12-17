@@ -6,11 +6,11 @@ weight: 40
 superuser: false
 
 # Role/position
-role: "Die Stolze des Nordens"
+role: "Stolz des Nordens"
 
 # Organizations/Affiliations
 organizations:
-- name: "Zentrales Innenministerium"
+- name: "Zentrales Ministerium für Innere Angelegenheiten"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -83,7 +83,7 @@ gallery:
     title: "Himmelsgewand"
 ---
 
-An Zhao ist die einzige Tochter in der fünften Generation der Familie Zhao und leitet das Zentrale Innenministerium. Ihr Stolz ist beispiellos. Die meisten Menschen würdigt sie kaum eines Blickes. Ihr Ehrgeiz treibt sie an, in allem die Beste zu sein. In Lucius Caelum sieht sie ihren lebenslangen Rivalen.
+An Zhao ist die einzige Tochter in der fünften Generation der Familie Zhao und leitet das Zentrale Ministerium für Innere Angelegenheiten. Ihr Stolz ist beispiellos. Die meisten Menschen würdigt sie kaum eines Blickes. Ihr Ehrgeiz treibt sie an, in allem die Beste zu sein. In Lucius Caelum sieht sie ihren lebenslangen Rivalen.
 
 ###### Geburtsdatum
 

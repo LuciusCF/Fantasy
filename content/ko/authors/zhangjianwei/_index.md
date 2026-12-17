@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "상국 상장 겸 북방군구 총사령관"
+role: "상국 대장 겸 북방군구 총사령관"
 
 # Organizations/Affiliations
 organizations:
@@ -78,7 +78,7 @@ gallery:
     title: "북방군 예복"
 ---
 
-장검위 상장은 북방군구 총사령관이다. 동남군구의 임호와는 학창 시절 동창이자 오랜 전우 사이다.
+장검위 대장은 북방군구 총사령관이다. 동남군구의 임호와는 학창 시절 동창이자 오랜 전우 사이다.
 
 ###### 생년월일
 

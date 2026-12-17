@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Dosen Universitas Sains dan Teknologi Shina"
+role: "Dosen Universitas Sains dan Teknologi Sina (USTC)"
 
 # Organizations/Affiliations
 organizations:
-- name: "Universitas Sains dan Teknologi Shina"
+- name: "Universitas Sains dan Teknologi Sina (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -87,7 +87,7 @@ gallery:
     title: "Stiker ekspresi 2"
 ---
 
-Weak adalah adik seperguruan Lucius Caelum. Ia meraih gelar doktor pada tahun 1020, kemudian menjadi dosen di Universitas Sains dan Teknologi Shina. Ia kerap membual bahwa tinju besinya tak terkalahkan dan kekuatannya tak tertandingi. Orang-orang di sekitarnya menjulukinya “Pak Dosen Weak” untuk menggodanya.
+Weak adalah adik seperguruan Lucius Caelum. Ia meraih gelar doktor pada tahun 1020, kemudian menjadi dosen di Universitas Sains dan Teknologi Sina (USTC). Ia kerap membual bahwa tinju besinya tak terkalahkan dan kekuatannya tak tertandingi. Orang-orang di sekitarnya menjulukinya “Prof. Weak Wet” untuk menggodanya.
 
 ###### Tanggal lahir
 

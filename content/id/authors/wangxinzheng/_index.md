@@ -6,16 +6,16 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Putra sulung klan Wang dari Shanghai"
+role: "Tuan Muda Pertama Keluarga Wang Shanghai"
 
 # Organizations/Affiliations
 organizations:
-- name: "Klan Wang dari Shanghai"
+- name: "Keluarga Wang Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "Putra sulung klan Wang dari Shanghai"
+bio: "Tuan Muda Pertama Keluarga Wang Shanghai"
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "Setelan jas tiga potong"
 ---
 
-Xinzheng Wang adalah kepala klan Wang dari Shanghai, salah satu keluarga terkaya di Shina. Ia kakak laki-laki Xinjie Wang. Di balik wajah tampan dan sikapnya yang santun, ia bisa bertindak begitu keras dan tegas hingga membuat bawahannya gentar.
+Xinzheng Wang adalah kepala Keluarga Wang Shanghai, salah satu keluarga terkaya di Sina. Ia kakak laki-laki Xinjie Wang. Di balik wajah tampan dan sikapnya yang santun, ia bisa bertindak begitu keras dan tegas hingga membuat bawahannya gentar.
 
 ###### Tanggal lahir
 

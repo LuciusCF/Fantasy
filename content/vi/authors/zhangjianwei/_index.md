@@ -6,15 +6,15 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Thượng tướng Thượng Quốc, Tổng tư lệnh Quân khu Bắc Phương"
+role: "Thượng tướng Thượng Quốc, Tổng tư lệnh Quân khu Phương Bắc"
 
 # Organizations/Affiliations
 organizations:
-- name: "Quân khu Bắc Phương"
+- name: "Quân khu Phương Bắc"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Tổng tư lệnh Quân khu Bắc Phương của Thượng Quốc."
+bio: "Tổng tư lệnh Quân khu Phương Bắc của Thượng Quốc."
 
 
 #interests:
@@ -75,14 +75,14 @@ avatar_path: "image/people/zhangjianwei/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhangjianwei/military-suit.webp"
-    title: "Lễ phục Quân Bắc Phương"
+    title: "Lễ phục Quân Phương Bắc"
 ---
 
-Thượng tướng Trương Kiếm Vĩ là Tổng tư lệnh Quân khu Bắc Phương. Ông và Lâm Hổ của Quân khu Đông Nam vừa là bạn học cũ, vừa là chiến hữu lâu năm.
+Thượng tướng Trương Kiếm Vĩ là Tổng tư lệnh Quân khu Phương Bắc. Ông và Lâm Hổ của Quân khu Đông Nam vừa là bạn học cũ, vừa là chiến hữu lâu năm.
 
 ###### Ngày sinh
 
-Ngày 21 tháng 1 năm 968 theo lịch Quang Ảnh
+Ngày 21 tháng 1 năm 968 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

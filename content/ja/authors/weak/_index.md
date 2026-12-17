@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "上国科学技術大学の教員"
+role: "上国科学技術大学（USTC）の教員"
 
 # Organizations/Affiliations
 organizations:
-- name: "上国科学技術大学"
+- name: "上国科学技術大学（USTC）"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -87,7 +87,7 @@ gallery:
     title: "スタンプ集 2"
 ---
 
-魏克は天光の弟弟子。1020年に博士号を取得し、のちに上国科学技術大学の教員となった。「我が鉄拳は無敵、剛腕に並ぶ者なし」が口癖。周囲からは「魏老師」をもじって「魏老湿」と呼ばれている。
+魏克は天光の弟弟子。1020年に博士号を取得し、のちに上国科学技術大学（USTC）の教員となった。「我が鉄拳は無敵、剛腕に並ぶ者なし」が口癖。周囲からは「魏老師」をもじって「魏老湿」と呼ばれている。
 
 ###### 生年月日
 

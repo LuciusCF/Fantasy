@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Membre des Séducteurs à l’assaut"
+role: "Membre de L’Attaque des Beaux Gosses"
 
 # Organizations/Affiliations
 organizations:
-- name: "Groupe « Les Séducteurs à l’assaut » de l’Université des sciences et technologies de Shina"
+- name: "L’Attaque des Beaux Gosses de l’Université des sciences et technologies de Shine (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Membre des Séducteurs à l’assaut"
+bio: "Membre de L’Attaque des Beaux Gosses"
 
 
 #interests:
@@ -81,17 +81,17 @@ gallery:
     title: "Mona"
 ---
 
-Ze Xie appartient au groupe « Les Séducteurs à l’assaut » de l’Université des sciences et technologies de Shina. Étudiant en troisième année de science et génie des matériaux, il se distingue par sa douceur et sa sincérité.
+Ze Xie est membre de L’Attaque des Beaux Gosses de l’Université des sciences et technologies de Shine (USTC). Étudiant en troisième année de science et génie des matériaux, il se distingue par sa douceur et sa sincérité.
 
 ###### Date de naissance
 
-7 novembre de l’an 997 de l’ère de Lidow
+7 novembre de l’an 997 de l’Ère Lidow
 
 ###### Taille
 
 178 cm
 
-###### Compagne androïde
+###### Demoiselle mécanique
 
 Mona
 

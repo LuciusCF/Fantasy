@@ -1,16 +1,16 @@
 ---
 # Display name
-title: "Qing Xia"
+title: "Qing Estate"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Cameriera scelta in rosso"
+role: "Domestica d’élite in rosso"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clan Wang di Shanghai"
+- name: "Famiglia Wang di Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,14 +75,14 @@ avatar_path: "image/people/xiaqing/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xiaqing/maid-suit.webp"
-    title: "Divisa rossa delle cameriere scelte"
+    title: "Divisa delle domestiche d’élite in rosso"
 ---
 
-Qing Xia è una delle quattro cameriere scelte del clan Wang di Shanghai. Rigorosa e meticolosa, non trascura il minimo dettaglio.
+Qing Estate è una delle quattro domestiche d’élite della Famiglia Wang di Shanghai. Rigorosa e meticolosa, non trascura il minimo dettaglio.
 
 ###### Data di nascita
 
-6 marzo dell’anno 998 dell’era di Lidow
+6 marzo dell’anno 998 dell’Era Lidow
 
 ###### Altezza
 

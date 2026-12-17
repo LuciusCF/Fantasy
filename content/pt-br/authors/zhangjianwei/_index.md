@@ -6,15 +6,15 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "General de Shina e comandante-chefe da Região Militar do Norte"
+role: "General de Shina e Comandante-em-Chefe da Região Militar Norte"
 
 # Organizations/Affiliations
 organizations:
-- name: "Região Militar do Norte"
+- name: "Região Militar Norte"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Comandante-chefe da Região Militar do Norte de Shina."
+bio: "Comandante-em-Chefe da Região Militar Norte de Shina."
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Uniforme de gala do Exército do Norte"
 ---
 
-O general Jianwei Zhang é o comandante-chefe da Região Militar do Norte. Ele e Hu Lin, da Região Militar do Sudeste, foram colegas de turma e são companheiros de armas de longa data.
+O general Jianwei Zhang é o Comandante-em-Chefe da Região Militar Norte. Ele e Hu Lin, da Região Militar Sudeste, foram colegas de turma e são companheiros de armas de longa data.
 
 ###### Data de nascimento
 
-21 de janeiro do ano 968 da Era de Lidow
+21 de janeiro do ano 968 da Era Lidow
 
 ###### Altura
 

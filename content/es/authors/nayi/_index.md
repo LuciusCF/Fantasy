@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "La Pura del Oeste"
+role: "Pureza del Oeste"
 
 # Organizations/Affiliations
 organizations:
-- name: "Metrópolis del Oeste"
+- name: "Metrópoli del Oeste"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -80,11 +80,11 @@ gallery:
     title: "Traje tradicional"
 ---
 
-Nayi es la única hija de Nakar Kan, jefe del pueblo xi, y una amiga íntima de Lucius Caelum. Su virtuosismo musical le ha valido desde hace tiempo el título de «Diosa de la Música en la Tierra».
+Nayi es la única hija de Nakar Khan, jefe tribal del Pueblo del Oeste, y una amiga íntima de Lucius Caelum. Su virtuosismo musical le ha valido desde hace tiempo el título de «Diosa terrenal de la música».
 
 ###### Fecha de nacimiento
 
-27 de febrero del año 996 de la era de Lidow
+27 de febrero del año 996 de la Era Lidow
 
 ###### Estatura
 

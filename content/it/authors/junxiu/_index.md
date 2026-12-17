@@ -69,11 +69,11 @@ user_groups:
 - xijing
 ---
 
-Dopo aver vagato fino alle terre occidentali, Junxiu è stata salvata da Lucius Caelum sul luogo di un attentato terroristico nella Metropoli dell’Occidente. In seguito Nayi l’ha accolta nella propria dimora, dove la ragazza è diventata una delle sue domestiche.
+Dopo aver vagato fino alle terre occidentali, Junxiu è stata salvata da Lucius Caelum sul luogo di un attentato terroristico nella Metropoli dell’Ovest. In seguito Nayi l’ha accolta nella propria dimora, dove la ragazza è diventata una delle sue domestiche.
 
 ###### Data di nascita
 
-13 maggio dell’anno 1001 dell’era di Lidow
+13 maggio dell’anno 1001 dell’Era Lidow
 
 ###### Altezza
 

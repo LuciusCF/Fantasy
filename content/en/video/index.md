@@ -30,7 +30,7 @@ video_groups:
 
   - provider: youtube
     id: "mzI0zVg93Q4"
-    title: "Caelum Fantasy — Trailer for the Wang Clan of Shanghai Arc"
+    title: "Caelum Fantasy — Trailer for the Wang Family of Shanghai Arc"
     description: ""
 
 - title: "Character music videos"

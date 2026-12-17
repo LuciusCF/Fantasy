@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Adjutant der Innenministerin"
+role: "Adjutant der Ministerin für Innere Angelegenheiten"
 
 # Organizations/Affiliations
 organizations:
-- name: "Zentrales Innenministerium"
+- name: "Zentrales Ministerium für Innere Angelegenheiten"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,13 +75,13 @@ avatar_path: "image/people/zhaohuaien/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhaohuaien/black-suit.webp"
-    title: "Uniform des Innenministeriums"
+    title: "Uniform des Ministeriums für Innere Angelegenheiten"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "Paradeuniform der Armee der Kaiserlichen Hauptstadt"
+    title: "Paradeuniform der Hauptstadtarmee"
 ---
 
-Huai’en Zhao wuchs mit An Zhao auf und wurde von klein auf darauf vorbereitet, ihr zur Seite zu stehen. Heute ist er Adjutant der Innenministerin und ihre verlässliche rechte Hand. Er ist seiner jungen Herrin Zhao so treu ergeben, dass er jederzeit für sie durchs Feuer gehen würde.
+Huai’en Zhao wuchs mit An Zhao auf und wurde von klein auf darauf vorbereitet, ihr zur Seite zu stehen. Heute ist er Adjutant der Ministerin für Innere Angelegenheiten und ihre verlässliche rechte Hand. Er ist seinem Fräulein Zhao so treu ergeben, dass er jederzeit für sie durchs Feuer gehen würde.
 
 ###### Geburtsdatum
 

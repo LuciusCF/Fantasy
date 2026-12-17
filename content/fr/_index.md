@@ -21,7 +21,7 @@ sections:
 
         - provider: youtube
           id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — Bande-annonce de l’arc du clan Wang de Shanghai"
+          title: "Caelum Fantasy — Bande-annonce de l’arc de la Famille Wang de Shanghai"
 
         - provider: youtube
           id: "iH41ikZM4A0"

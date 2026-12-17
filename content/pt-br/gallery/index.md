@@ -18,7 +18,7 @@ gallery_groups:
 
   # image/home/sky-palace.webp (HTTP 404)
   - path: "image/home/sky-palace-five-supremes.webp"
-    title: "Palácio Celeste"
+    title: "Os 5 Supremos diante do Palácio Celeste"
 
 - title: "Arquitetura"
   items: []
@@ -39,4 +39,4 @@ gallery_groups:
   items: []
 ---
 
-Livro de arte de *Caelum 5 Supremes*
+Livro de arte de *Caelum Fantasy*

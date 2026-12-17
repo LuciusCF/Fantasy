@@ -6,16 +6,16 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Primogenito del clan Wang di Shanghai"
+role: "Primo Giovane Maestro della Famiglia Wang di Shanghai"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clan Wang di Shanghai"
+- name: "Famiglia Wang di Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "Primogenito del clan Wang di Shanghai"
+bio: "Primo Giovane Maestro della Famiglia Wang di Shanghai"
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Completo a tre pezzi"
 ---
 
-Xinzheng Wang è a capo del clan Wang di Shanghai, una delle famiglie più ricche di Shina, ed è il fratello maggiore di Xinjie Wang. Dietro il volto affascinante e i modi raffinati nasconde un pugno di ferro che fa tremare i suoi sottoposti.
+Xinzheng Wang è a capo della Famiglia Wang di Shanghai, una delle famiglie più ricche di Sina, ed è il fratello maggiore di Xinjie Wang. Dietro il volto affascinante e i modi raffinati nasconde un pugno di ferro che fa tremare i suoi sottoposti.
 
 ###### Data di nascita
 
-6 maggio dell’anno 985 dell’era di Lidow
+6 maggio dell’anno 985 dell’Era Lidow
 
 ###### Altezza
 

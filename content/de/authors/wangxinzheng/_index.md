@@ -6,16 +6,16 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Ältester Sohn des Wang-Clans von Shanghai"
+role: "Erster Junger Meister der Familie Wang von Shanghai"
 
 # Organizations/Affiliations
 organizations:
-- name: "Wang-Clan von Shanghai"
+- name: "Familie Wang von Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "Ältester Sohn des Wang-Clans von Shanghai"
+bio: "Erster Junger Meister der Familie Wang von Shanghai"
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "Dreiteiliger Anzug"
 ---
 
-Xinzheng Wang ist das Oberhaupt des Wang-Clans von Shanghai, einer der reichsten Familien Shinas, und der ältere Bruder von Xinjie Wang. Hinter seinem guten Aussehen und seinen feinen Manieren verbirgt sich eine Entschlossenheit, die seine Untergebenen das Fürchten lehrt.
+Xinzheng Wang ist das Oberhaupt der Familie Wang von Shanghai, einer der reichsten Familien Shinas, und der ältere Bruder von Xinjie Wang. Hinter seinem guten Aussehen und seinen feinen Manieren verbirgt sich eine Entschlossenheit, die seine Untergebenen das Fürchten lehrt.
 
 ###### Geburtsdatum
 

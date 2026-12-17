@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Shina generali ve Güneydoğu Askerî Bölgesi Başkomutanı"
+role: "Şin orgenerali ve Güneydoğu Askerî Bölgesi Başkomutanı"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Shina’nın Güneydoğu Askerî Bölgesi Başkomutanı."
+bio: "Şin’in Güneydoğu Askerî Bölgesi Başkomutanı."
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "Güneydoğu Ordusu tören üniforması"
 ---
 
-General Hu Lin, Güneydoğu Askerî Bölgesi’ndeki tüm birliklere komuta eder. Bölgede büyük nüfuz sahibi olan bu komutan aynı zamanda Ying Yun’un babasıdır.
+Orgeneral Hu Lin, Güneydoğu Askerî Bölgesi’ndeki tüm birliklere komuta eder. Bölgede büyük nüfuz sahibi olan bu komutan aynı zamanda Ying Yun’un babasıdır.
 
 ###### Doğum tarihi
 

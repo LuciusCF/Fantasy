@@ -30,7 +30,7 @@ video_groups:
 
   - provider: youtube
     id: "mzI0zVg93Q4"
-    title: "『Caelum Fantasy』「上海王家編」PV"
+    title: "『Caelum Fantasy』「滬上王家編」PV"
     description: ""
 
 - title: "キャラクターMV"

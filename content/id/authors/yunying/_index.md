@@ -10,7 +10,7 @@ role: "Kapten Regu Elang, pasukan khusus Angkatan Darat Tenggara"
 
 # Organizations/Affiliations
 organizations:
-- name: "Wilayah Militer Tenggara"
+- name: "Komando Militer Tenggara"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -81,7 +81,7 @@ gallery:
     title: "Pakaian sipil"
 ---
 
-Ying Yun adalah kapten di Regu Elang, bagian dari pasukan khusus Wilayah Militer Tenggara Shina. Atas perintah panglima Angkatan Darat Tenggara, ia pergi ke Metropolis Barat untuk menyelidiki hilangnya sebuah hulu ledak. Penyelidikan itu menyeretnya ke dalam persekongkolan yang menggemparkan.
+Ying Yun adalah kapten di Regu Elang, bagian dari pasukan khusus Komando Militer Tenggara Sina. Atas perintah panglima Angkatan Darat Tenggara, ia pergi ke Metropolis Barat untuk menyelidiki hilangnya sebuah hulu ledak. Penyelidikan itu menyeretnya ke dalam persekongkolan yang menggemparkan.
 
 ###### Tanggal lahir
 

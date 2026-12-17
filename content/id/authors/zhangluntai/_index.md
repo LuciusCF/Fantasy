@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Mayor di Wilayah Militer Utara"
+role: "Mayor di Komando Militer Utara"
 
 # Organizations/Affiliations
 organizations:
-- name: "Wilayah Militer Utara"
+- name: "Komando Militer Utara"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Mayor di Wilayah Militer Utara"
+bio: "Mayor di Komando Militer Utara"
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "Seragam kebesaran Angkatan Darat Utara"
 ---
 
-Luntai Zhang adalah putra tunggal Jianwei Zhang, panglima Wilayah Militer Utara, sekaligus kakak seperguruan Ying Yun. Di usia muda ia sudah berpangkat mayor di Angkatan Darat Utara. Semua rekan di kesatuannya menganggapnya bintang masa depan.
+Luntai Zhang adalah putra tunggal Jianwei Zhang, Panglima Tertinggi Komando Militer Utara, sekaligus kakak seperguruan Ying Yun. Di usia muda ia sudah berpangkat mayor di Angkatan Darat Utara. Semua rekan di kesatuannya menganggapnya bintang masa depan.
 
 ###### Tanggal lahir
 

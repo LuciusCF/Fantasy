@@ -10,7 +10,7 @@ role: "Đông Ma"
 
 # Organizations/Affiliations
 organizations:
-- name: "Vương gia Thượng Hải"
+- name: "Vương Gia Hỗ Thượng"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -86,11 +86,11 @@ gallery:
     title: "Trang phục xạ thủ bắn tỉa"
 ---
 
-Vương Tâm Khiết là cô con gái út của Vương gia Thượng Hải, một trong những gia tộc giàu có nhất Thượng Quốc. Cô tinh quái, lém lỉnh, vừa chính vừa tà. Đằng sau vẻ ngoài ngây thơ, hồn nhiên là một tâm cơ sâu khó lường.
+Vương Tâm Khiết là cô con gái út của Vương Gia Hỗ Thượng, một trong những gia tộc giàu có nhất Thượng Quốc. Cô tinh quái, lém lỉnh, vừa chính vừa tà. Đằng sau vẻ ngoài ngây thơ, hồn nhiên là một tâm cơ sâu khó lường.
 
 ###### Ngày sinh
 
-Ngày 14 tháng 7 năm 1000 theo lịch Quang Ảnh
+Ngày 14 tháng 7 năm 1000 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

@@ -30,7 +30,7 @@ video_groups:
 
   - provider: youtube
     id: "mzI0zVg93Q4"
-    title: "《Caelum Fantasy》 ‘상하이 왕씨 가문 편’ 예고편"
+    title: "《Caelum Fantasy》 ‘호상 왕가 편’ 예고편"
     description: ""
 
 - title: "캐릭터 뮤직비디오"

@@ -6,16 +6,16 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Eldest son of the Wang clan of Shanghai"
+role: "Eldest Young Master of the Wang Family of Shanghai"
 
 # Organizations/Affiliations
 organizations:
-- name: "Wang Clan of Shanghai"
+- name: "Wang Family of Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "Eldest son of the Wang clan of Shanghai"
+bio: "Eldest Young Master of the Wang Family of Shanghai"
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "Three-piece suit"
 ---
 
-Xinzheng Wang heads the Wang clan of Shanghai, one of Shina’s wealthiest families. He is Xinjie Wang’s older brother. For all his good looks and refined manners, his ruthless methods strike fear into his subordinates.
+Xinzheng Wang heads the Wang Family of Shanghai, one of Shina’s wealthiest families. He is Xinjie Wang’s older brother. For all his good looks and refined manners, his ruthless methods strike fear into his subordinates.
 
 ###### Date of birth
 

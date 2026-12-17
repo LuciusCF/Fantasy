@@ -18,7 +18,7 @@ gallery_groups:
 
   # image/home/sky-palace.webp (HTTP 404)
   - path: "image/home/sky-palace-five-supremes.webp"
-    title: "Istana Langit"
+    title: "5 Pendekar Agung di Depan Istana Langit"
 
 - title: "Desain arsitektur"
   items: []
@@ -39,4 +39,4 @@ gallery_groups:
   items: []
 ---
 
-Kumpulan seni konsep *Caelum 5 Supremes*
+Kumpulan seni konsep *Caelum Fantasy*

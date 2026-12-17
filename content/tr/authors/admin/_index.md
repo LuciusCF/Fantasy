@@ -10,7 +10,7 @@ weight: 30
 superuser: true
 
 # Role/position
-role: "Merkezin Bilgesi"
+role: "Merkezin Tanrısalı"
 
 # Organizations/Affiliations
 organizations:
@@ -83,7 +83,7 @@ gallery:
     title: "Gökyüzü kıyafeti"
 ---
 
-Lucius Caelum, Jiangnan bölgesindeki Caelum ailesinin genç oğludur. Sakin ve soğukkanlıdır, ne sevincini ne de öfkesini belli eder. Doğumunun ardındaki sır hâlâ çözülememiştir.
+Lucius Caelum, Jiangnan bölgesindeki Caelum Ailesi’nin genç oğludur. Sakin ve soğukkanlıdır, ne sevincini ne de öfkesini belli eder. Doğumunun ardındaki sır hâlâ çözülememiştir.
 
 ###### Doğum tarihi
 

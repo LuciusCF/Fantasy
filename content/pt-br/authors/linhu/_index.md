@@ -6,15 +6,15 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "General de Shina e comandante-chefe da Região Militar do Sudeste"
+role: "General de Shina e Comandante-em-Chefe da Região Militar Sudeste"
 
 # Organizations/Affiliations
 organizations:
-- name: "Região Militar do Sudeste"
+- name: "Região Militar Sudeste"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Comandante-chefe da Região Militar do Sudeste de Shina."
+bio: "Comandante-em-Chefe da Região Militar Sudeste de Shina."
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Uniforme de gala do Exército do Sudeste"
 ---
 
-O general Hu Lin comanda todas as tropas da Região Militar do Sudeste e exerce grande poder na região. Ele também é o pai de Ying Yun.
+O general Hu Lin comanda todas as tropas da Região Militar Sudeste e exerce grande poder na região. Ele também é o pai de Ying Yun.
 
 ###### Data de nascimento
 
-29 de abril do ano 968 da Era de Lidow
+29 de abril do ano 968 da Era Lidow
 
 ###### Altura
 

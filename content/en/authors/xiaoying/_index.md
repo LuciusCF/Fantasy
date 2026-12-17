@@ -10,7 +10,7 @@ role: "A girl who works part-time at a flower shop"
 
 # Organizations/Affiliations
 organizations:
-- name: "Southport Special Administrative Region"
+- name: "South Kong Special Administrative Region"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -70,6 +70,6 @@ user_groups:
 - southport
 ---
 
-Xiaoying Wang is an ordinary girl from the Southport Special Administrative Region. She came to Lucius Caelum’s aid the very first time they met.
+Xiaoying Wang is an ordinary girl from the South Kong Special Administrative Region. She came to Lucius Caelum’s aid the very first time they met.
 
 {{< character_gallery >}}

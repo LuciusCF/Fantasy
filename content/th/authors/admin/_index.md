@@ -10,11 +10,11 @@ weight: 30
 superuser: true
 
 # Role/position
-role: "ยอดผู้วิเศษแห่งภาคกลาง"
+role: "เทพมัชฌิม"
 
 # Organizations/Affiliations
 organizations:
-  - name: "ตระกูลเทียน"
+  - name: "ตระกูลเทียน (ตระกูลแห่งสวรรค์)"
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
@@ -87,7 +87,7 @@ gallery:
 
 ###### วันเกิด
 
-18 กุมภาพันธ์ ปีที่ 990 แห่งศักราชลิโดว์
+18 กุมภาพันธ์ ปีที่ 990 แห่งศักราชแสงเงา
 
 ###### ส่วนสูง
 

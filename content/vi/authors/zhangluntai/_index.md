@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Thiếu tá Quân khu Bắc Phương"
+role: "Thiếu tá Quân khu Phương Bắc"
 
 # Organizations/Affiliations
 organizations:
-- name: "Quân khu Bắc Phương"
+- name: "Quân khu Phương Bắc"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Thiếu tá Quân khu Bắc Phương"
+bio: "Thiếu tá Quân khu Phương Bắc"
 
 
 #interests:
@@ -75,14 +75,14 @@ avatar_path: "image/people/zhangluntai/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhangluntai/military-suit.webp"
-    title: "Lễ phục Quân Bắc Phương"
+    title: "Lễ phục Quân Phương Bắc"
 ---
 
-Trương Luân Thái là con trai duy nhất của Trương Kiếm Vĩ, Tổng tư lệnh Quân khu Bắc Phương, đồng thời là sư huynh đồng môn của Vân Anh. Tuổi còn trẻ mà anh đã là thiếu tá Quân Bắc Phương, được cả quân đội công nhận là ngôi sao đầy triển vọng.
+Trương Luân Thái là con trai duy nhất của Trương Kiếm Vĩ, Tổng tư lệnh Quân khu Phương Bắc, đồng thời là sư huynh đồng môn của Vân Anh. Tuổi còn trẻ mà anh đã là thiếu tá Quân Phương Bắc, được cả quân đội công nhận là ngôi sao đầy triển vọng.
 
 ###### Ngày sinh
 
-Ngày 16 tháng 7 năm 992 theo lịch Quang Ảnh
+Ngày 16 tháng 7 năm 992 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

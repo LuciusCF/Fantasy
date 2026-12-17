@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Đại úy đội Ưng thuộc lực lượng đặc nhiệm Quân Đông Nam"
+role: "Thượng úy Tiểu đội Ưng thuộc lực lượng đặc nhiệm Quân Đông Nam"
 
 # Organizations/Affiliations
 organizations:
@@ -81,11 +81,11 @@ gallery:
     title: "Thường phục"
 ---
 
-Vân Anh là đại úy đội Ưng thuộc lực lượng đặc nhiệm Quân khu Đông Nam của Thượng Quốc. Phụng lệnh tư lệnh Quân Đông Nam, cô đến Tây Kinh điều tra vụ mất đầu đạn rồi bị cuốn vào một âm mưu kinh thiên động địa.
+Vân Anh là Thượng úy Tiểu đội Ưng thuộc lực lượng đặc nhiệm Quân khu Đông Nam của Thượng Quốc. Phụng lệnh tư lệnh Quân Đông Nam, cô đến Tây Kinh điều tra vụ mất đầu đạn rồi bị cuốn vào một âm mưu kinh thiên động địa.
 
 ###### Ngày sinh
 
-Ngày 3 tháng 8 năm 992 theo lịch Quang Ảnh
+Ngày 3 tháng 8 năm 992 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

@@ -6,7 +6,7 @@ weight: 40
 superuser: false
 
 # Role/position
-role: "The Proud One of the North"
+role: "Northern Pride"
 
 # Organizations/Affiliations
 organizations:

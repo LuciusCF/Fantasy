@@ -30,7 +30,7 @@ video_groups:
 
   - provider: youtube
     id: "mzI0zVg93Q4"
-    title: "Caelum Fantasy – Trailer zum Handlungsbogen um den Wang-Clan von Shanghai"
+    title: "Caelum Fantasy – Trailer zum Handlungsbogen um die Familie Wang von Shanghai"
     description: ""
 
 - title: "Musikvideos zu den Figuren"

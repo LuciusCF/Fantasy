@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "La Burlona del Sud"
+role: "Burlona del Sud"
 
 # Organizations/Affiliations
 organizations:
@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "Abito dell’alta società di Hong Kong"
+    title: "Abito dell’alta società dell’Isola di Sud Kong"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "Tailleur da avvocata"
@@ -84,11 +84,11 @@ gallery:
     title: "Abito da sera"
 ---
 
-Wan Dou frequentava la stessa scuola di Lucius Caelum, in una classe inferiore. Si è stabilita con il marito nella Regione amministrativa speciale di Southport e oggi fa la casalinga. L’intelligenza fuori dal comune le è valsa il soprannome di «Zhuge Liang al femminile». Eccentrica, si diverte a prendere in giro il prossimo, tanto che Lucius Caelum la chiama la Burlona del Sud. Dietro il suo sorriso si cela un passato che nessuno conosce.
+Wan Dou frequentava la stessa scuola di Lucius Caelum, in una classe inferiore. Si è stabilita con il marito nella Regione Amministrativa Speciale di Sud Kong e oggi fa la casalinga. L’intelligenza fuori dal comune le è valsa il soprannome di «Zhuge Liang al femminile». Eccentrica, si diverte a prendere in giro il prossimo, tanto che Lucius Caelum la chiama la Burlona del Sud. Dietro il suo sorriso si cela un passato che nessuno conosce.
 
 ###### Data di nascita
 
-26 giugno dell’anno 991 dell’era di Lidow
+26 giugno dell’anno 991 dell’Era Lidow
 
 ###### Altezza
 

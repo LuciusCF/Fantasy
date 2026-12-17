@@ -10,7 +10,7 @@ role: "Une jeune fille qui travaille à temps partiel chez un fleuriste"
 
 # Organizations/Affiliations
 organizations:
-- name: "Région administrative spéciale de Southport"
+- name: "Région administrative spéciale de Sud Kong"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -70,6 +70,6 @@ user_groups:
 - southport
 ---
 
-Xiaoying Wang est une jeune fille de condition modeste qui vit dans la région administrative spéciale de Southport. Dès sa première rencontre avec Lucius Caelum, elle lui est venue en aide.
+Xiaoying Wang est une jeune fille de condition modeste qui vit dans la Région administrative spéciale de Sud Kong. Dès sa première rencontre avec Lucius Caelum, elle lui est venue en aide.
 
 {{< character_gallery >}}

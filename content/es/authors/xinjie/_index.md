@@ -6,11 +6,11 @@ weight: 50
 superuser: false
 
 # Role/position
-role: "La Demonia del Este"
+role: "Demonio del Este"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clan Wang de Shanghái"
+- name: "Familia Wang de Shanghái"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -86,11 +86,11 @@ gallery:
     title: "Atuendo de francotiradora"
 ---
 
-Xinjie Wang es la hija menor del clan Wang de Shanghái, una de las familias más acaudaladas de Shina. Ingeniosa y traviesa, se mueve entre el bien y el mal. Bajo su aire de inocencia y candor esconde una mente sumamente calculadora.
+Xinjie Wang es la hija menor de la Familia Wang de Shanghái, una de las familias más acaudaladas de Shina. Ingeniosa y traviesa, se mueve entre el bien y el mal. Bajo su aire de inocencia y candor esconde una mente sumamente calculadora.
 
 ###### Fecha de nacimiento
 
-14 de julio del año 1000 de la era de Lidow
+14 de julio del año 1000 de la Era Lidow
 
 ###### Estatura
 

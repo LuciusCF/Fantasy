@@ -10,7 +10,7 @@ role: "Mädchen mit einem Nebenjob im Blumenladen"
 
 # Organizations/Affiliations
 organizations:
-- name: "Sonderverwaltungsregion Southport"
+- name: "Sonderverwaltungszone Südkong"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -70,6 +70,6 @@ user_groups:
 - southport
 ---
 
-Xiaoying Wang ist ein Mädchen aus einfachen Verhältnissen in der Sonderverwaltungsregion Southport. Schon bei ihrer ersten Begegnung half sie Lucius Caelum aus der Klemme.
+Xiaoying Wang ist ein Mädchen aus einfachen Verhältnissen in der Sonderverwaltungszone Südkong. Schon bei ihrer ersten Begegnung half sie Lucius Caelum aus der Klemme.
 
 {{< character_gallery >}}

@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "L’Espiègle du Sud"
+role: "Malicieuse du Sud"
 
 # Organizations/Affiliations
 organizations:
@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "Tenue mondaine de Hong Kong"
+    title: "Tenue mondaine de l’Île de Sud Kong"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "Tailleur d’avocate"
@@ -84,11 +84,11 @@ gallery:
     title: "Robe de soirée"
 ---
 
-Wan Dou a fréquenté le même établissement que Lucius Caelum, dans une promotion plus jeune. Installée avec son mari dans la région administrative spéciale de Southport, elle est aujourd’hui femme au foyer. Sa vive intelligence lui vaut le surnom de « Zhuge Liang au féminin ». Un brin excentrique, elle adore taquiner son entourage, si bien que Lucius Caelum l’appelle l’Espiègle du Sud. Derrière son sourire se cache un passé que nul ne connaît.
+Wan Dou a fréquenté le même établissement que Lucius Caelum, dans une promotion plus jeune. Installée avec son mari dans la Région administrative spéciale de Sud Kong, elle est aujourd’hui femme au foyer. Sa vive intelligence lui vaut le surnom de « Zhuge Liang au féminin ». Un brin excentrique, elle adore taquiner son entourage, si bien que Lucius Caelum l’appelle la Malicieuse du Sud. Derrière son sourire se cache un passé que nul ne connaît.
 
 ###### Date de naissance
 
-26 juin de l’an 991 de l’ère de Lidow
+26 juin de l’an 991 de l’Ère Lidow
 
 ###### Taille
 

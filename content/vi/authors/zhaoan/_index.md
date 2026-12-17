@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Bạn thân của Lucius Caelum, xem anh là kỳ phùng địch thủ cả đời."
+bio: "Bạn thân của Thiên Quang, xem anh là kỳ phùng địch thủ cả đời."
 
 
 #interests:
@@ -83,11 +83,11 @@ gallery:
     title: "Trang phục bầu trời"
 ---
 
-Triệu An là người con gái duy nhất thuộc đời thứ năm của gia tộc họ Triệu, hiện giữ chức Bộ trưởng Bộ Nội vụ Trung ương. Cô kiêu ngạo hơn người, hiếm khi coi ai ra gì. Hiếu thắng, việc gì cũng muốn đứng đầu, cô xem Lucius Caelum là kỳ phùng địch thủ cả đời.
+Triệu An là người con gái duy nhất thuộc đời thứ năm của gia tộc họ Triệu, hiện giữ chức Bộ trưởng Bộ Nội vụ Trung ương. Cô kiêu ngạo hơn người, hiếm khi coi ai ra gì. Hiếu thắng, việc gì cũng muốn đứng đầu, cô xem Thiên Quang là kỳ phùng địch thủ cả đời.
 
 ###### Ngày sinh
 
-Ngày 18 tháng 2 năm 990 theo lịch Quang Ảnh
+Ngày 18 tháng 2 năm 990 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

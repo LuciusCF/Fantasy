@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Shina Bilim ve Teknoloji Üniversitesinde öğretim üyesi"
+role: "Şin Bilim ve Teknoloji Üniversitesi (USTC) öğretim üyesi"
 
 # Organizations/Affiliations
 organizations:
-- name: "Shina Bilim ve Teknoloji Üniversitesi"
+- name: "Şin Bilim ve Teknoloji Üniversitesi (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -87,7 +87,7 @@ gallery:
     title: "Tepki çıkartmaları 2"
 ---
 
-Weak, Lucius Caelum’dan sonra aynı hocanın öğrencisi olmuştur. 1020 yılında doktorasını tamamlamış, ardından Shina Bilim ve Teknoloji Üniversitesinde ders vermeye başlamıştır. Sık sık demir yumruklarının yenilmez, gücünün eşsiz olduğunu söyleyerek övünür. Çevresindekiler ona şakayla “Weak Hoca” der.
+Weak, Lucius Caelum’dan sonra aynı hocanın öğrencisi olmuştur. 1020 yılında doktorasını tamamlamış, ardından Şin Bilim ve Teknoloji Üniversitesinde (USTC) ders vermeye başlamıştır. Sık sık demir yumruklarının yenilmez, gücünün eşsiz olduğunu söyleyerek övünür. Çevresindekiler ona şakayla “Prof. Weak Wet” der.
 
 ###### Doğum tarihi
 

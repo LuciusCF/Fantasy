@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Die Reine des Westens"
+role: "Reinheit des Westens"
 
 # Organizations/Affiliations
 organizations:
-- name: "Metropole des Westens"
+- name: "Westmetropole"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -80,7 +80,7 @@ gallery:
     title: "Tracht ihres Volkes"
 ---
 
-Nayi ist die einzige Tochter von Nakar Khan, dem Oberhaupt der Xi, und eine enge Freundin von Lucius Caelum. Für ihre Meisterschaft in der Musik wird sie seit Langem als „Göttin der Musik auf Erden“ verehrt.
+Nayi ist die einzige Tochter von Nakar Khan, dem Häuptling des Volkes des Westens, und eine enge Freundin von Lucius Caelum. Für ihre Meisterschaft in der Musik wird sie seit Langem als „Irdische Göttin der Musik“ verehrt.
 
 ###### Geburtsdatum
 

@@ -1,6 +1,6 @@
 ---
 # Display name
-title: "Qing Xia"
+title: "Qing Verano"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
@@ -10,7 +10,7 @@ role: "Doncella de élite vestida de rojo"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clan Wang de Shanghái"
+- name: "Familia Wang de Shanghái"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -78,11 +78,11 @@ gallery:
     title: "Uniforme rojo de las doncellas de élite"
 ---
 
-Qing Xia es una de las cuatro doncellas de élite del clan Wang de Shanghái. Rigurosa y meticulosa, jamás descuida el más mínimo detalle.
+Qing Verano es una de las cuatro doncellas de élite de la Familia Wang de Shanghái. Rigurosa y meticulosa, jamás descuida el más mínimo detalle.
 
 ###### Fecha de nacimiento
 
-6 de marzo del año 998 de la era de Lidow
+6 de marzo del año 998 de la Era Lidow
 
 ###### Estatura
 

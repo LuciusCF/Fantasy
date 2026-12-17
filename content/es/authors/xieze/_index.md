@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Miembro de los Galanes en Acción"
+role: "Miembro de El Ataque de los Galanes"
 
 # Organizations/Affiliations
 organizations:
-- name: "Los Galanes en Acción de la Universidad de Ciencia y Tecnología de Shina"
+- name: "El Ataque de los Galanes de la Universidad de Ciencia y Tecnología de Shina (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Miembro de los Galanes en Acción"
+bio: "Miembro de El Ataque de los Galanes"
 
 
 #interests:
@@ -81,17 +81,17 @@ gallery:
     title: "Mona"
 ---
 
-Ze Xie, miembro de los Galanes en Acción de la Universidad de Ciencia y Tecnología de Shina, cursa el tercer año de Ciencia e Ingeniería de Materiales. Es sincero y de trato amable.
+Ze Xie, miembro de El Ataque de los Galanes de la Universidad de Ciencia y Tecnología de Shina (USTC), cursa el tercer año de Ciencia e Ingeniería de Materiales. Es sincero y de trato amable.
 
 ###### Fecha de nacimiento
 
-7 de noviembre del año 997 de la era de Lidow
+7 de noviembre del año 997 de la Era Lidow
 
 ###### Estatura
 
 178 cm
 
-###### Compañera androide
+###### Doncella mecánica
 
 Mona
 

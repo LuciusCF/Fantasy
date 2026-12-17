@@ -18,7 +18,7 @@ gallery_groups:
 
   # image/home/sky-palace.webp (HTTP 404)
   - path: "image/home/sky-palace-five-supremes.webp"
-    title: "Sky Palace"
+    title: "The 5 Supremes Before the Sky Palace"
 
 - title: "Architecture"
   items: []
@@ -27,7 +27,7 @@ gallery_groups:
   items: 
 
   - path: "image/gallery/weapon/heart-sword.png"
-    title: "Heart Sword"
+    title: "Sword of Heart"
 
 - title: "Technology"
   items: []
@@ -39,4 +39,4 @@ gallery_groups:
   items: []
 ---
 
-The Art of *Caelum 5 Supremes*
+The Art of *Caelum Fantasy*

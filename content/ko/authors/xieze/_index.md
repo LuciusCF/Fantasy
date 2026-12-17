@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "‘진격의 멋남들’ 멤버"
+role: "‘진격의 훈남단’ 멤버"
 
 # Organizations/Affiliations
 organizations:
-- name: "상국과학기술대학교 ‘진격의 멋남들’"
+- name: "상국과학기술대학 (USTC) ‘진격의 훈남단’"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "‘진격의 멋남들’ 멤버"
+bio: "‘진격의 훈남단’ 멤버"
 
 
 #interests:
@@ -78,10 +78,10 @@ gallery:
     title: "사택"
 
   - path: "image/people/xieze/mona.webp"
-    title: "미나"
+    title: "모나"
 ---
 
-상국과학기술대학교 ‘진격의 멋남들’ 멤버로, 재료공학과 3학년에 재학 중이다. 진솔하고 다정한 성품을 지녔다.
+상국과학기술대학 (USTC) ‘진격의 훈남단’ 멤버로, 재료공학과 3학년에 재학 중이다. 진솔하고 다정한 성품을 지녔다.
 
 ###### 생년월일
 
@@ -91,8 +91,8 @@ gallery:
 
 178cm
 
-###### 안드로이드 파트너
+###### 기계희
 
-미나
+모나
 
 {{< character_gallery >}}

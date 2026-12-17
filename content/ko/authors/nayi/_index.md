@@ -1,12 +1,12 @@
 ---
 # Display name
-title: "나의"
+title: "나이"
 weight: 10
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "서순, 서쪽의 순수"
+role: "서순"
 
 # Organizations/Affiliations
 organizations:
@@ -80,7 +80,7 @@ gallery:
     title: "전통 의상"
 ---
 
-나의는 서족의 족장 나카르 칸의 외동딸이자 천광의 절친한 벗이다. 음악에 조예가 깊어 예부터 ‘지상의 음악신’이라는 칭호로 이름을 떨쳤다.
+나이는 서족의 족장 나카르 칸의 외동딸이자 천광의 절친한 벗이다. 음악에 조예가 깊어 예부터 ‘인간계의 악신’이라는 칭호로 이름을 떨쳤다.
 
 ###### 생년월일
 

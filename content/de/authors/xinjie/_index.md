@@ -6,11 +6,11 @@ weight: 50
 superuser: false
 
 # Role/position
-role: "Die Dämonin des Ostens"
+role: "Dämon des Ostens"
 
 # Organizations/Affiliations
 organizations:
-- name: "Wang-Clan von Shanghai"
+- name: "Familie Wang von Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -86,7 +86,7 @@ gallery:
     title: "Scharfschützenanzug"
 ---
 
-Xinjie Wang ist die jüngste Tochter des Wang-Clans von Shanghai, einer der reichsten Familien Shinas. Sie ist ein gewitzter Wildfang und wandelt auf dem schmalen Grat zwischen Gut und Böse. Hinter ihrer kindlichen Unbefangenheit verbirgt sich ein äußerst berechnender Verstand.
+Xinjie Wang ist die jüngste Tochter der Familie Wang von Shanghai, einer der reichsten Familien Shinas. Sie ist ein gewitzter Wildfang und wandelt auf dem schmalen Grat zwischen Gut und Böse. Hinter ihrer kindlichen Unbefangenheit verbirgt sich ein äußerst berechnender Verstand.
 
 ###### Geburtsdatum
 

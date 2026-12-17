@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Hauptmann der Gruppe Adler bei den Spezialkräften der Südostarmee"
+role: "Hauptmann des Adler-Trupps bei den Spezialkräften der Südostarmee"
 
 # Organizations/Affiliations
 organizations:
@@ -81,7 +81,7 @@ gallery:
     title: "Zivilkleidung"
 ---
 
-Ying Yun dient im Rang eines Hauptmanns in der Gruppe Adler, einer Spezialeinheit des südöstlichen Militärbezirks von Shina. Im Auftrag des Befehlshabers der Südostarmee reist sie in die Metropole des Westens, um das Verschwinden eines Sprengkopfes zu untersuchen. Dabei gerät sie in eine Verschwörung von ungeahntem Ausmaß.
+Ying Yun dient im Rang eines Hauptmanns im Adler-Trupp, einer Spezialeinheit des Militärbezirks Südost von Shina. Im Auftrag des Kommandeurs der Südostarmee reist sie in die Westmetropole, um das Verschwinden eines Sprengkopfes zu untersuchen. Dabei gerät sie in eine Verschwörung von ungeahntem Ausmaß.
 
 ###### Geburtsdatum
 

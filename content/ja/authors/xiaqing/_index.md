@@ -6,11 +6,11 @@ weight: 40
 superuser: false
 
 # Role/position
-role: "赤い制服の精鋭メイド"
+role: "紅衣の精鋭メイド"
 
 # Organizations/Affiliations
 organizations:
-- name: "上海王家"
+- name: "滬上王家"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,10 +75,10 @@ avatar_path: "image/people/xiaqing/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xiaqing/maid-suit.webp"
-    title: "精鋭メイドの赤い制服"
+    title: "紅衣の精鋭メイド服"
 ---
 
-夏晴は上海王家に仕える四人の精鋭メイドの一人。几帳面で細やかな気配りを欠かさず、何事にも一切手を抜かない。
+夏晴は滬上王家に仕える四人の紅衣の精鋭メイドの一人。几帳面で細やかな気配りを欠かさず、何事にも一切手を抜かない。
 
 ###### 生年月日
 

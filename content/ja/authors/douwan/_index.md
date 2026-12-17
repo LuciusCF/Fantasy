@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "香港島の令嬢スタイル"
+    title: "港島の令嬢スタイル"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "弁護士のスーツ"

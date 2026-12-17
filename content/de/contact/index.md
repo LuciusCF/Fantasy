@@ -6,7 +6,7 @@ title: "Autor kontaktieren"
 
 <img title="" src="face.jpg" alt="" width="206" data-align="left">
 
-Autor · Junger Herr Caelum
+Autor · Junger Meister Caelum
 
 Mal bin ich Lucius Caelum, mal An Zhao. Mal sanft, mal voller Feuer.
 

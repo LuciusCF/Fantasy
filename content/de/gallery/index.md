@@ -18,7 +18,7 @@ gallery_groups:
 
   # image/home/sky-palace.webp (HTTP 404)
   - path: "image/home/sky-palace-five-supremes.webp"
-    title: "Himmelspalast"
+    title: "Die 5 Höchsten vor dem Himmelspalast"
 
 - title: "Architektur"
   items: []
@@ -39,4 +39,4 @@ gallery_groups:
   items: []
 ---
 
-Das Artbook zu *Caelum 5 Supremes*
+Das Artbook zu *Caelum Fantasy*

@@ -6,16 +6,16 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Primogénito del clan Wang de Shanghái"
+role: "Primer Joven Maestro de la Familia Wang de Shanghái"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clan Wang de Shanghái"
+- name: "Familia Wang de Shanghái"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "Primogénito del clan Wang de Shanghái"
+bio: "Primer Joven Maestro de la Familia Wang de Shanghái"
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Traje de tres piezas"
 ---
 
-Xinzheng Wang es el patriarca del clan Wang de Shanghái, una de las familias más ricas de Shina, y el hermano mayor de Xinjie Wang. Tras su porte elegante y sus facciones atractivas se esconde una determinación implacable que aterra a sus subordinados.
+Xinzheng Wang es el patriarca de la Familia Wang de Shanghái, una de las familias más ricas de Shina, y el hermano mayor de Xinjie Wang. Tras su porte elegante y sus facciones atractivas se esconde una determinación implacable que aterra a sus subordinados.
 
 ###### Fecha de nacimiento
 
-6 de mayo del año 985 de la era de Lidow
+6 de mayo del año 985 de la Era Lidow
 
 ###### Estatura
 

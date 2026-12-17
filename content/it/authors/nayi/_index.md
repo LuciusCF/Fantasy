@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "La Pura dell’Ovest"
+role: "Purezza d’Occidente"
 
 # Organizations/Affiliations
 organizations:
-- name: "Metropoli dell’Occidente"
+- name: "Metropoli dell’Ovest"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -80,11 +80,11 @@ gallery:
     title: "Abito tradizionale"
 ---
 
-Nayi è l’unica figlia di Nakar Khan, capo del popolo xi, e una cara amica di Lucius Caelum. La sua straordinaria maestria musicale le ha guadagnato da tempo l’appellativo di «Dea della musica tra i mortali».
+Nayi è l’unica figlia di Nakar Khan, capotribù del Popolo dell’Ovest, e una cara amica di Lucius Caelum. La sua straordinaria maestria musicale le ha guadagnato da tempo l’appellativo di «Dea terrena della musica».
 
 ###### Data di nascita
 
-27 febbraio dell’anno 996 dell’era di Lidow
+27 febbraio dell’anno 996 dell’Era Lidow
 
 ###### Altezza
 

@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Anggota Geng Pria Tampan Beraksi"
+role: "Anggota Serangan Para Pria Keren"
 
 # Organizations/Affiliations
 organizations:
-- name: "Geng Pria Tampan Beraksi di Universitas Sains dan Teknologi Shina"
+- name: "Serangan Para Pria Keren di Universitas Sains dan Teknologi Sina (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Anggota Geng Pria Tampan Beraksi"
+bio: "Anggota Serangan Para Pria Keren"
 
 
 #interests:
@@ -81,7 +81,7 @@ gallery:
     title: "Mona"
 ---
 
-Ze Xie adalah anggota Geng Pria Tampan Beraksi di Universitas Sains dan Teknologi Shina. Ia mahasiswa tahun ketiga di Jurusan Sains dan Teknik Material. Sifatnya tulus dan lembut.
+Ze Xie adalah anggota Serangan Para Pria Keren di Universitas Sains dan Teknologi Sina (USTC). Ia mahasiswa tahun ketiga di Jurusan Sains dan Teknik Material. Sifatnya tulus dan lembut.
 
 ###### Tanggal lahir
 
@@ -91,7 +91,7 @@ Ze Xie adalah anggota Geng Pria Tampan Beraksi di Universitas Sains dan Teknolog
 
 178 cm
 
-###### Android pendamping
+###### Gadis Meka
 
 Mona
 

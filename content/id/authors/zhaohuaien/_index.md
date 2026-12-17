@@ -78,10 +78,10 @@ gallery:
     title: "Seragam Kementerian Dalam Negeri"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "Seragam kebesaran Pasukan Ibu Kota Kekaisaran"
+    title: "Seragam kebesaran Pasukan Ibu Kota"
 ---
 
-Huai’en Zhao tumbuh bersama An Zhao dan sejak kecil dididik untuk mendampinginya. Kini ia menjabat sebagai ajudan Menteri Dalam Negeri dan menjadi tangan kanan kepercayaan An Zhao. Kesetiaannya kepada Nona Zhao tak tergoyahkan. Kapan pun ia siap menerjang api demi sang nona.
+Huai’en Zhao tumbuh bersama An Zhao dan sejak kecil dididik untuk mendampinginya. Kini ia menjabat sebagai ajudan Menteri Dalam Negeri dan menjadi tangan kanan kepercayaan An Zhao. Kesetiaannya kepada Nona Muda Zhao tak tergoyahkan. Kapan pun ia siap menerjang api demi sang nona.
 
 ###### Tanggal lahir
 

@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "La Bromista del Sur"
+role: "Pícara del Sur"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Compañera de estudios de Lucius Caelum de un curso inferior, conocida como «la Zhuge Liang en versión femenina»."
+bio: "Compañera de estudios de Lucius Caelum de un curso inferior, conocida como «Zhuge Liang femenina»."
 
 
 #interests:
@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "Atuendo de la alta sociedad de Hong Kong"
+    title: "Atuendo de la alta sociedad de la Isla de Sur Kong"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "Traje de abogada"
@@ -84,11 +84,11 @@ gallery:
     title: "Vestido de gala"
 ---
 
-Wan Dou estudió en el mismo centro que Lucius Caelum, en un curso inferior. Se instaló con su marido en la Región Administrativa Especial de Southport y ahora es ama de casa. Su extraordinaria inteligencia le ha valido el apodo de «la Zhuge Liang en versión femenina». Excéntrica y aficionada a tomar el pelo a los demás, se ganó de Lucius Caelum el sobrenombre de la Bromista del Sur. Tras su sonrisa oculta un pasado que nadie conoce.
+Wan Dou estudió en el mismo centro que Lucius Caelum, en un curso inferior. Se instaló con su marido en la Región Administrativa Especial de Sur Kong y ahora es ama de casa. Su extraordinaria inteligencia le ha valido el apodo de «Zhuge Liang femenina». Excéntrica y aficionada a tomar el pelo a los demás, se ganó de Lucius Caelum el sobrenombre de la Pícara del Sur. Tras su sonrisa oculta un pasado que nadie conoce.
 
 ###### Fecha de nacimiento
 
-26 de junio del año 991 de la era de Lidow
+26 de junio del año 991 de la Era Lidow
 
 ###### Estatura
 

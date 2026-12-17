@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Enseignant à l’Université des sciences et technologies de Shina"
+role: "Enseignant à l’Université des sciences et technologies de Shine (USTC)"
 
 # Organizations/Affiliations
 organizations:
-- name: "Université des sciences et technologies de Shina"
+- name: "Université des sciences et technologies de Shine (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -87,11 +87,11 @@ gallery:
     title: "Autocollants d’humeur 2"
 ---
 
-Weak est entré au service du même maître que Lucius Caelum, quelque temps après lui. Il a obtenu son doctorat en 1020, puis s’est mis à enseigner à l’Université des sciences et technologies de Shina. Il se vante volontiers d’avoir des poings de fer invincibles et une force sans égale. Ses proches le surnomment en plaisantant « le prof Weak ».
+Weak est entré au service du même maître que Lucius Caelum, quelque temps après lui. Il a obtenu son doctorat en 1020, puis s’est mis à enseigner à l’Université des sciences et technologies de Shine (USTC). Il se vante volontiers d’avoir des poings de fer invincibles et une force sans égale. Ses proches le surnomment en plaisantant « Prof. Weak Wet ».
 
 ###### Date de naissance
 
-19 janvier de l’an 992 de l’ère de Lidow
+19 janvier de l’an 992 de l’Ère Lidow
 
 ###### Taille
 

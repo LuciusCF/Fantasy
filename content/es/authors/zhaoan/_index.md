@@ -6,7 +6,7 @@ weight: 40
 superuser: false
 
 # Role/position
-role: "La Orgullosa del Norte"
+role: "Orgullo del Norte"
 
 # Organizations/Affiliations
 organizations:
@@ -87,7 +87,7 @@ An Zhao es la única hija de la quinta generación de la familia Zhao y dirige e
 
 ###### Fecha de nacimiento
 
-18 de febrero del año 990 de la era de Lidow
+18 de febrero del año 990 de la Era Lidow
 
 ###### Estatura
 

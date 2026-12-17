@@ -69,11 +69,11 @@ user_groups:
 - xijing
 ---
 
-Tuấn Tú là thiếu nữ lưu lạc đến miền Tây. Cô được Lucius Caelum cứu tại hiện trường vụ khủng bố ở Tây Kinh. Về sau, cô được Na Y cưu mang và trở thành thị nữ trong phủ của nàng.
+Tuấn Tú là thiếu nữ lưu lạc đến miền Tây. Cô được Thiên Quang cứu tại hiện trường vụ khủng bố ở Tây Kinh. Về sau, cô được Na Y cưu mang và trở thành thị nữ trong phủ của nàng.
 
 ###### Ngày sinh
 
-Ngày 13 tháng 5 năm 1001 theo lịch Quang Ảnh
+Ngày 13 tháng 5 năm 1001 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

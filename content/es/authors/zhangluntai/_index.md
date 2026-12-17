@@ -82,7 +82,7 @@ Luntai Zhang es el único hijo de Jianwei Zhang, comandante en jefe de la Regió
 
 ###### Fecha de nacimiento
 
-16 de julio del año 992 de la era de Lidow
+16 de julio del año 992 de la Era Lidow
 
 ###### Estatura
 

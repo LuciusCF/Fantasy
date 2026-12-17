@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Major da Região Militar do Norte"
+role: "Major da Região Militar Norte"
 
 # Organizations/Affiliations
 organizations:
-- name: "Região Militar do Norte"
+- name: "Região Militar Norte"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Major da Região Militar do Norte"
+bio: "Major da Região Militar Norte"
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Uniforme de gala do Exército do Norte"
 ---
 
-Luntai Zhang é filho único de Jianwei Zhang, comandante-chefe da Região Militar do Norte. Foi discípulo do mesmo mestre que Ying Yun e começou a treinar antes dela. Apesar de jovem, já é major do Exército do Norte e todos na corporação o veem como uma grande promessa.
+Luntai Zhang é filho único de Jianwei Zhang, Comandante-em-Chefe da Região Militar Norte. Foi discípulo do mesmo mestre que Ying Yun e começou a treinar antes dela. Apesar de jovem, já é major do Exército do Norte e todos na corporação o veem como uma grande promessa.
 
 ###### Data de nascimento
 
-16 de julho do ano 992 da Era de Lidow
+16 de julho do ano 992 da Era Lidow
 
 ###### Altura
 

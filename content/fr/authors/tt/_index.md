@@ -78,12 +78,12 @@ gallery:
     title: "Robe blanche"
 
   - path: "image/people/tongtong/threepoints.webp"
-    title: "Trois Points, son esprit gardien"
+    title: "Sandian, son Esprit gardien"
 ---
 
 Nul ne sait d’où vient la peintre Tongtong. À chacune de ses apparitions, elle change d’identité, de caractère et de visage, laissant dans son sillage des tableaux énigmatiques. Un lien mystérieux semble l’unir à Lucius Caelum. Chacune de ses toiles lui apporte une révélation.
 
-Le minuscule chat blanc perché sur la tête de Tongtong est son esprit gardien, Trois Points.
+Le minuscule chat blanc perché sur la tête de Tongtong est son Esprit gardien, Sandian.
 
 ###### Date de naissance
 
@@ -95,6 +95,6 @@ Inconnue
 
 ###### Esprit gardien
 
-Trois Points
+Sandian
 
 {{< character_gallery >}}

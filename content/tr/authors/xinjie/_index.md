@@ -6,7 +6,7 @@ weight: 50
 superuser: false
 
 # Role/position
-role: "Doğunun Şeytanı"
+role: "Doğu İblisi"
 
 # Organizations/Affiliations
 organizations:
@@ -86,7 +86,7 @@ gallery:
     title: "Keskin nişancı kıyafeti"
 ---
 
-Xinjie Wang, Shina’nın en varlıklı ailelerinden Şanghay Wang ailesinin en küçük kızıdır. Kıvrak zekâlı ve muzip olan Xinjie, iyilikle kötülük arasında gidip gelir. Masum ve hayalperest görünüşünün ardında her adımını ince ince hesaplayan bir zihin gizlidir.
+Xinjie Wang, Şin’in en varlıklı ailelerinden Şanghay Wang Ailesi’nin en küçük kızıdır. Kıvrak zekâlı ve muzip olan Xinjie, iyilikle kötülük arasında gidip gelir. Masum ve hayalperest görünüşünün ardında her adımını ince ince hesaplayan bir zihin gizlidir.
 
 ###### Doğum tarihi
 

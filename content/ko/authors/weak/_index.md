@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "상국과학기술대학교 교원"
+role: "상국과학기술대학 (USTC) 교원"
 
 # Organizations/Affiliations
 organizations:
-- name: "상국과학기술대학교"
+- name: "상국과학기술대학 (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -87,7 +87,7 @@ gallery:
     title: "이모티콘 모음 2"
 ---
 
-위극은 천광과 같은 스승에게서 배운 후배다. 1020년에 박사 학위를 받고 이후 상국과학기술대학교에서 학생들을 가르치게 되었다. 제 철권은 무적이고 힘으로는 당할 자가 없다고 입버릇처럼 자랑한다. 주변 사람들은 장난삼아 그를 ‘위쌤’이라고 부른다.
+위극은 천광과 같은 스승에게서 배운 후배다. 1020년에 박사 학위를 받고 이후 상국과학기술대학 (USTC)에서 학생들을 가르치게 되었다. 제 철권은 무적이고 힘으로는 당할 자가 없다고 입버릇처럼 자랑한다. 주변 사람들은 장난삼아 그를 ‘축축 위 쌤’이라고 부른다.
 
 ###### 생년월일
 

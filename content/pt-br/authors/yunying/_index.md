@@ -10,7 +10,7 @@ role: "Capitã do Esquadrão Águia das forças especiais do Exército do Sudest
 
 # Organizations/Affiliations
 organizations:
-- name: "Região Militar do Sudeste"
+- name: "Região Militar Sudeste"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -81,11 +81,11 @@ gallery:
     title: "Roupa de civil"
 ---
 
-Ying Yun é capitã do Esquadrão Águia, unidade das forças especiais da Região Militar do Sudeste de Shina. Por ordem do comandante do Exército do Sudeste, segue para a Metrópole do Oeste para investigar o desaparecimento de uma ogiva e acaba envolvida em uma conspiração de proporções estarrecedoras.
+Ying Yun é capitã do Esquadrão Águia, unidade das forças especiais da Região Militar Sudeste de Shina. Por ordem do comandante do Exército do Sudeste, segue para a Metrópole do Oeste para investigar o desaparecimento de uma ogiva e acaba envolvida em uma conspiração de proporções estarrecedoras.
 
 ###### Data de nascimento
 
-3 de agosto do ano 992 da Era de Lidow
+3 de agosto do ano 992 da Era Lidow
 
 ###### Altura
 

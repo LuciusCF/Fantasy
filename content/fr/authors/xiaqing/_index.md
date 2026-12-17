@@ -1,16 +1,16 @@
 ---
 # Display name
-title: "Qing Xia"
+title: "Qing Été"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Servante d’élite en rouge"
+role: "Servante d’élite vêtue de rouge"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clan Wang de Shanghai"
+- name: "Famille Wang de Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,14 +75,14 @@ avatar_path: "image/people/xiaqing/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xiaqing/maid-suit.webp"
-    title: "Uniforme rouge des servantes d’élite"
+    title: "Uniforme des servantes d’élite vêtues de rouge"
 ---
 
-Qing Xia est l’une des quatre servantes d’élite du clan Wang de Shanghai. D’une rigueur méticuleuse, elle ne néglige jamais le moindre détail.
+Qing Été est l’une des quatre servantes d’élite de la Famille Wang de Shanghai. D’une rigueur méticuleuse, elle ne néglige jamais le moindre détail.
 
 ###### Date de naissance
 
-6 mars de l’an 998 de l’ère de Lidow
+6 mars de l’an 998 de l’Ère Lidow
 
 ###### Taille
 

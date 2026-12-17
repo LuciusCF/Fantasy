@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "La Pure de l’Ouest"
+role: "Pureté de l’Ouest"
 
 # Organizations/Affiliations
 organizations:
@@ -80,11 +80,11 @@ gallery:
     title: "Costume traditionnel"
 ---
 
-Nayi est la fille unique de Nakar Khan, chef du peuple xi, et une amie très chère à Lucius Caelum. Son immense talent de musicienne lui vaut depuis longtemps le titre de « Déesse de la musique parmi les mortels ».
+Nayi est la fille unique de Nakar Khan, chef de tribu du Peuple de l’Ouest, et une amie très chère à Lucius Caelum. Son immense talent de musicienne lui vaut depuis longtemps le titre de « Déesse terrestre de la Musique ».
 
 ###### Date de naissance
 
-27 février de l’an 996 de l’ère de Lidow
+27 février de l’an 996 de l’Ère Lidow
 
 ###### Taille
 

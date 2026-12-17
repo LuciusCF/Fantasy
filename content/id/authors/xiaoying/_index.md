@@ -10,7 +10,7 @@ role: "Gadis yang bekerja paruh waktu di toko bunga"
 
 # Organizations/Affiliations
 organizations:
-- name: "Daerah Administratif Khusus Southport"
+- name: "Daerah Administratif Khusus Kong Selatan"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -70,6 +70,6 @@ user_groups:
 - southport
 ---
 
-Xiaoying Wang adalah gadis biasa dari Daerah Administratif Khusus Southport. Ia sudah menolong Lucius Caelum sejak pertemuan pertama mereka.
+Xiaoying Wang adalah gadis biasa dari Daerah Administratif Khusus Kong Selatan. Ia sudah menolong Lucius Caelum sejak pertemuan pertama mereka.
 
 {{< character_gallery >}}

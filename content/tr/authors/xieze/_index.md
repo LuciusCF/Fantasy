@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Atılgan Yakışıklılar grubunun üyesi"
+role: "Yakışıklıların Saldırısı grubunun üyesi"
 
 # Organizations/Affiliations
 organizations:
-- name: "Shina Bilim ve Teknoloji Üniversitesi Atılgan Yakışıklılar grubu"
+- name: "Şin Bilim ve Teknoloji Üniversitesi (USTC) Yakışıklıların Saldırısı"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Atılgan Yakışıklılar grubunun üyesi"
+bio: "Yakışıklıların Saldırısı grubunun üyesi"
 
 
 #interests:
@@ -81,7 +81,7 @@ gallery:
     title: "Mona"
 ---
 
-Ze Xie, Shina Bilim ve Teknoloji Üniversitesindeki Atılgan Yakışıklılar grubunun üyelerindendir. Malzeme Bilimi ve Mühendisliği Bölümünde üçüncü sınıf öğrencisidir. İçten ve yumuşak huyludur.
+Ze Xie, Şin Bilim ve Teknoloji Üniversitesindeki (USTC) Yakışıklıların Saldırısı grubunun üyelerindendir. Malzeme Bilimi ve Mühendisliği Bölümünde üçüncü sınıf öğrencisidir. İçten ve yumuşak huyludur.
 
 ###### Doğum tarihi
 
@@ -91,7 +91,7 @@ Lidow Çağı, 7 Kasım 997
 
 178 cm
 
-###### Android yoldaşı
+###### Meka Kız
 
 Mona
 

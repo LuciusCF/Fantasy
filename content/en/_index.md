@@ -21,7 +21,7 @@ sections:
 
         - provider: youtube
           id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — Trailer for the Wang Clan of Shanghai Arc"
+          title: "Caelum Fantasy — Trailer for the Wang Family of Shanghai Arc"
 
         - provider: youtube
           id: "iH41ikZM4A0"

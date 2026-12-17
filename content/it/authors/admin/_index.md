@@ -10,7 +10,7 @@ weight: 30
 superuser: true
 
 # Role/position
-role: "Il Saggio del Centro"
+role: "Divino Centrale"
 
 # Organizations/Affiliations
 organizations:
@@ -83,11 +83,11 @@ gallery:
     title: "Abito celeste"
 ---
 
-Lucius Caelum è un giovane rampollo della famiglia Caelum del Jiangnan. Calmo e padrone di sé, non lascia trasparire né gioia né collera. La sua nascita è avvolta nel mistero.
+Lucius Caelum è un giovane rampollo della Famiglia Caelum del Jiangnan. Calmo e padrone di sé, non lascia trasparire né gioia né collera. La sua nascita è avvolta nel mistero.
 
 ###### Data di nascita
 
-18 febbraio dell’anno 990 dell’era di Lidow
+18 febbraio dell’anno 990 dell’Era Lidow
 
 ###### Altezza
 

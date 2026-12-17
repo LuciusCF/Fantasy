@@ -6,11 +6,11 @@ weight: 50
 superuser: false
 
 # Role/position
-role: "A Demônia do Leste"
+role: "Demônio do Leste"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clã Wang de Xangai"
+- name: "Família Wang de Xangai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -86,11 +86,11 @@ gallery:
     title: "Traje de atiradora de elite"
 ---
 
-Xinjie Wang é a filha caçula do clã Wang de Xangai, uma das famílias mais ricas de Shina. Esperta e travessa, transita entre o bem e o mal. Por trás do ar inocente e sonhador, esconde uma mente extremamente calculista.
+Xinjie Wang é a filha caçula da Família Wang de Xangai, uma das famílias mais ricas de Shina. Esperta e travessa, transita entre o bem e o mal. Por trás do ar inocente e sonhador, esconde uma mente extremamente calculista.
 
 ###### Data de nascimento
 
-14 de julho do ano 1000 da Era de Lidow
+14 de julho do ano 1000 da Era Lidow
 
 ###### Altura
 

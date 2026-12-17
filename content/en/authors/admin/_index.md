@@ -10,7 +10,7 @@ weight: 30
 superuser: true
 
 # Role/position
-role: "The Sage of the Center"
+role: "Central Godlike"
 
 # Organizations/Affiliations
 organizations:
@@ -83,7 +83,7 @@ gallery:
     title: "Sky outfit"
 ---
 
-Lucius Caelum is a young scion of Jiangnan’s Caelum family. Calm and collected, he rarely lets joy or anger show. The circumstances of his birth remain a mystery.
+Lucius Caelum is a young scion of Jiangnan’s Caelum Family. Calm and collected, he rarely lets joy or anger show. The circumstances of his birth remain a mystery.
 
 ###### Date of birth
 

@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Commandant dans la région militaire du Nord"
+role: "Major dans la Région militaire du Nord"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Commandant dans la région militaire du Nord"
+bio: "Major dans la Région militaire du Nord"
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Grande tenue de l’armée du Nord"
 ---
 
-Luntai Zhang est le fils unique de Jianwei Zhang, commandant en chef de la région militaire du Nord. Il a précédé Ying Yun auprès de leur maître commun. Déjà commandant dans l’armée du Nord malgré son jeune âge, il passe dans les rangs pour une étoile montante.
+Luntai Zhang est le fils unique de Jianwei Zhang, commandant en chef de la Région militaire du Nord. Il a précédé Ying Yun auprès de leur maître commun. Déjà major dans l’Armée du Nord malgré son jeune âge, il passe dans les rangs pour une étoile montante.
 
 ###### Date de naissance
 
-16 juillet de l’an 992 de l’ère de Lidow
+16 juillet de l’an 992 de l’Ère Lidow
 
 ###### Taille
 

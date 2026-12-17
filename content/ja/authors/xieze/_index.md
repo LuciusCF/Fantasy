@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "「進撃のイケメン軍団」の一員"
+role: "「進撃のイケメン団」の一員"
 
 # Organizations/Affiliations
 organizations:
-- name: "上国科学技術大学「進撃のイケメン軍団」"
+- name: "上国科学技術大学（USTC）「進撃のイケメン団」"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "「進撃のイケメン軍団」の一員"
+bio: "「進撃のイケメン団」の一員"
 
 
 #interests:
@@ -78,10 +78,10 @@ gallery:
     title: "謝沢"
 
   - path: "image/people/xieze/mona.webp"
-    title: "美娜"
+    title: "モナ"
 ---
 
-上国科学技術大学の「進撃のイケメン軍団」の一員。材料科学工学科の三年生で、誠実で心優しい青年だ。
+上国科学技術大学（USTC）の「進撃のイケメン団」の一員。材料科学工学科の三年生で、誠実で心優しい青年だ。
 
 ###### 生年月日
 
@@ -93,6 +93,6 @@ gallery:
 
 ###### 機械姫
 
-美娜
+モナ
 
 {{< character_gallery >}}

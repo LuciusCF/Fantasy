@@ -10,7 +10,7 @@ role: "꽃집에서 아르바이트하는 소녀"
 
 # Organizations/Affiliations
 organizations:
-- name: "남항 특별행정구"
+- name: "남항특별행정구"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -70,6 +70,6 @@ user_groups:
 - southport
 ---
 
-왕소영은 남항 특별행정구에 사는 평범한 소녀다. 천광을 처음 만난 날부터 그에게 도움의 손길을 내밀었다.
+왕소영은 남항특별행정구에 사는 평범한 소녀다. 천광을 처음 만난 날부터 그에게 도움의 손길을 내밀었다.
 
 {{< character_gallery >}}

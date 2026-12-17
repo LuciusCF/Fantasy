@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "남두, 남쪽의 장난꾸러기"
+role: "남두"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "천광의 학교 후배로 ‘여자 제갈량’이라 불린다."
+bio: "천광의 학교 후배로 ‘여중제갈’이라 불린다."
 
 
 #interests:
@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "홍콩섬 사교계 명사 차림"
+    title: "항도 사교계 명사 차림"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "변호사 정장"
@@ -84,7 +84,7 @@ gallery:
     title: "이브닝드레스"
 ---
 
-천광의 학교 후배인 두완은 남편과 함께 남항 특별행정구에 정착해 지금은 전업주부로 지낸다. 두뇌가 비상해 ‘여자 제갈량’이라 불린다. 한편 성격이 별나 남을 놀리는 재미에 푹 빠져 사는 탓에 천광은 그녀에게 ‘남두’라는 별명을 붙였다. 그 미소 뒤에는 아무도 모르는 과거가 숨어 있다.
+천광의 학교 후배인 두완은 남편과 함께 남항특별행정구에 정착해 지금은 전업주부로 지낸다. 두뇌가 비상해 ‘여중제갈’이라 불린다. 한편 성격이 별나 남을 놀리는 재미에 푹 빠져 사는 탓에 천광은 그녀에게 ‘남두’라는 별명을 붙였다. 그 미소 뒤에는 아무도 모르는 과거가 숨어 있다.
 
 ###### 생년월일
 

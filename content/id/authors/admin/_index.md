@@ -10,7 +10,7 @@ weight: 30
 superuser: true
 
 # Role/position
-role: "Sang Bijak dari Tengah"
+role: "Sang Ilahi Tengah"
 
 # Organizations/Affiliations
 organizations:
@@ -83,7 +83,7 @@ gallery:
     title: "Busana langit"
 ---
 
-Lucius Caelum adalah putra keluarga Caelum dari wilayah Jiangnan. Ia tenang dan berkepala dingin. Sukar menebak dari wajahnya apakah ia sedang gembira atau marah. Asal-usulnya masih menjadi misteri.
+Lucius Caelum adalah putra Keluarga Caelum dari wilayah Jiangnan. Ia tenang dan berkepala dingin. Sukar menebak dari wajahnya apakah ia sedang gembira atau marah. Asal-usulnya masih menjadi misteri.
 
 ###### Tanggal lahir
 

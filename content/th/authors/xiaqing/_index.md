@@ -1,16 +1,16 @@
 ---
 # Display name
-title: "เซี่ยฉิง"
+title: "ฉิง คิมหันต์"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "สาวใช้ชั้นยอดในชุดแดง"
+role: "เมดชั้นยอดชุดแดง"
 
 # Organizations/Affiliations
 organizations:
-- name: "ตระกูลหวังแห่งเซี่ยงไฮ้"
+- name: "ตระกูลหวังแห่งฮู่ซ่าง"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,14 +75,14 @@ avatar_path: "image/people/xiaqing/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xiaqing/maid-suit.webp"
-    title: "เครื่องแบบสีแดงของสาวใช้ชั้นยอด"
+    title: "ชุดเมดชั้นยอดชุดแดง"
 ---
 
-เซี่ยฉิงเป็นหนึ่งในสี่สาวใช้ชั้นยอดของตระกูลหวังแห่งเซี่ยงไฮ้ เธอเคร่งครัดและละเอียดรอบคอบ ไม่เคยมองข้ามแม้แต่รายละเอียดเล็กน้อย
+ฉิง คิมหันต์เป็นหนึ่งในสี่เมดชั้นยอดชุดแดงของตระกูลหวังแห่งฮู่ซ่าง เธอเคร่งครัดและละเอียดรอบคอบ ไม่เคยมองข้ามแม้แต่รายละเอียดเล็กน้อย
 
 ###### วันเกิด
 
-6 มีนาคม ปีที่ 998 แห่งศักราชลิโดว์
+6 มีนาคม ปีที่ 998 แห่งศักราชแสงเงา
 
 ###### ส่วนสูง
 

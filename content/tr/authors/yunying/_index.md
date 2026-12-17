@@ -81,7 +81,7 @@ gallery:
     title: "Sivil kıyafet"
 ---
 
-Ying Yun, Shina’nın Güneydoğu Askerî Bölgesi özel kuvvetlerine bağlı Kartal Timi’nde yüzbaşıdır. Güneydoğu Ordusu komutanının emriyle kayıp bir savaş başlığını araştırmak için Batı Metropolü’ne gider ve kendini dünyayı sarsacak bir komplonun içinde bulur.
+Ying Yun, Şin’in Güneydoğu Askerî Bölgesi özel kuvvetlerine bağlı Kartal Timi’nde yüzbaşıdır. Güneydoğu Ordusu komutanının emriyle kayıp bir savaş başlığını araştırmak için Batı Metropolü’ne gider ve kendini dünyayı sarsacak bir komplonun içinde bulur.
 
 ###### Doğum tarihi
 

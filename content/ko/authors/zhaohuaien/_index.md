@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "내무부 장관 부관"
+role: "내무부 부장 부관"
 
 # Organizations/Affiliations
 organizations:
@@ -78,10 +78,10 @@ gallery:
     title: "내무부 제복"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "황도군 예복"
+    title: "제도군 예복"
 ---
 
-조회은은 어릴 때부터 조안의 보좌역이 되도록 훈련받으며 그녀와 함께 자랐다. 지금은 내무부 장관 부관으로서 조안의 든든한 오른팔이다. 충성심이 각별해 자신이 모시는 조 아가씨를 위해서라면 언제든 불길 속으로 뛰어들 사람이다.
+조회은은 어릴 때부터 조안의 보좌역이 되도록 훈련받으며 그녀와 함께 자랐다. 지금은 내무부 부장 부관으로서 조안의 든든한 오른팔이다. 충성심이 각별해 자신이 모시는 조 아가씨를 위해서라면 언제든 불길 속으로 뛰어들 사람이다.
 
 ###### 생년월일
 

@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Güneyin Şakacısı"
+role: "Güney Muzibi"
 
 # Organizations/Affiliations
 organizations:
@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "Hong Kong sosyetesine özgü kıyafet"
+    title: "Güney Kong Adası sosyetesine özgü kıyafet"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "Avukat takımı"
@@ -84,7 +84,7 @@ gallery:
     title: "Gece elbisesi"
 ---
 
-Wan Dou, Lucius Caelum ile aynı okulda ondan daha alt bir sınıfta okumuştur. Eşiyle birlikte Southport Özel İdari Bölgesi’ne yerleşmiş, şimdi ev hanımı olmuştur. Üstün zekâsıyla “Kadın Zhuge Liang” diye ün salmıştır. Tuhaf huyları vardır ve insanlara takılmaya bayılır. Bu yüzden Lucius Caelum ona Güneyin Şakacısı der. Gülümsemesinin ardında kimsenin bilmediği bir geçmiş saklıdır.
+Wan Dou, Lucius Caelum ile aynı okulda ondan daha alt bir sınıfta okumuştur. Eşiyle birlikte Güney Kong Özel İdari Bölgesi’ne yerleşmiş, şimdi ev hanımı olmuştur. Üstün zekâsıyla “Kadın Zhuge Liang” diye ün salmıştır. Tuhaf huyları vardır ve insanlara takılmaya bayılır. Bu yüzden Lucius Caelum ona Güney Muzibi der. Gülümsemesinin ardında kimsenin bilmediği bir geçmiş saklıdır.
 
 ###### Doğum tarihi
 

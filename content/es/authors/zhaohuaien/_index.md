@@ -78,14 +78,14 @@ gallery:
     title: "Uniforme del Ministerio del Interior"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "Uniforme de gala del Ejército de la Capital Imperial"
+    title: "Uniforme de gala del Ejército de la Capital"
 ---
 
 Huai’en Zhao creció junto a An Zhao y desde niño lo prepararon para ser su mano derecha. Hoy es ayudante de campo de la ministra del Interior y su colaborador de confianza. Su lealtad a la señorita Zhao es tal que se lanzaría al fuego por ella sin dudarlo.
 
 ###### Fecha de nacimiento
 
-15 de agosto del año 989 de la era de Lidow
+15 de agosto del año 989 de la Era Lidow
 
 ###### Estatura
 

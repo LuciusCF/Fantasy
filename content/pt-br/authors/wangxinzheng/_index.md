@@ -6,16 +6,16 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Filho mais velho do clã Wang de Xangai"
+role: "Primeiro Jovem Mestre da Família Wang de Xangai"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clã Wang de Xangai"
+- name: "Família Wang de Xangai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "Filho mais velho do clã Wang de Xangai"
+bio: "Primeiro Jovem Mestre da Família Wang de Xangai"
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Terno de três peças"
 ---
 
-Xinzheng Wang é o patriarca do clã Wang de Xangai, uma das famílias mais ricas de Shina, e irmão mais velho de Xinjie Wang. Bonito e de modos refinados, sabe agir com uma firmeza implacável que faz seus subordinados tremerem de medo.
+Xinzheng Wang é o patriarca da Família Wang de Xangai, uma das famílias mais ricas de Shina, e irmão mais velho de Xinjie Wang. Bonito e de modos refinados, sabe agir com uma firmeza implacável que faz seus subordinados tremerem de medo.
 
 ###### Data de nascimento
 
-6 de maio do ano 985 da Era de Lidow
+6 de maio do ano 985 da Era Lidow
 
 ###### Altura
 

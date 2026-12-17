@@ -1,6 +1,6 @@
 ---
 # Display name
-title: "Qing Xia"
+title: "Qing Summer"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
@@ -10,7 +10,7 @@ role: "Pelayan elite berbaju merah"
 
 # Organizations/Affiliations
 organizations:
-- name: "Klan Wang dari Shanghai"
+- name: "Keluarga Wang Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -78,7 +78,7 @@ gallery:
     title: "Seragam merah pelayan elite"
 ---
 
-Qing Xia adalah satu dari empat pelayan elite klan Wang dari Shanghai. Ia disiplin dan begitu teliti hingga tak ada satu detail pun yang luput dari perhatiannya.
+Qing Summer adalah satu dari empat pelayan elite Keluarga Wang Shanghai. Ia disiplin dan begitu teliti hingga tak ada satu detail pun yang luput dari perhatiannya.
 
 ###### Tanggal lahir
 

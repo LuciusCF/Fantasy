@@ -69,11 +69,11 @@ user_groups:
 - xijing
 ---
 
-Junxiu llegó sin rumbo a las tierras del oeste. Lucius Caelum la rescató en el lugar de un atentado terrorista en la Metrópolis del Oeste. Nayi la acogió después y la joven pasó a trabajar como doncella en su residencia.
+Junxiu llegó sin rumbo a las tierras del oeste. Lucius Caelum la rescató en el lugar de un atentado terrorista en la Metrópoli del Oeste. Nayi la acogió después y la joven pasó a trabajar como doncella en su residencia.
 
 ###### Fecha de nacimiento
 
-13 de mayo del año 1001 de la era de Lidow
+13 de mayo del año 1001 de la Era Lidow
 
 ###### Estatura
 

@@ -21,7 +21,7 @@ sections:
 
         - provider: youtube
           id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — Tráiler del arco del clan Wang de Shanghái"
+          title: "Caelum Fantasy — Tráiler del arco de la Familia Wang de Shanghái"
 
         - provider: youtube
           id: "iH41ikZM4A0"

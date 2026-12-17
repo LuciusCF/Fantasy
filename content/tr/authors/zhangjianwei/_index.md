@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Shina generali ve Kuzey Askerî Bölgesi Başkomutanı"
+role: "Şin orgenerali ve Kuzey Askerî Bölgesi Başkomutanı"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Shina’nın Kuzey Askerî Bölgesi Başkomutanı."
+bio: "Şin’in Kuzey Askerî Bölgesi Başkomutanı."
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "Kuzey Ordusu tören üniforması"
 ---
 
-General Jianwei Zhang, Kuzey Askerî Bölgesi’nin başkomutanıdır. Güneydoğu Askerî Bölgesi’nden Hu Lin ile hem eski sınıf arkadaşı hem de yılların silah arkadaşıdır.
+Orgeneral Jianwei Zhang, Kuzey Askerî Bölgesi’nin başkomutanıdır. Güneydoğu Askerî Bölgesi’nden Hu Lin ile hem eski sınıf arkadaşı hem de yılların silah arkadaşıdır.
 
 ###### Doğum tarihi
 

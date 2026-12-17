@@ -18,7 +18,7 @@ gallery_groups:
 
   # image/home/sky-palace.webp (HTTP 404)
   - path: "image/home/sky-palace-five-supremes.webp"
-    title: "วังสวรรค์"
+    title: "5 ยอดฝีมือหน้าวังสวรรค์"
 
 - title: "การออกแบบสถาปัตยกรรม"
   items: []
@@ -27,7 +27,7 @@ gallery_groups:
   items: 
 
   - path: "image/gallery/weapon/heart-sword.png"
-    title: "กระบี่แห่งใจ"
+    title: "กระบี่หทัย"
 
 - title: "การออกแบบเทคโนโลยี"
   items: []
@@ -39,4 +39,4 @@ gallery_groups:
   items: []
 ---
 
-รวมภาพออกแบบศิลป์ของ Caelum 5 Supremes
+รวมภาพออกแบบศิลป์ของ Caelum Fantasy

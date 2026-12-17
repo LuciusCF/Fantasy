@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Aide to the Minister of Internal Affairs"
+role: "Adjutant to the Minister of Internal Affairs"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "An Zhao’s aide."
+bio: "An Zhao’s adjutant."
 
 
 #interests:
@@ -78,10 +78,10 @@ gallery:
     title: "Ministry of Internal Affairs uniform"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "Imperial Capital Army dress uniform"
+    title: "Capital Army dress uniform"
 ---
 
-Huai’en Zhao grew up alongside An Zhao and was trained from childhood to be her right hand. Today he serves as aide to the Minister of Internal Affairs and is her most trusted assistant. Utterly devoted to Lady Zhao, he would walk through fire for her.
+Huai’en Zhao grew up alongside An Zhao and was trained from childhood to be her right hand. Today he serves as adjutant to the Minister of Internal Affairs and is her most trusted assistant. Utterly devoted to Young Miss Zhao, he would walk through fire for her.
 
 ###### Date of birth
 

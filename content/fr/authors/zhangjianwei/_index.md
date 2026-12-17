@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Général de Shina et commandant en chef de la région militaire du Nord"
+role: "Général de Shine et commandant en chef de la Région militaire du Nord"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Commandant en chef de la région militaire du Nord de Shina."
+bio: "Commandant en chef de la Région militaire du Nord de Shine."
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Grande tenue de l’armée du Nord"
 ---
 
-Le général Jianwei Zhang commande la région militaire du Nord. Hu Lin, de la région militaire du Sud-Est, est à la fois son ancien camarade de classe et son compagnon d’armes de longue date.
+Le général Jianwei Zhang commande la Région militaire du Nord. Hu Lin, de la Région militaire du Sud-Est, est à la fois son ancien camarade de classe et son compagnon d’armes de longue date.
 
 ###### Date de naissance
 
-21 janvier de l’an 968 de l’ère de Lidow
+21 janvier de l’an 968 de l’Ère Lidow
 
 ###### Taille
 

@@ -6,11 +6,11 @@ weight: 40
 superuser: false
 
 # Role/position
-role: "L’Orgogliosa del Nord"
+role: "Orgoglio del Nord"
 
 # Organizations/Affiliations
 organizations:
-- name: "Ministero centrale dell’Interno"
+- name: "Ministero centrale degli Affari Interni"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -83,11 +83,11 @@ gallery:
     title: "Abito celeste"
 ---
 
-An Zhao è l’unica figlia della quinta generazione della famiglia Zhao e dirige il Ministero centrale dell’Interno. Di un orgoglio senza pari, ritiene ben pochi alla propria altezza. Competitiva per natura, ambisce a primeggiare in tutto e vede in Lucius Caelum il rivale di tutta una vita.
+An Zhao è l’unica figlia della quinta generazione della famiglia Zhao e dirige il Ministero centrale degli Affari Interni. Di un orgoglio senza pari, ritiene ben pochi alla propria altezza. Competitiva per natura, ambisce a primeggiare in tutto e vede in Lucius Caelum il rivale di tutta una vita.
 
 ###### Data di nascita
 
-18 febbraio dell’anno 990 dell’era di Lidow
+18 febbraio dell’anno 990 dell’Era Lidow
 
 ###### Altezza
 

@@ -21,7 +21,7 @@ sections:
 
         - provider: youtube
           id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — Trailer kisah klan Wang dari Shanghai"
+          title: "Caelum Fantasy — Trailer kisah Keluarga Wang Shanghai"
 
         - provider: youtube
           id: "iH41ikZM4A0"

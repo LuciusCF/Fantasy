@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "上国の上将、東南軍区総司令官"
+role: "上国の大将、東南軍区総司令官"
 
 # Organizations/Affiliations
 organizations:
@@ -78,7 +78,7 @@ gallery:
     title: "東南軍の礼装"
 ---
 
-林虎上将は東南軍区の総司令官として、軍区内の全軍を統率する。地方で実権を握る軍人であり、雲英の父でもある。
+林虎大将は東南軍区の総司令官として、軍区内の全軍を統率する。地方で実権を握る軍人であり、雲英の父でもある。
 
 ###### 生年月日
 

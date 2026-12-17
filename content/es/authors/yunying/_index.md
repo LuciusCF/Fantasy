@@ -6,11 +6,11 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Capitana del Escuadrón Águila de las fuerzas especiales del Ejército del Sudeste"
+role: "Capitana del Escuadrón Águila de las fuerzas especiales del Ejército del Sureste"
 
 # Organizations/Affiliations
 organizations:
-- name: "Región Militar del Sudeste"
+- name: "Región Militar del Sureste"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,17 +75,17 @@ avatar_path: "image/people/yunying/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/yunying/military-suit.webp"
-    title: "Uniforme de gala del Ejército del Sudeste"
+    title: "Uniforme de gala del Ejército del Sureste"
 
   - path: "image/people/yunying/common-suit.webp"
     title: "Ropa de civil"
 ---
 
-Ying Yun es capitana del Escuadrón Águila de las fuerzas especiales de la Región Militar del Sudeste de Shina. Por orden del comandante del Ejército del Sudeste, viaja a la Metrópolis del Oeste a investigar la desaparición de una ojiva y se ve envuelta en una conspiración de proporciones insospechadas.
+Ying Yun es capitana del Escuadrón Águila de las fuerzas especiales de la Región Militar del Sureste de Shina. Por orden del comandante del Ejército del Sureste, viaja a la Metrópoli del Oeste a investigar la desaparición de una ojiva y se ve envuelta en una conspiración de proporciones insospechadas.
 
 ###### Fecha de nacimiento
 
-3 de agosto del año 992 de la era de Lidow
+3 de agosto del año 992 de la Era Lidow
 
 ###### Estatura
 

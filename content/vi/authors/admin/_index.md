@@ -1,6 +1,6 @@
 ---
 # Display name
-title: "Lucius Caelum"
+title: "Thiên Quang"
 weight: 30
 # Full Name (for SEO)
 #first_name: Nelson
@@ -14,7 +14,7 @@ role: "Trung Thần Thông"
 
 # Organizations/Affiliations
 organizations:
-  - name: "Gia tộc họ Thiên"
+  - name: "Thiên Chi Gia Tộc"
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
@@ -83,11 +83,11 @@ gallery:
     title: "Trang phục bầu trời"
 ---
 
-Lucius Caelum là công tử của gia tộc họ Thiên ở vùng Giang Nam. Anh trầm ổn, điềm tĩnh, vui giận đều không để lộ ra mặt. Thân thế của anh đến nay vẫn là một bí ẩn.
+Thiên Quang là công tử của Thiên Chi Gia Tộc ở vùng Giang Nam. Anh trầm ổn, điềm tĩnh, vui giận đều không để lộ ra mặt. Thân thế của anh đến nay vẫn là một bí ẩn.
 
 ###### Ngày sinh
 
-Ngày 18 tháng 2 năm 990 theo lịch Quang Ảnh
+Ngày 18 tháng 2 năm 990 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

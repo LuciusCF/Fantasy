@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Si Usil dari Selatan"
+role: "Si Usil Selatan"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Adik kelas Lucius Caelum yang dijuluki “Zhuge Liang versi perempuan”."
+bio: "Adik kelas Lucius Caelum yang dijuluki “Zhuge Liang Wanita”."
 
 
 #interests:
@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "Busana sosialita Hong Kong"
+    title: "Busana sosialita Pulau Kong Selatan"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "Setelan pengacara"
@@ -84,7 +84,7 @@ gallery:
     title: "Gaun malam"
 ---
 
-Wan Dou adalah adik kelas Lucius Caelum. Kini ia menetap bersama suaminya di Daerah Administratif Khusus Southport dan menjadi ibu rumah tangga. Kecerdasannya yang luar biasa membuatnya dijuluki “Zhuge Liang versi perempuan”. Tingkahnya nyentrik dan ia gemar menggoda orang, sehingga Lucius Caelum menjulukinya Si Usil dari Selatan. Di balik senyumnya tersimpan masa lalu yang tak diketahui siapa pun.
+Wan Dou adalah adik kelas Lucius Caelum. Kini ia menetap bersama suaminya di Daerah Administratif Khusus Kong Selatan dan menjadi ibu rumah tangga. Kecerdasannya yang luar biasa membuatnya dijuluki “Zhuge Liang Wanita”. Tingkahnya nyentrik dan ia gemar menggoda orang, sehingga Lucius Caelum menjulukinya Si Usil Selatan. Di balik senyumnya tersimpan masa lalu yang tak diketahui siapa pun.
 
 ###### Tanggal lahir
 

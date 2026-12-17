@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "上国の上将、北方軍区総司令官"
+role: "上国の大将、北方軍区総司令官"
 
 # Organizations/Affiliations
 organizations:
@@ -78,7 +78,7 @@ gallery:
     title: "北方軍の礼装"
 ---
 
-張剣偉上将は北方軍区の総司令官。東南軍区の林虎とは、かつての学友であり、長年の戦友でもある。
+張剣偉大将は北方軍区の総司令官。東南軍区の林虎とは、かつての学友であり、長年の戦友でもある。
 
 ###### 生年月日
 

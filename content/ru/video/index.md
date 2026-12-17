@@ -30,7 +30,7 @@ video_groups:
 
   - provider: youtube
     id: "mzI0zVg93Q4"
-    title: "Caelum Fantasy — Трейлер арки «Шанхайский клан Ван»"
+    title: "Caelum Fantasy — Трейлер арки «Семья Ван из Хушана»"
     description: ""
 
 - title: "Музыкальные клипы о персонажах"

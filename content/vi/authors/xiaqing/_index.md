@@ -6,11 +6,11 @@ weight: 40
 superuser: false
 
 # Role/position
-role: "Nữ hầu tinh nhuệ áo đỏ"
+role: "Nữ hầu tinh anh áo đỏ"
 
 # Organizations/Affiliations
 organizations:
-- name: "Vương gia Thượng Hải"
+- name: "Vương Gia Hỗ Thượng"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,14 +75,14 @@ avatar_path: "image/people/xiaqing/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xiaqing/maid-suit.webp"
-    title: "Đồng phục đỏ của nữ hầu tinh nhuệ"
+    title: "Trang phục nữ hầu tinh anh áo đỏ"
 ---
 
-Hạ Tình là một trong bốn nữ hầu tinh nhuệ của Vương gia Thượng Hải. Cô nghiêm cẩn, tỉ mỉ, làm việc gì cũng không để sót dù chỉ một chi tiết nhỏ.
+Hạ Tình là một trong bốn nữ hầu tinh anh áo đỏ của Vương Gia Hỗ Thượng. Cô nghiêm cẩn, tỉ mỉ, làm việc gì cũng không để sót dù chỉ một chi tiết nhỏ.
 
 ###### Ngày sinh
 
-Ngày 6 tháng 3 năm 998 theo lịch Quang Ảnh
+Ngày 6 tháng 3 năm 998 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

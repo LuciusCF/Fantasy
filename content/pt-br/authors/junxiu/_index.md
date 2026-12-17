@@ -73,7 +73,7 @@ Depois de vagar até as terras do oeste, Junxiu foi salva por Lucius Caelum no l
 
 ###### Data de nascimento
 
-13 de maio do ano 1001 da Era de Lidow
+13 de maio do ano 1001 da Era Lidow
 
 ###### Altura
 

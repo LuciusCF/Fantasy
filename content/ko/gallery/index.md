@@ -18,7 +18,7 @@ gallery_groups:
 
   # image/home/sky-palace.webp (HTTP 404)
   - path: "image/home/sky-palace-five-supremes.webp"
-    title: "하늘 궁전"
+    title: "하늘 궁전 앞의 5절"
 
 - title: "건축 설정"
   items: []
@@ -39,4 +39,4 @@ gallery_groups:
   items: []
 ---
 
-《Caelum 5 Supremes》 미술 설정집
+《Caelum Fantasy》 미술 설정집

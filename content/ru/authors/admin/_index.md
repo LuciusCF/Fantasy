@@ -1,6 +1,6 @@
 ---
 # Display name
-title: "Тянь Гуан"
+title: "Тяньгуан"
 weight: 30
 # Full Name (for SEO)
 #first_name: Nelson
@@ -10,11 +10,11 @@ weight: 30
 superuser: true
 
 # Role/position
-role: "Мудрец Центра"
+role: "Срединный Богоподобный"
 
 # Organizations/Affiliations
 organizations:
-  - name: "Семья Тянь"
+  - name: "Семья Тянь (Дом Caelum)"
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
@@ -83,7 +83,7 @@ gallery:
     title: "Небесный наряд"
 ---
 
-Тянь Гуан — молодой отпрыск семьи Тянь из Цзяннани. Спокойный и невозмутимый, он не выдаёт ни радости, ни гнева. Обстоятельства его рождения окутаны тайной.
+Тяньгуан — молодой отпрыск Семьи Тянь из Цзяннани. Спокойный и невозмутимый, он не выдаёт ни радости, ни гнева. Обстоятельства его рождения окутаны тайной.
 
 ###### Дата рождения
 

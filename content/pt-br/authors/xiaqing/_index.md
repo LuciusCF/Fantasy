@@ -1,16 +1,16 @@
 ---
 # Display name
-title: "Qing Xia"
+title: "Qing Verão"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Criada de elite de vermelho"
+role: "Criada de elite vestida de vermelho"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clã Wang de Xangai"
+- name: "Família Wang de Xangai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,14 +75,14 @@ avatar_path: "image/people/xiaqing/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xiaqing/maid-suit.webp"
-    title: "Uniforme vermelho das criadas de elite"
+    title: "Uniforme das criadas de elite vestidas de vermelho"
 ---
 
-Qing Xia é uma das quatro criadas de elite do clã Wang de Xangai. Rigorosa e dedicada, não deixa passar o menor detalhe.
+Qing Verão é uma das quatro criadas de elite da Família Wang de Xangai. Rigorosa e dedicada, não deixa passar o menor detalhe.
 
 ###### Data de nascimento
 
-6 de março do ano 998 da Era de Lidow
+6 de março do ano 998 da Era Lidow
 
 ###### Altura
 

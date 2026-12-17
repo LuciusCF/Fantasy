@@ -78,12 +78,12 @@ gallery:
     title: "White dress"
 
   - path: "image/people/tongtong/threepoints.webp"
-    title: "Three Dots, her guardian spirit"
+    title: "Sandian, her Guardian Spirit"
 ---
 
 No one knows where the painter Tongtong comes from. She appears in the world under different identities, each time with a new face and temperament, leaving enigmatic paintings in her wake. She and Lucius Caelum seem to share a bond. Every one of her paintings offers him a new insight.
 
-The tiny white cat perched on Tongtong’s head is her guardian spirit, Three Dots.
+The tiny white cat perched on Tongtong’s head is her Guardian Spirit, Sandian.
 
 ###### Date of birth
 
@@ -93,8 +93,8 @@ Unknown
 
 163 cm
 
-###### Guardian spirit
+###### Guardian Spirit
 
-Three Dots
+Sandian
 
 {{< character_gallery >}}

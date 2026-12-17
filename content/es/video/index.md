@@ -30,7 +30,7 @@ video_groups:
 
   - provider: youtube
     id: "mzI0zVg93Q4"
-    title: "Caelum Fantasy — Tráiler del arco del clan Wang de Shanghái"
+    title: "Caelum Fantasy — Tráiler del arco de la Familia Wang de Shanghái"
     description: ""
 
 - title: "Videos musicales de los personajes"

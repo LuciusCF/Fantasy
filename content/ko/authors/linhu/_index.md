@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "상국 상장 겸 동남군구 총사령관"
+role: "상국 대장 겸 동남군구 총사령관"
 
 # Organizations/Affiliations
 organizations:
@@ -78,7 +78,7 @@ gallery:
     title: "동남군 예복"
 ---
 
-임호 상장은 동남군구 총사령관으로서 군구 내 모든 부대를 통솔한다. 지방에서 실권을 쥔 군인이자 운영의 아버지다.
+임호 대장은 동남군구 총사령관으로서 군구 내 모든 부대를 통솔한다. 지방에서 실권을 쥔 군인이자 운영의 아버지다.
 
 ###### 생년월일
 

@@ -18,7 +18,7 @@ gallery_groups:
 
   # image/home/sky-palace.webp (HTTP 404)
   - path: "image/home/sky-palace-five-supremes.webp"
-    title: "Небесный дворец"
+    title: "5 Непревзойдённых перед Небесным дворцом"
 
 - title: "Архитектура"
   items: []
@@ -39,4 +39,4 @@ gallery_groups:
   items: []
 ---
 
-Альбом иллюстраций и эскизов «Caelum 5 Supremes»
+Альбом иллюстраций и эскизов «Caelum Fantasy»

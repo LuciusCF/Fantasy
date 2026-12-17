@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Sang Hati Murni dari Barat"
+role: "Sang Suci Barat"
 
 # Organizations/Affiliations
 organizations:
@@ -80,7 +80,7 @@ gallery:
     title: "Busana adat"
 ---
 
-Nayi adalah putri tunggal Nakar Khan, kepala suku Xi, sekaligus sahabat karib Lucius Caelum. Berkat kepiawaiannya dalam bermusik, ia sudah lama mendapat julukan “Dewi Musik di Dunia Manusia”.
+Nayi adalah putri tunggal Nakar Khan, Kepala Suku Bangsa Barat, sekaligus sahabat karib Lucius Caelum. Berkat kepiawaiannya dalam bermusik, ia sudah lama mendapat julukan “Dewi Musik di Dunia Fana”.
 
 ###### Tanggal lahir
 

@@ -6,15 +6,15 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Generale di Shina e comandante in capo della Regione militare del Nord"
+role: "Generale di Sina e Comandante in Capo della Regione Militare del Nord"
 
 # Organizations/Affiliations
 organizations:
-- name: "Regione militare del Nord"
+- name: "Regione Militare del Nord"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Comandante in capo della Regione militare del Nord di Shina."
+bio: "Comandante in Capo della Regione Militare del Nord di Sina."
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Alta uniforme dell’Esercito del Nord"
 ---
 
-Il generale Jianwei Zhang è il comandante in capo della Regione militare del Nord. Lui e Hu Lin, della Regione militare del Sud-Est, sono vecchi compagni di scuola e di armi.
+Il generale Jianwei Zhang è il comandante in capo della Regione Militare del Nord. Lui e Hu Lin, della Regione Militare del Sud-Est, sono vecchi compagni di scuola e di armi.
 
 ###### Data di nascita
 
-21 gennaio dell’anno 968 dell’era di Lidow
+21 gennaio dell’anno 968 dell’Era Lidow
 
 ###### Altezza
 

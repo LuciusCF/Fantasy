@@ -14,7 +14,7 @@ role: "중신통"
 
 # Organizations/Affiliations
 organizations:
-  - name: "천씨 가문"
+  - name: "천지 가문"
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
@@ -83,7 +83,7 @@ gallery:
     title: "하늘 의상"
 ---
 
-천광은 강남 지방 천씨 가문의 공자다. 침착하고 냉철해 좀처럼 속내를 드러내지 않는다. 그의 출생은 수수께끼에 싸여 있다.
+천광은 강남 지방 천지 가문의 공자다. 침착하고 냉철해 좀처럼 속내를 드러내지 않는다. 그의 출생은 수수께끼에 싸여 있다.
 
 ###### 생년월일
 

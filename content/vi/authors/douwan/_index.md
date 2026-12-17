@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Đàn em cùng trường của Lucius Caelum, được mệnh danh là “Nữ trung Gia Cát”."
+bio: "Học muội của Thiên Quang, được mệnh danh là “Nữ Trung Gia Cát”."
 
 
 #interests:
@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "Trang phục tiểu thư Hồng Kông"
+    title: "Trang phục tiểu thư Cảng Đảo"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "Trang phục luật sư"
@@ -84,11 +84,11 @@ gallery:
     title: "Váy dạ tiệc"
 ---
 
-Đậu Uyển là đàn em cùng trường của Lucius Caelum. Cô cùng chồng định cư tại Đặc khu hành chính Nam Cảng và hiện ở nhà làm nội trợ. Thông minh xuất chúng, cô được mệnh danh là “Nữ trung Gia Cát”. Tính tình cô lại khác người, lấy việc trêu chọc người khác làm vui nên Lucius Caelum gọi cô là Nam Đậu. Sau nụ cười ấy là cả một quá khứ không ai hay biết.
+Đậu Uyển là học muội của Thiên Quang. Cô cùng chồng định cư tại Đặc khu hành chính Nam Cảng và hiện ở nhà làm nội trợ. Thông minh xuất chúng, cô được mệnh danh là “Nữ Trung Gia Cát”. Tính tình cô lại khác người, lấy việc trêu chọc người khác làm vui nên Thiên Quang gọi cô là Nam Đậu. Sau nụ cười ấy là cả một quá khứ không ai hay biết.
 
 ###### Ngày sinh
 
-Ngày 26 tháng 6 năm 991 theo lịch Quang Ảnh
+Ngày 26 tháng 6 năm 991 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

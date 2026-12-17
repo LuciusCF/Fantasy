@@ -6,11 +6,11 @@ weight: 50
 superuser: false
 
 # Role/position
-role: "동마, 동쪽의 마녀"
+role: "동마"
 
 # Organizations/Affiliations
 organizations:
-- name: "상하이 왕씨 가문"
+- name: "호상 왕가"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -86,7 +86,7 @@ gallery:
     title: "저격수 복장"
 ---
 
-왕심결은 상국의 손꼽히는 부호인 상하이 왕씨 가문의 막내딸이다. 영리하고 엉뚱한 장난꾸러기로 선과 악의 경계를 오간다. 천진난만한 모습 뒤에 치밀한 속셈을 숨기고 있다.
+왕심결은 상국의 손꼽히는 부호인 호상 왕가의 막내딸이다. 영리하고 엉뚱한 장난꾸러기로 선과 악의 경계를 오간다. 천진난만한 모습 뒤에 치밀한 속셈을 숨기고 있다.
 
 ###### 생년월일
 

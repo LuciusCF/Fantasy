@@ -6,16 +6,16 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Đại công tử Vương gia Thượng Hải"
+role: "Đại công tử Vương Gia Hỗ Thượng"
 
 # Organizations/Affiliations
 organizations:
-- name: "Vương gia Thượng Hải"
+- name: "Vương Gia Hỗ Thượng"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "Đại công tử Vương gia Thượng Hải"
+bio: "Đại công tử Vương Gia Hỗ Thượng"
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Bộ com lê ba món"
 ---
 
-Vương Tâm Chính là gia chủ Vương gia Thượng Hải, một trong những gia tộc giàu có nhất Thượng Quốc, đồng thời là anh trai của Vương Tâm Khiết. Vẻ ngoài tuấn tú, nho nhã của anh che giấu lối hành sự quyết liệt đến mức khiến thuộc hạ khiếp sợ.
+Vương Tâm Chính là gia chủ Vương Gia Hỗ Thượng, một trong những gia tộc giàu có nhất Thượng Quốc, đồng thời là anh trai của Vương Tâm Khiết. Vẻ ngoài tuấn tú, nho nhã của anh che giấu lối hành sự quyết liệt đến mức khiến thuộc hạ khiếp sợ.
 
 ###### Ngày sinh
 
-Ngày 6 tháng 5 năm 985 theo lịch Quang Ảnh
+Ngày 6 tháng 5 năm 985 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

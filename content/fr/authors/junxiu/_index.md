@@ -73,7 +73,7 @@ L’errance a conduit Junxiu dans les terres de l’Ouest. Lucius Caelum lui a s
 
 ###### Date de naissance
 
-13 mai de l’an 1001 de l’ère de Lidow
+13 mai de l’an 1001 de l’Ère Lidow
 
 ###### Taille
 

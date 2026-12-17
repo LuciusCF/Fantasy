@@ -1,16 +1,16 @@
 ---
 # Display name
-title: "Qing Xia"
+title: "Qing Sommer"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Elite-Zofe in Rot"
+role: "Elite-Dienstmädchen in Rot"
 
 # Organizations/Affiliations
 organizations:
-- name: "Wang-Clan von Shanghai"
+- name: "Familie Wang von Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,10 +75,10 @@ avatar_path: "image/people/xiaqing/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xiaqing/maid-suit.webp"
-    title: "Rote Uniform der Elite-Zofen"
+    title: "Rote Uniform der Elite-Dienstmädchen"
 ---
 
-Qing Xia ist eine der vier Elite-Zofen des Wang-Clans von Shanghai. Sie arbeitet so gewissenhaft und sorgfältig, dass ihr nicht die kleinste Einzelheit entgeht.
+Qing Sommer ist eines der vier Elite-Dienstmädchen der Familie Wang von Shanghai. Sie arbeitet so gewissenhaft und sorgfältig, dass ihr nicht die kleinste Einzelheit entgeht.
 
 ###### Geburtsdatum
 

@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Integrante dos Galãs em Ação"
+role: "Integrante do Ataque dos Galãs"
 
 # Organizations/Affiliations
 organizations:
-- name: "Galãs em Ação da Universidade de Ciência e Tecnologia de Shina"
+- name: "Ataque dos Galãs da Universidade de Ciência e Tecnologia de Shina (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Integrante dos Galãs em Ação"
+bio: "Integrante do Ataque dos Galãs"
 
 
 #interests:
@@ -81,17 +81,17 @@ gallery:
     title: "Mona"
 ---
 
-Ze Xie faz parte dos Galãs em Ação da Universidade de Ciência e Tecnologia de Shina. Está no terceiro ano do curso de Ciência e Engenharia de Materiais e tem um jeito sincero e gentil.
+Ze Xie faz parte do Ataque dos Galãs da Universidade de Ciência e Tecnologia de Shina (USTC). Está no terceiro ano do curso de Ciência e Engenharia de Materiais e tem um jeito sincero e gentil.
 
 ###### Data de nascimento
 
-7 de novembro do ano 997 da Era de Lidow
+7 de novembro do ano 997 da Era Lidow
 
 ###### Altura
 
 178 cm
 
-###### Companheira androide
+###### Donzela Mecânica
 
 Mona
 

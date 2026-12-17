@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Capitaine de l’escouade Aigle des forces spéciales de l’armée du Sud-Est"
+role: "Capitaine de l’Escouade de l’Aigle des forces spéciales de l’Armée du Sud-Est"
 
 # Organizations/Affiliations
 organizations:
@@ -81,11 +81,11 @@ gallery:
     title: "Tenue civile"
 ---
 
-Ying Yun est capitaine au sein de l’escouade Aigle des forces spéciales de la région militaire du Sud-Est de Shina. Le commandant de l’armée du Sud-Est l’envoie dans la Métropole de l’Ouest enquêter sur la disparition d’une ogive. Cette mission l’entraîne au cœur d’un complot d’une ampleur inouïe.
+Ying Yun est capitaine au sein de l’Escouade de l’Aigle des forces spéciales de la Région militaire du Sud-Est de Shine. Le commandant de l’Armée du Sud-Est l’envoie dans la Métropole de l’Ouest enquêter sur la disparition d’une ogive. Cette mission l’entraîne au cœur d’un complot d’une ampleur inouïe.
 
 ###### Date de naissance
 
-3 août de l’an 992 de l’ère de Lidow
+3 août de l’an 992 de l’Ère Lidow
 
 ###### Taille
 

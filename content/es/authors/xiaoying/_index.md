@@ -10,7 +10,7 @@ role: "Una joven que trabaja a tiempo parcial en una floristería"
 
 # Organizations/Affiliations
 organizations:
-- name: "Región Administrativa Especial de Southport"
+- name: "Región Administrativa Especial de Sur Kong"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -70,6 +70,6 @@ user_groups:
 - southport
 ---
 
-Xiaoying Wang es una joven de origen humilde de la Región Administrativa Especial de Southport. Ayudó a Lucius Caelum la primera vez que se encontraron.
+Xiaoying Wang es una joven de origen humilde de la Región Administrativa Especial de Sur Kong. Ayudó a Lucius Caelum la primera vez que se encontraron.
 
 {{< character_gallery >}}

@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Aide de camp de la ministre de l’Intérieur"
+role: "Aide de camp de la ministre des Affaires intérieures"
 
 # Organizations/Affiliations
 organizations:
-- name: "Ministère central de l’Intérieur"
+- name: "Ministère central des Affaires intérieures"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,17 +75,17 @@ avatar_path: "image/people/zhaohuaien/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/zhaohuaien/black-suit.webp"
-    title: "Uniforme du ministère de l’Intérieur"
+    title: "Uniforme du Ministère des Affaires intérieures"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "Grande tenue de l’armée de la capitale impériale"
+    title: "Grande tenue de l’armée de la Capitale"
 ---
 
-Huai’en Zhao a grandi aux côtés d’An Zhao. Formé dès l’enfance pour la seconder, il est aujourd’hui l’aide de camp de la ministre de l’Intérieur et son bras droit. Sa loyauté envers la jeune dame Zhao est absolue. Pour elle, il traverserait les flammes sans hésiter.
+Huai’en Zhao a grandi aux côtés d’An Zhao. Formé dès l’enfance pour la seconder, il est aujourd’hui l’aide de camp de la ministre des Affaires intérieures et son bras droit. Sa loyauté envers Mademoiselle Zhao est absolue. Pour elle, il traverserait les flammes sans hésiter.
 
 ###### Date de naissance
 
-15 août de l’an 989 de l’ère de Lidow
+15 août de l’an 989 de l’Ère Lidow
 
 ###### Taille
 

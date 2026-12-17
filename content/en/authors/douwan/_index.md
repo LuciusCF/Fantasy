@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "The Trickster of the South"
+role: "Southern Tease"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "A younger schoolmate of Lucius Caelum, known as “the female Zhuge Liang.”"
+bio: "A younger schoolmate of Lucius Caelum, known as “Female Zhuge Liang.”"
 
 
 #interests:
@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "Hong Kong socialite’s outfit"
+    title: "South Kong Island socialite’s outfit"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "Lawyer’s suit"
@@ -84,7 +84,7 @@ gallery:
     title: "Evening gown"
 ---
 
-Wan Dou was one of Lucius Caelum’s younger schoolmates. She has settled in the Southport Special Administrative Region with her husband and is now a homemaker. Her brilliant mind has earned her the nickname “the female Zhuge Liang.” Eccentric by nature, she delights in teasing people, which is why Lucius Caelum calls her the Trickster of the South. Behind her smile lies a past no one knows.
+Wan Dou was one of Lucius Caelum’s younger schoolmates. She has settled in the South Kong Special Administrative Region with her husband and is now a homemaker. Her brilliant mind has earned her the nickname “Female Zhuge Liang.” Eccentric by nature, she delights in teasing people, which is why Lucius Caelum calls her Southern Tease. Behind her smile lies a past no one knows.
 
 ###### Date of birth
 

@@ -6,11 +6,11 @@ weight: 50
 superuser: false
 
 # Role/position
-role: "La Démone de l’Est"
+role: "Démon de l’Est"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clan Wang de Shanghai"
+- name: "Famille Wang de Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -86,11 +86,11 @@ gallery:
     title: "Tenue de tireuse d’élite"
 ---
 
-Xinjie Wang est la benjamine du clan Wang de Shanghai, l’une des familles les plus fortunées de Shina. Vive et malicieuse, elle oscille entre le bien et le mal. Son apparente ingénuité dissimule un esprit redoutablement calculateur.
+Xinjie Wang est la benjamine de la Famille Wang de Shanghai, l’une des familles les plus fortunées de Shine. Vive et malicieuse, elle oscille entre le bien et le mal. Son apparente ingénuité dissimule un esprit redoutablement calculateur.
 
 ###### Date de naissance
 
-14 juillet de l’an 1000 de l’ère de Lidow
+14 juillet de l’an 1000 de l’Ère Lidow
 
 ###### Taille
 

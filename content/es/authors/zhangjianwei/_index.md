@@ -78,11 +78,11 @@ gallery:
     title: "Uniforme de gala del Ejército del Norte"
 ---
 
-El general Jianwei Zhang es el comandante en jefe de la Región Militar del Norte. Él y Hu Lin, de la Región Militar del Sudeste, fueron compañeros de clase y son viejos camaradas de armas.
+El general Jianwei Zhang es el comandante en jefe de la Región Militar del Norte. Él y Hu Lin, de la Región Militar del Sureste, fueron compañeros de clase y son viejos camaradas de armas.
 
 ###### Fecha de nacimiento
 
-21 de enero del año 968 de la era de Lidow
+21 de enero del año 968 de la Era Lidow
 
 ###### Estatura
 

@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Sĩ quan tùy tùng của Bộ trưởng Bộ Nội vụ"
+role: "Phó quan của Bộ trưởng Bộ Nội vụ"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Sĩ quan tùy tùng của Triệu An."
+bio: "Phó quan của Triệu An."
 
 
 #interests:
@@ -81,11 +81,11 @@ gallery:
     title: "Lễ phục quân đội Đế Đô"
 ---
 
-Triệu Hoài Ân lớn lên cùng Triệu An và từ nhỏ đã được đào tạo để làm phụ tá cho cô. Hiện anh là sĩ quan tùy tùng của Bộ trưởng Bộ Nội vụ, cánh tay đắc lực của Triệu An. Anh một lòng trung thành với Triệu đại tiểu thư, sẵn sàng vào sinh ra tử vì cô bất cứ lúc nào.
+Triệu Hoài Ân lớn lên cùng Triệu An và từ nhỏ đã được đào tạo để làm phụ tá cho cô. Hiện anh là Phó quan của Bộ trưởng Bộ Nội vụ, cánh tay đắc lực của Triệu An. Anh một lòng trung thành với Triệu đại tiểu thư, sẵn sàng vào sinh ra tử vì cô bất cứ lúc nào.
 
 ###### Ngày sinh
 
-Ngày 15 tháng 8 năm 989 theo lịch Quang Ảnh
+Ngày 15 tháng 8 năm 989 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

@@ -6,11 +6,11 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Docente all’Università di Scienza e Tecnologia di Shina"
+role: "Docente all’Università della Scienza e della Tecnologia di Sina (USTC)"
 
 # Organizations/Affiliations
 organizations:
-- name: "Università di Scienza e Tecnologia di Shina"
+- name: "Università della Scienza e della Tecnologia di Sina (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -87,11 +87,11 @@ gallery:
     title: "Adesivi con espressioni 2"
 ---
 
-Weak è divenuto allievo dello stesso maestro di Lucius Caelum qualche tempo dopo di lui. Ha conseguito il dottorato nel 1020 e ha poi iniziato a insegnare all’Università di Scienza e Tecnologia di Shina. Si vanta spesso dei suoi invincibili pugni di ferro e della sua forza impareggiabile. Gli amici lo chiamano per scherzo «il prof Weak».
+Weak è divenuto allievo dello stesso maestro di Lucius Caelum qualche tempo dopo di lui. Ha conseguito il dottorato nel 1020 e ha poi iniziato a insegnare all’Università della Scienza e della Tecnologia di Sina (USTC). Si vanta spesso dei suoi invincibili pugni di ferro e della sua forza impareggiabile. Gli amici lo chiamano per scherzo «Prof. Weak Wet».
 
 ###### Data di nascita
 
-19 gennaio dell’anno 992 dell’era di Lidow
+19 gennaio dell’anno 992 dell’Era Lidow
 
 ###### Altezza
 

@@ -21,7 +21,7 @@ sections:
 
         - provider: youtube
           id: "mzI0zVg93Q4"
-          title: "Caelum Fantasy — ตัวอย่างตอนตระกูลหวังแห่งเซี่ยงไฮ้"
+          title: "Caelum Fantasy — ตัวอย่างตอนตระกูลหวังแห่งฮู่ซ่าง"
 
         - provider: youtube
           id: "iH41ikZM4A0"

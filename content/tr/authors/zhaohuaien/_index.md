@@ -78,10 +78,10 @@ gallery:
     title: "İçişleri Bakanlığı üniforması"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "İmparatorluk Başkenti Ordusu tören üniforması"
+    title: "Başkent Ordusu tören üniforması"
 ---
 
-Huai’en Zhao, An Zhao ile birlikte büyümüş ve küçük yaştan itibaren ona yardımcı olmak üzere yetiştirilmiştir. Bugün İçişleri Bakanının yaveri ve An Zhao’nun güvendiği sağ koludur. Genç hanımı Zhao’ya öylesine bağlıdır ki onun uğruna tereddüt etmeden ateşe atılır.
+Huai’en Zhao, An Zhao ile birlikte büyümüş ve küçük yaştan itibaren ona yardımcı olmak üzere yetiştirilmiştir. Bugün İçişleri Bakanının yaveri ve An Zhao’nun güvendiği sağ koludur. Genç Hanım Zhao’ya öylesine bağlıdır ki onun uğruna tereddüt etmeden ateşe atılır.
 
 ###### Doğum tarihi
 

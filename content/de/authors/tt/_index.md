@@ -78,12 +78,12 @@ gallery:
     title: "Weißes Kleid"
 
   - path: "image/people/tongtong/threepoints.webp"
-    title: "Ihr Schutzgeist Drei Punkte"
+    title: "Ihr Schutzgeist Sandian"
 ---
 
 Niemand weiß, woher die Malerin Tongtong stammt. Jedes Mal, wenn sie in der Welt erscheint, hat sie ein anderes Gesicht, ein anderes Wesen und eine andere Identität. Zurück bleiben rätselhafte Gemälde. Zwischen ihr und Lucius Caelum scheint es eine Verbindung zu geben. Jedes ihrer Bilder schenkt ihm eine neue Erkenntnis.
 
-Die winzige weiße Katze auf Tongtongs Kopf ist ihr Schutzgeist Drei Punkte.
+Die winzige weiße Katze auf Tongtongs Kopf ist ihr Schutzgeist Sandian.
 
 ###### Geburtsdatum
 
@@ -95,6 +95,6 @@ Unbekannt
 
 ###### Schutzgeist
 
-Drei Punkte
+Sandian
 
 {{< character_gallery >}}

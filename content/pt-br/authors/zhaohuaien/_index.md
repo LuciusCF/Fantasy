@@ -78,14 +78,14 @@ gallery:
     title: "Uniforme do Ministério do Interior"
 
   - path: "image/people/zhaohuaien/military-suit.webp"
-    title: "Uniforme de gala do Exército da Capital Imperial"
+    title: "Uniforme de gala do Exército da Capital"
 ---
 
 Huai’en Zhao cresceu ao lado de An Zhao e desde pequeno foi preparado para ser seu braço direito. Hoje é ajudante de ordens da ministra do Interior e seu assistente de confiança. Fiel à senhorita Zhao, enfrentaria até o fogo por ela sem hesitar.
 
 ###### Data de nascimento
 
-15 de agosto do ano 989 da Era de Lidow
+15 de agosto do ano 989 da Era Lidow
 
 ###### Altura
 

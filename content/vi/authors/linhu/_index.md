@@ -82,7 +82,7 @@ Thượng tướng Lâm Hổ là Tổng tư lệnh Quân khu Đông Nam, chỉ h
 
 ###### Ngày sinh
 
-Ngày 29 tháng 4 năm 968 theo lịch Quang Ảnh
+Ngày 29 tháng 4 năm 968 Kỷ nguyên Quang Ảnh
 
 ###### Chiều cao
 

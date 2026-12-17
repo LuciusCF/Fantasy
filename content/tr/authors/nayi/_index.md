@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Batının Saf Yüreklisi"
+role: "Batı Saflığı"
 
 # Organizations/Affiliations
 organizations:
@@ -80,7 +80,7 @@ gallery:
     title: "Geleneksel kıyafet"
 ---
 
-Nayi, Xi halkının önderi Nakar Han’ın tek kızı ve Lucius Caelum’un yakın dostudur. Müzikteki ustalığıyla öteden beri “Yeryüzünün Müzik Tanrıçası” diye anılır.
+Nayi, Batı Halkı’nın kabile şefi Nakar Han’ın tek kızı ve Lucius Caelum’un yakın dostudur. Müzikteki ustalığıyla öteden beri “Yeryüzünün Müzik Tanrıçası” diye anılır.
 
 ###### Doğum tarihi
 

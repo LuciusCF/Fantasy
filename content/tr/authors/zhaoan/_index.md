@@ -6,7 +6,7 @@ weight: 40
 superuser: false
 
 # Role/position
-role: "Kuzeyin Mağruru"
+role: "Kuzey Gururu"
 
 # Organizations/Affiliations
 organizations:

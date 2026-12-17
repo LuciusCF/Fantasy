@@ -69,7 +69,7 @@ user_groups:
 - xijing
 ---
 
-Junxiu hatte es in den Westen verschlagen. Am Schauplatz eines Terroranschlags in der Metropole des Westens rettete Lucius Caelum ihr das Leben. Später nahm Nayi sie bei sich auf und Junxiu wurde Dienstmädchen in ihrem Haus.
+Junxiu hatte es in den Westen verschlagen. Am Schauplatz eines Terroranschlags in der Westmetropole rettete Lucius Caelum ihr das Leben. Später nahm Nayi sie bei sich auf und Junxiu wurde Dienstmädchen in ihrem Haus.
 
 ###### Geburtsdatum
 

@@ -6,15 +6,15 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Generale di Shina e comandante in capo della Regione militare del Sud-Est"
+role: "Generale di Sina e Comandante in Capo della Regione Militare del Sud-Est"
 
 # Organizations/Affiliations
 organizations:
-- name: "Regione militare del Sud-Est"
+- name: "Regione Militare del Sud-Est"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Comandante in capo della Regione militare del Sud-Est di Shina."
+bio: "Comandante in Capo della Regione Militare del Sud-Est di Sina."
 
 
 #interests:
@@ -78,11 +78,11 @@ gallery:
     title: "Alta uniforme dell’Esercito del Sud-Est"
 ---
 
-Il generale Hu Lin ha il comando di tutte le truppe della Regione militare del Sud-Est ed esercita un notevole potere nella regione. È anche il padre di Ying Yun.
+Il generale Hu Lin ha il comando di tutte le truppe della Regione Militare del Sud-Est ed esercita un notevole potere nella regione. È anche il padre di Ying Yun.
 
 ###### Data di nascita
 
-29 aprile dell’anno 968 dell’era di Lidow
+29 aprile dell’anno 968 dell’Era Lidow
 
 ###### Altezza
 

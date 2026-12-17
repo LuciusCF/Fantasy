@@ -10,7 +10,7 @@ role: "붉은 옷의 정예 메이드"
 
 # Organizations/Affiliations
 organizations:
-- name: "상하이 왕씨 가문"
+- name: "호상 왕가"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -78,7 +78,7 @@ gallery:
     title: "정예 메이드의 붉은 제복"
 ---
 
-하청은 상하이 왕씨 가문을 모시는 네 명의 정예 메이드 중 한 명이다. 꼼꼼하고 철저해 아주 작은 일 하나도 허투루 넘기지 않는다.
+하청은 호상 왕가를 모시는 네 명의 정예 메이드 중 한 명이다. 꼼꼼하고 철저해 아주 작은 일 하나도 허투루 넘기지 않는다.
 
 ###### 생년월일
 

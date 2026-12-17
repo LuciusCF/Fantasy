@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Member of the Dashing Gentlemen"
+role: "Member of Attack of the Hunks"
 
 # Organizations/Affiliations
 organizations:
-- name: "The Dashing Gentlemen of the University of Science and Technology of Shina"
+- name: "Attack of the Hunks, University of Science and Technology of Shina (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Member of the Dashing Gentlemen"
+bio: "Member of Attack of the Hunks"
 
 
 #interests:
@@ -81,7 +81,7 @@ gallery:
     title: "Mona"
 ---
 
-A member of the Dashing Gentlemen at the University of Science and Technology of Shina, Ze Xie is a third-year student in the Department of Materials Science and Engineering. He is gentle and sincere.
+A member of Attack of the Hunks at the University of Science and Technology of Shina (USTC), Ze Xie is a third-year student in the Department of Materials Science and Engineering at USTC. He is gentle and sincere.
 
 ###### Date of birth
 
@@ -91,7 +91,7 @@ November 7, 997 of the Lidow Era
 
 178 cm
 
-###### Android companion
+###### Mecha Maiden
 
 Mona
 

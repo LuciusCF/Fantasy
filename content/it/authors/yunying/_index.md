@@ -6,11 +6,11 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Capitano della squadra Aquila delle forze speciali dell’Esercito del Sud-Est"
+role: "Capitano della Squadra Aquila delle forze speciali dell’Esercito del Sud-Est"
 
 # Organizations/Affiliations
 organizations:
-- name: "Regione militare del Sud-Est"
+- name: "Regione Militare del Sud-Est"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -81,11 +81,11 @@ gallery:
     title: "Abiti civili"
 ---
 
-Ying Yun è capitano della squadra Aquila delle forze speciali della Regione militare del Sud-Est di Shina. Su ordine del comandante dell’Esercito del Sud-Est, si reca nella Metropoli dell’Occidente per indagare sulla scomparsa di una testata e si ritrova coinvolta in una cospirazione di proporzioni sconvolgenti.
+Ying Yun è capitano della Squadra Aquila delle forze speciali della Regione Militare del Sud-Est di Sina. Su ordine del comandante dell’Esercito del Sud-Est, si reca nella Metropoli dell’Ovest per indagare sulla scomparsa di una testata e si ritrova coinvolta in una cospirazione di proporzioni sconvolgenti.
 
 ###### Data di nascita
 
-3 agosto dell’anno 992 dell’era di Lidow
+3 agosto dell’anno 992 dell’Era Lidow
 
 ###### Altezza
 

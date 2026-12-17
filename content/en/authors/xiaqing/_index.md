@@ -1,16 +1,16 @@
 ---
 # Display name
-title: "Qing Xia"
+title: "Qing Summer"
 weight: 40
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: "Elite maid in red"
+role: "Red-Clad Elite Maid"
 
 # Organizations/Affiliations
 organizations:
-- name: "Wang Clan of Shanghai"
+- name: "Wang Family of Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -75,10 +75,10 @@ avatar_path: "image/people/xiaqing/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/xiaqing/maid-suit.webp"
-    title: "Red uniform of the elite maids"
+    title: "Red-Clad Elite Maid uniform"
 ---
 
-Qing Xia is one of the four elite maids of the Wang clan of Shanghai. Meticulous and disciplined, she never overlooks the smallest detail.
+Qing Summer is one of the four Red-Clad Elite Maids of the Wang Family of Shanghai. Meticulous and disciplined, she never overlooks the smallest detail.
 
 ###### Date of birth
 

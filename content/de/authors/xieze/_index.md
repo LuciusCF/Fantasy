@@ -6,15 +6,15 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Mitglied der „Charmeure auf dem Vormarsch“"
+role: "Mitglied von „Angriff der Schönlinge“"
 
 # Organizations/Affiliations
 organizations:
-- name: "Charmeure auf dem Vormarsch an der Universität für Wissenschaft und Technologie Shina"
+- name: "Angriff der Schönlinge an der Universität für Wissenschaft und Technik von Shina (USTC)"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Mitglied der „Charmeure auf dem Vormarsch“"
+bio: "Mitglied von „Angriff der Schönlinge“"
 
 
 #interests:
@@ -81,7 +81,7 @@ gallery:
     title: "Mona"
 ---
 
-Ze Xie gehört an der Universität für Wissenschaft und Technologie Shina zu den „Charmeuren auf dem Vormarsch“. Er studiert im dritten Jahr Materialwissenschaft und Werkstofftechnik. Sein Wesen ist aufrichtig und sanft.
+Ze Xie ist Mitglied von „Angriff der Schönlinge“ an der Universität für Wissenschaft und Technik von Shina (USTC). Er studiert im dritten Jahr Materialwissenschaft und Werkstofftechnik. Sein Wesen ist aufrichtig und sanft.
 
 ###### Geburtsdatum
 
@@ -91,7 +91,7 @@ Ze Xie gehört an der Universität für Wissenschaft und Technologie Shina zu de
 
 178 cm
 
-###### Androidin an seiner Seite
+###### Mecha-Mädchen
 
 Mona
 

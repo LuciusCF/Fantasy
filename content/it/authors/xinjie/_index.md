@@ -6,11 +6,11 @@ weight: 50
 superuser: false
 
 # Role/position
-role: "La Demone dell’Est"
+role: "Demone d’Oriente"
 
 # Organizations/Affiliations
 organizations:
-- name: "Clan Wang di Shanghai"
+- name: "Famiglia Wang di Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -86,11 +86,11 @@ gallery:
     title: "Tenuta da tiratrice scelta"
 ---
 
-Xinjie Wang è la figlia minore del clan Wang di Shanghai, una delle famiglie più ricche di Shina. Sveglia e dispettosa, si muove sul confine tra il bene e il male. Sotto l’aria innocente e sognante nasconde una mente estremamente calcolatrice.
+Xinjie Wang è la figlia minore della Famiglia Wang di Shanghai, una delle famiglie più ricche di Sina. Sveglia e dispettosa, si muove sul confine tra il bene e il male. Sotto l’aria innocente e sognante nasconde una mente estremamente calcolatrice.
 
 ###### Data di nascita
 
-14 luglio dell’anno 1000 dell’era di Lidow
+14 luglio dell’anno 1000 dell’Era Lidow
 
 ###### Altezza
 

@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "Die Schelmin des Südens"
+role: "Schelmin des Südens"
 
 # Organizations/Affiliations
 organizations:
@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "Garderobe der Hongkonger High Society"
+    title: "Garderobe der High Society der Insel Südkong"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "Anwaltskostüm"
@@ -84,7 +84,7 @@ gallery:
     title: "Abendkleid"
 ---
 
-Wan Dou ging auf dieselbe Schule wie Lucius Caelum, war aber in einem jüngeren Jahrgang. Heute lebt sie mit ihrem Mann in der Sonderverwaltungsregion Southport und ist Hausfrau. Ihrem brillanten Verstand verdankt sie den Beinamen „weiblicher Zhuge Liang“. Sie hat ihre Eigenheiten und liebt es, andere zu necken. Deshalb nennt Lucius Caelum sie die Schelmin des Südens. Hinter ihrem Lächeln verbirgt sich eine Vergangenheit, von der niemand weiß.
+Wan Dou ging auf dieselbe Schule wie Lucius Caelum, war aber in einem jüngeren Jahrgang. Heute lebt sie mit ihrem Mann in der Sonderverwaltungszone Südkong und ist Hausfrau. Ihrem brillanten Verstand verdankt sie den Beinamen „weiblicher Zhuge Liang“. Sie hat ihre Eigenheiten und liebt es, andere zu necken. Deshalb nennt Lucius Caelum sie die Schelmin des Südens. Hinter ihrem Lächeln verbirgt sich eine Vergangenheit, von der niemand weiß.
 
 ###### Geburtsdatum
 

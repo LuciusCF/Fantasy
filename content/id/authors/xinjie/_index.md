@@ -6,11 +6,11 @@ weight: 50
 superuser: false
 
 # Role/position
-role: "Sang Iblis dari Timur"
+role: "Iblis Timur"
 
 # Organizations/Affiliations
 organizations:
-- name: "Klan Wang dari Shanghai"
+- name: "Keluarga Wang Shanghai"
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -86,7 +86,7 @@ gallery:
     title: "Pakaian penembak runduk"
 ---
 
-Xinjie Wang adalah putri bungsu klan Wang dari Shanghai, salah satu keluarga terkaya di Shina. Cerdik dan jahil, ia bisa berbuat baik maupun jahat. Di balik penampilannya yang polos dan ceria, ia menyimpan siasat yang sangat matang.
+Xinjie Wang adalah putri bungsu Keluarga Wang Shanghai, salah satu keluarga terkaya di Sina. Cerdik dan jahil, ia bisa berbuat baik maupun jahat. Di balik penampilannya yang polos dan ceria, ia menyimpan siasat yang sangat matang.
 
 ###### Tanggal lahir
 

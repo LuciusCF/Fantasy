@@ -78,12 +78,12 @@ gallery:
     title: "Váy trắng"
 
   - path: "image/people/tongtong/threepoints.webp"
-    title: "Linh thú hộ mệnh Tam Điểm"
+    title: "Thủ Hộ Linh Tam Điểm"
 ---
 
-Không ai biết nữ họa sĩ Đồng Đồng từ đâu đến. Mỗi lần xuất hiện trên thế gian, cô lại mang một thân phận, tính cách và diện mạo khác, để lại những bức tranh bí ẩn khó lường. Giữa cô và Lucius Caelum dường như có một mối liên hệ nào đó. Mỗi bức tranh của cô đều giúp anh ngộ ra điều mới.
+Không ai biết nữ họa sĩ Đồng Đồng từ đâu đến. Mỗi lần xuất hiện trên thế gian, cô lại mang một thân phận, tính cách và diện mạo khác, để lại những bức tranh bí ẩn khó lường. Giữa cô và Thiên Quang dường như có một mối liên hệ nào đó. Mỗi bức tranh của cô đều giúp anh ngộ ra điều mới.
 
-Chú mèo trắng bé xíu ngồi trên đầu Đồng Đồng chính là linh thú hộ mệnh của cô, Tam Điểm.
+Chú mèo trắng bé xíu ngồi trên đầu Đồng Đồng chính là Thủ Hộ Linh của cô, Tam Điểm.
 
 ###### Ngày sinh
 
@@ -93,7 +93,7 @@ Không rõ
 
 163 cm
 
-###### Linh thú hộ mệnh
+###### Thủ Hộ Linh
 
 Tam Điểm
 

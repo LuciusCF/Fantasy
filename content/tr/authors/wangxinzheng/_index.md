@@ -6,7 +6,7 @@ weight: 10
 superuser: false
 
 # Role/position
-role: "Şanghay Wang ailesinin en büyük oğlu"
+role: "Şanghay Wang Ailesi’nin Büyük Genç Efendisi"
 
 # Organizations/Affiliations
 organizations:
@@ -15,7 +15,7 @@ organizations:
 
 # Short bio (displayed in user profile at end of posts)
 
-bio: "Şanghay Wang ailesinin en büyük oğlu"
+bio: "Şanghay Wang Ailesi’nin Büyük Genç Efendisi"
 
 
 #interests:
@@ -78,7 +78,7 @@ gallery:
     title: "Üç parçalı takım elbise"
 ---
 
-Xinzheng Wang, Shina’nın en zengin ailelerinden Şanghay Wang ailesinin reisi ve Xinjie Wang’ın ağabeyidir. Yakışıklı, kibar görünüşünün ardında astlarını korkudan titreten bir kararlılık ve sertlik yatar.
+Xinzheng Wang, Şin’in en zengin ailelerinden Şanghay Wang Ailesi’nin reisi ve Xinjie Wang’ın ağabeyidir. Yakışıklı, kibar görünüşünün ardında astlarını korkudan titreten bir kararlılık ve sertlik yatar.
 
 ###### Doğum tarihi
 

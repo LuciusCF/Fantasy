@@ -6,7 +6,7 @@ weight: 20
 superuser: false
 
 # Role/position
-role: "A Brincalhona do Sul"
+role: "Brincalhona do Sul"
 
 # Organizations/Affiliations
 organizations:
@@ -14,7 +14,7 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: "Estudou no mesmo colégio que Lucius Caelum, em uma turma posterior. É conhecida como a “Zhuge Liang em versão feminina”."
+bio: "Estudou no mesmo colégio que Lucius Caelum, em uma turma posterior. É conhecida como a “Zhuge Liang Feminina”."
 
 
 #interests:
@@ -75,7 +75,7 @@ avatar_path: "image/people/douwan/avatar.webp"
 # Character gallery
 gallery:
   - path: "image/people/douwan/lady-suit.webp"
-    title: "Traje da alta sociedade de Hong Kong"
+    title: "Traje da alta sociedade da Ilha de Sul Kong"
 
   - path: "image/people/douwan/lawer-suit.webp"
     title: "Terninho de advogada"
@@ -84,11 +84,11 @@ gallery:
     title: "Vestido de gala"
 ---
 
-Wan Dou foi colega de escola de Lucius Caelum, de uma turma mais nova. Mudou-se com o marido para a Região Administrativa Especial de Southport, onde hoje é dona de casa. Sua inteligência extraordinária lhe rendeu o apelido de “Zhuge Liang em versão feminina”. Excêntrica, ela adora pregar peças nos outros, o que levou Lucius Caelum a chamá-la de Brincalhona do Sul. Por trás do sorriso, esconde um passado que ninguém conhece.
+Wan Dou foi colega de escola de Lucius Caelum, de uma turma mais nova. Mudou-se com o marido para a Região Administrativa Especial de Sul Kong, onde hoje é dona de casa. Sua inteligência extraordinária lhe rendeu o apelido de “Zhuge Liang Feminina”. Excêntrica, ela adora pregar peças nos outros, o que levou Lucius Caelum a chamá-la de Brincalhona do Sul. Por trás do sorriso, esconde um passado que ninguém conhece.
 
 ###### Data de nascimento
 
-26 de junho do ano 991 da Era de Lidow
+26 de junho do ano 991 da Era Lidow
 
 ###### Altura
 

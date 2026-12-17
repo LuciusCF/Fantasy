@@ -16,8 +16,8 @@ gallery_groups:
 - title: 场景设定
   items:
 
-  - path: "image/home/sky-palace.webp"
-    title: "天之宫"
+  - path: "image/home/sky-palace-five-supremes.webp"
+    title: "天之宫前的五绝"
 
 - title: 建筑设定
   items: []
@@ -39,4 +39,4 @@ gallery_groups:
 
 ---
 
-《天之五绝》美术设定集
+《天之幻想》美术设定集
