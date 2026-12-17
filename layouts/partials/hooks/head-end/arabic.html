@@ -1,0 +1,9 @@
+{{- if eq .Lang "ar" -}}
+  {{- /* Bootstrap imports custom.scss for every locale. Only call its mixin here. */ -}}
+  {{- $entry := resources.FromString "scss/arabic.scss" "@import 'custom'; @include cf-arabic;" -}}
+  {{- $style := $entry | toCSS (dict "targetPath" "css/arabic.css") -}}
+  {{- if hugo.IsProduction -}}
+    {{- $style = $style | minify | fingerprint -}}
+  {{- end -}}
+  <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{- end -}}

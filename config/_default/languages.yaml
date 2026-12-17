@@ -103,3 +103,22 @@ tr:
   languageName: "Türkçe"
   contentDir: content/tr
   weight: 100
+
+# 阿拉伯语
+ar:
+  languageCode: ar
+  languageName: "العربية"
+  languageDirection: rtl
+  contentDir: content/ar
+  weight: 150
+  title: "خيال السماء"
+  # Hugo 的 page/1/ 空重定向不经过 Blox 的 RTL 页面模板。
+  pagination:
+    disableAliases: true
+  params:
+    marketing:
+      seo:
+        description: "اقرأ مقتطفات من رواية «نوابغ السماء الخمسة» واستكشف شخصيات سلسلة «خيال السماء» ورسومها ومقاطع الفيديو في عالم النور والظل."
+    footer:
+      copyright:
+        notice: "© {year} خيال السماء. هذا العمل متاح بموجب رخصة {license}"

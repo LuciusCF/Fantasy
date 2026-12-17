@@ -33,6 +33,7 @@ items:
       de: {title: "Caelum Fantasy – Trailer zum Handlungsbogen um die Familie Wang von Shanghai", description: ""}
       it: {title: "Caelum Fantasy — Trailer dell’arco della Famiglia Wang di Shanghai", description: ""}
       tr: {title: "Caelum Fantasy — Şanghay Wang Ailesi bölümünün fragmanı", description: ""}
+      ar: {title: "خيال السماء | إعلان قصة عائلة وانغ في شنغهاي", description: ""}
 
   # 《天之幻想》概念宣传片PV1
   concept_pv1:
@@ -57,6 +58,7 @@ items:
       de: {title: "Caelum Fantasy – Konzepttrailer 1", description: ""}
       it: {title: "Caelum Fantasy — Trailer concettuale 1", description: ""}
       tr: {title: "Caelum Fantasy — Konsept tanıtımı 1", description: ""}
+      ar: {title: "خيال السماء | الإعلان التشويقي الأول", description: ""}
 
   # 新视频示例。复制到 items 下，去掉每行开头的注释标记，保留缩进。
   # new_trailer:
@@ -81,6 +83,7 @@ items:
   #     de: {title: "", description: ""}
   #     it: {title: "", description: ""}
   #     tr: {title: "", description: ""}
+  #     ar: {title: "", description: ""}
 
 # 视频页按以下分类的先后顺序展示。没有视频的分类自动隐藏。
 
@@ -102,6 +105,7 @@ categories:
       de: "Trailer"
       it: "Trailer"
       tr: "Tanıtım filmleri"
+      ar: "الإعلانات التشويقية"
 
   - id: story_previews
     labels:
@@ -119,6 +123,7 @@ categories:
       de: "Einblicke in die Handlung"
       it: "Anteprime della storia"
       tr: "Hikâyeden kesitler"
+      ar: "لمحات من القصة"
 
   - id: character_mv
     labels:
@@ -136,6 +141,7 @@ categories:
       de: "Musikvideos zu den Figuren"
       it: "Video musicali dei personaggi"
       tr: "Karakterlere özel müzik klipleri"
+      ar: "مقاطع موسيقية للشخصيات"
 
   - id: story_animations
     labels:
@@ -153,6 +159,7 @@ categories:
       de: "Animierte Geschichten"
       it: "Storie animate"
       tr: "Hikâye animasyonları"
+      ar: "مشاهد متحركة من القصة"
 
   - id: other
     labels:
@@ -170,6 +177,7 @@ categories:
       de: "Weitere Videos"
       it: "Altri video"
       tr: "Diğer videolar"
+      ar: "مقاطع أخرى"
 
 # 不同平台只需替换一条视频记录中的来源字段，保留分类、排序、首页开关和译文。
 # YouTube          provider: youtube    使用 id（11 位视频 ID）
