@@ -170,6 +170,13 @@
     }
     #waline {
       .wl-reaction-list, .wl-meta-head, .wl-footer { flex-wrap: wrap; }
+      @media (max-width: 360px) {
+        .wl-reaction-list {
+          display: grid;
+          grid-template-columns: repeat(3, max-content);
+          gap: 1rem 1.5rem;
+        }
+      }
       .wl-info { flex-basis: auto; }
       .wl-text-number { direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
       .wl-sort { padding-inline: 0; }

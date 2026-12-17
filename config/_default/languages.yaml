@@ -115,6 +115,9 @@ ar:
   # Hugo 的 page/1/ 空重定向不经过 Blox 的 RTL 页面模板。
   pagination:
     disableAliases: true
+  # Netlify 开启 GitInfo 时也保留原章明确指定的 lastmod。
+  frontmatter:
+    lastmod: ["lastmod", ":git", "date", "publishDate"]
   params:
     marketing:
       seo:
