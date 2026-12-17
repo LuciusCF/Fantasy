@@ -13,7 +13,7 @@ items:
   # 《天之幻想》“沪上王家篇”宣传片
   wang_family_trailer:
     provider: youtube
-    id: "mzI0zVg93Q4"
+    id: "FYWD37vySao"
     auto_subtitles: true
     category: story_previews
     show_on_home: true
