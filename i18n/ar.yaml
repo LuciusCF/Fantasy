@@ -1,6 +1,6 @@
 # Caelum Fantasy — العربية
 cf_home: "الرئيسية"
-cf_novel: "نوابغ السماء الخمسة"
+cf_novel: "Caelum 5 Supremes"
 cf_people: "الشخصيات"
 cf_gallery: "معرض الصور"
 cf_video: "الفيديو"
@@ -23,9 +23,9 @@ cf_back_to_top: "العودة إلى أعلى الصفحة"
 cf_gallery_categories: "فئات الصور"
 cf_comment_rules_text: "يرجى مراعاة آداب الحوار واحترام الكاتب والقرّاء الآخرين. يلزم تسجيل الدخول للتعليق، وتُنشر التعليقات بعد موافقة المشرف."
 cf_comment_placeholder: "شاركنا رأيك. سيظهر تعليقك بعد الموافقة عليه."
-cf_novel_entrance: "اقرأ «نوابغ السماء الخمسة»"
+cf_novel_entrance: "اقرأ «Caelum 5 Supremes»"
 cf_novel_intro: |-
-  تدور أحداث سلسلة «خيال السماء» <bdi dir="ltr" lang="en">(Caelum Fantasy)</bdi> في عالمٍ متخيّل يُسمّى عالم النور والظل. ومن خلال عيون أبطالها، تنكشف لنا أسرار هذا العالم شيئًا فشيئًا. تتألّف السلسلة من ثلاثة أجزاء، أوّلها **«نوابغ السماء الخمسة»**.
+  تدور أحداث سلسلة الفانتازيا <bdi dir="ltr" lang="en">Caelum Fantasy</bdi> في عالمٍ متخيّل يُسمّى عالم الضوء والظل <bdi dir="ltr" lang="en">(Lidow World)</bdi>. ومن خلال عيون أبطالها، تنكشف لنا أسرار هذا العالم الفريد شيئًا فشيئًا. تتألّف السلسلة من ثلاثة أجزاء، أوّلها **<bdi dir="ltr" lang="en">Caelum 5 Supremes</bdi>**.
 
 # Hugo Blox — التنقّل والقراءة
 toggle_navigation: "فتح قائمة التنقّل أو إغلاقها"

@@ -13,7 +13,7 @@ gallery_groups:
   items:
 
   - path: "image/home/sky-palace-five-supremes.webp"
-    title: "النوابغ الخمسة أمام قصر السماء"
+    title: "\u200e5 Supremes أمام قصر السماء"
 
 - title: "العمارة"
   items: []
@@ -34,4 +34,4 @@ gallery_groups:
   items: []
 ---
 
-رسوم من عالم «خيال السماء»، من تصاميم الشخصيات إلى قصر السماء وسيف القلب.
+كتاب التصاميم الفنية لسلسلة <bdi dir="ltr" lang="en">Caelum Fantasy</bdi>

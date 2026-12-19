@@ -29,7 +29,7 @@ main:
         de: "Caelum 5 Supremes"
         it: "Caelum 5 Supremes"
         tr: "Caelum 5 Supremes"
-        ar: "نوابغ السماء الخمسة"
+        ar: "Caelum 5 Supremes"
 
   # 人物
   - identifier: people
@@ -124,24 +124,24 @@ main:
         ar: "التعليقات"
 
   # 联系作者
-  - identifier: contact
-    name: "Contact"
-    url: contact/
-    weight: 90
-    params:
-      labels:
-        zh: "联系作者"
-        en: "Contact"
-        ja: "作者へのお問い合わせ"
-        ko: "작가에게 문의"
-        fr: "Contacter l’auteur"
-        es: "Contactar al autor"
-        ru: "Связаться с автором"
-        th: "ติดต่อผู้เขียน"
-        vi: "Liên hệ tác giả"
-        pt-br: "Contato com o autor"
-        id: "Hubungi Penulis"
-        de: "Autor kontaktieren"
-        it: "Contatta l’autore"
-        tr: "Yazarla İletişim"
-        ar: "راسل الكاتب"
+  #- identifier: contact
+   # name: "Contact"
+   # url: contact/
+   # weight: 90
+   # params:
+    #  labels:
+     #   zh: "联系作者"
+      #  en: "Contact"
+      #  ja: "作者へのお問い合わせ"
+      #  ko: "작가에게 문의"
+      #  fr: "Contacter l’auteur"
+       # es: "Contactar al autor"
+       # ru: "Связаться с автором"
+       # th: "ติดต่อผู้เขียน"
+       # vi: "Liên hệ tác giả"
+       # pt-br: "Contato com o autor"
+       # id: "Hubungi Penulis"
+       # de: "Autor kontaktieren"
+       # it: "Contatta l’autore"
+       # tr: "Yazarla İletişim"
+       # ar: "راسل الكاتب"

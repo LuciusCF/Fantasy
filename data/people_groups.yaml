@@ -41,7 +41,7 @@ groups:
       de: "5 Supremes"
       it: "5 Supremes"
       tr: "5 Supremes"
-      ar: "النوابغ الخمسة"
+      ar: "\u200e5 Supremes"
 
   - id: southeastern_army
     enabled: true
@@ -117,7 +117,7 @@ groups:
       de: "Familie Wang von Shanghai"
       it: "Famiglia Wang di Shanghai"
       tr: "Şanghay Wang Ailesi"
-      ar: "عائلة وانغ في شنغهاي"
+      ar: "عائلة وانغ في هوشانغ"
 
   - id: ustc
     enabled: true
@@ -136,7 +136,7 @@ groups:
       de: "Universität für Wissenschaft und Technik von Shina (USTC)"
       it: "Università della Scienza e della Tecnologia di Sina (USTC)"
       tr: "Şin Bilim ve Teknoloji Üniversitesi (USTC)"
-      ar: "جامعة شانغو للعلوم والتكنولوجيا (USTC)"
+      ar: "جامعة شانغقوه للعلوم والتكنولوجيا (USTC)"
 
   - id: mysterious_individual
     enabled: true
@@ -193,4 +193,4 @@ groups:
       de: "Westmetropole"
       it: "Metropoli dell’Ovest"
       tr: "Batı Metropolü"
-      ar: "العاصمة الغربية"
+      ar: "حاضرة الغرب"

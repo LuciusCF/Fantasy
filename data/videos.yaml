@@ -33,7 +33,7 @@ items:
       de: {title: "Caelum Fantasy – Trailer zum Handlungsbogen um die Familie Wang von Shanghai", description: ""}
       it: {title: "Caelum Fantasy — Trailer dell’arco della Famiglia Wang di Shanghai", description: ""}
       tr: {title: "Caelum Fantasy — Şanghay Wang Ailesi bölümünün fragmanı", description: ""}
-      ar: {title: "خيال السماء | إعلان قصة عائلة وانغ في شنغهاي", description: ""}
+      ar: {title: "Caelum Fantasy — إعلان فصل «عائلة وانغ في هوشانغ»", description: ""}
 
   # 《天之幻想》概念宣传片PV1
   concept_pv1:
@@ -58,7 +58,7 @@ items:
       de: {title: "Caelum Fantasy – Konzepttrailer 1", description: ""}
       it: {title: "Caelum Fantasy — Trailer concettuale 1", description: ""}
       tr: {title: "Caelum Fantasy — Konsept tanıtımı 1", description: ""}
-      ar: {title: "خيال السماء | الإعلان التشويقي الأول", description: ""}
+      ar: {title: "Caelum Fantasy — الإعلان المفاهيمي الأول", description: ""}
 
   # 新视频示例。复制到 items 下，去掉每行开头的注释标记，保留缩进。
   # new_trailer:

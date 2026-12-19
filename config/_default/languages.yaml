@@ -111,7 +111,7 @@ ar:
   languageDirection: rtl
   contentDir: content/ar
   weight: 150
-  title: "خيال السماء"
+  title: "Caelum Fantasy"
   # Hugo 的 page/1/ 空重定向不经过 Blox 的 RTL 页面模板。
   pagination:
     pagerSize: 30
@@ -119,7 +119,7 @@ ar:
   params:
     marketing:
       seo:
-        description: "اكتشف عالم النور والظل في سلسلة «خيال السماء». تعرّف إلى شخصيات رواية «نوابغ السماء الخمسة» وتصفّح الرسوم ومقاطع الفيديو."
+        description: "اكتشف عالم الضوء والظل في سلسلة Caelum Fantasy. تعرّف إلى شخصيات رواية Caelum 5 Supremes وتصفّح الرسوم ومقاطع الفيديو."
     footer:
       copyright:
-        notice: "© {year} خيال السماء. هذا العمل متاح بموجب رخصة {license}"
+        notice: "\u200e© {year} Caelum Fantasy. هذا العمل متاح بموجب رخصة {license}"

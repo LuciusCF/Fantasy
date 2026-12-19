@@ -1,5 +1,5 @@
 ---
-title: "خيال السماء"
+title: "Caelum Fantasy"
 date: 2026-12-16
 type: landing
 
@@ -24,7 +24,7 @@ cascade:
 sections:
   - block: hero
     content:
-      title: "خيال السماء"
+      title: "Caelum Fantasy"
       image:
         path: "image/home/sky-palace-five-supremes.webp"
         alt_i18n: cf_novel

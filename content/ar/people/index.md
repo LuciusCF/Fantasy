@@ -2,7 +2,7 @@
 
 title: "الشخصيات"
 title_i18n: cf_people
-summary: "تعرّف إلى شخصيات رواية «نوابغ السماء الخمسة» وعائلاتها والروابط التي تجمع بينها."
+summary: "تعرّف إلى شخصيات رواية Caelum 5 Supremes وعائلاتها والروابط التي تجمع بينها."
 date: 2026-12-16
 type: landing
 translationKey: people
